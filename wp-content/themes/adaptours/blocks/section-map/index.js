@@ -1,15 +1,24 @@
 /**
  * Bloc adaptours/section-map — composant d'édition.
  *
- * Contenu mixte : textes éditoriaux (surtitre / titre / texte de vol) édités dans le
- * panneau latéral, et données destination (carte + bande d'infos) lues côté serveur
- * depuis la fiche. Aperçu via ServerSideRender (le contexte post est transmis pour lire
- * les bons champs de la destination).
+ * Textes et image de carte dans le panneau latéral ; la bande d'infos sous la carte reste
+ * alimentée par les faits de la fiche destination (décalage, visa, monnaie, langues,
+ * distance), signalés par une note. Aperçu via ServerSideRender, contexte post transmis.
  */
 
 import { registerBlockType } from '@wordpress/blocks';
-import { useBlockProps, InspectorControls } from '@wordpress/block-editor';
-import { PanelBody, TextControl, TextareaControl } from '@wordpress/components';
+import {
+	useBlockProps,
+	InspectorControls,
+	MediaUpload,
+	MediaUploadCheck,
+} from '@wordpress/block-editor';
+import {
+	PanelBody,
+	TextControl,
+	TextareaControl,
+	Button,
+} from '@wordpress/components';
 import ServerSideRender from '@wordpress/server-side-render';
 import { useSelect } from '@wordpress/data';
 import { __ } from '@wordpress/i18n';
@@ -65,15 +74,37 @@ registerBlockType( metadata.name, {
 								'adaptours'
 							) }
 						/>
-						<TextControl
-							label={ __( 'Distance', 'adaptours' ) }
-							value={ attributes.distance_label }
-							onChange={ ( v ) => setAttributes( { distance_label: v } ) }
-							help={ __(
-								'Laissez vide pour calculer automatiquement la distance à partir de la fiche destination.',
+					</PanelBody>
+					<PanelBody title={ __( 'Carte', 'adaptours' ) }>
+						<MediaUploadCheck>
+							<MediaUpload
+								allowedTypes={ [ 'image' ] }
+								value={ attributes.carte_image_id }
+								onSelect={ ( m ) => setAttributes( { carte_image_id: m.id } ) }
+								render={ ( { open } ) => (
+									<Button variant="secondary" onClick={ open }>
+										{ attributes.carte_image_id
+											? __( 'Remplacer la carte', 'adaptours' )
+											: __( 'Choisir une carte', 'adaptours' ) }
+									</Button>
+								) }
+							/>
+						</MediaUploadCheck>
+						{ !! attributes.carte_image_id && (
+							<Button
+								variant="link"
+								isDestructive
+								onClick={ () => setAttributes( { carte_image_id: 0 } ) }
+							>
+								{ __( 'Retirer la carte', 'adaptours' ) }
+							</Button>
+						) }
+						<p className="adaptours-editor-note">
+							{ __(
+								'La distance et la bande d’infos sous la carte (décalage, visa, monnaie, langue) se remplissent dans la fiche de cette destination, plus bas sur cette page.',
 								'adaptours'
 							) }
-						/>
+						</p>
 					</PanelBody>
 				</InspectorControls>
 

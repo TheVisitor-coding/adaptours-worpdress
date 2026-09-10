@@ -31,7 +31,7 @@ if ( ! $destination_id && isset( $_GET['post_id'] ) ) { // phpcs:ignore WordPres
 	$destination_id = (int) $_GET['post_id']; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 }
 
-$items = adaptours_get_destination_gallery_items( (int) $destination_id );
+$items = adaptours_get_destination_gallery_items( (int) $destination_id, (array) ( $attributes['gallery'] ?? array() ) );
 
 // Aucune image : on masque la section.
 if ( empty( $items ) ) {

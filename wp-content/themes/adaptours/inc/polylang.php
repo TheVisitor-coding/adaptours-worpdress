@@ -51,18 +51,13 @@ add_filter( 'pll_get_taxonomies', 'adaptours_pll_taxonomies' );
 function adaptours_pll_copy_post_metas( $metas ) {
 	// Destination.
 	$metas[] = 'prix_a_partir_de';
-	$metas[] = '_adaptours_gallery_ids';
 	$metas[] = 'coup_de_coeur';
 	$metas[] = 'coordonnees';
 	$metas[] = 'nuits_sur_place';
 	$metas[] = 'voyageurs_min';
 	$metas[] = 'voyageurs_max';
-	$metas[] = 'carte_image';
 	$metas[] = 'distance_km';
 	$metas[] = 'monnaie_code';
-	for ( $i = 1; $i <= 4; $i++ ) {
-		$metas[] = "accessibility_card_{$i}_icon";
-	}
 
 	// Avis.
 	$metas[] = 'note';

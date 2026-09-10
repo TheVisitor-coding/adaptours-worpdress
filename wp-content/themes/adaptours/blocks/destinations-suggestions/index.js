@@ -1,15 +1,21 @@
 /**
  * Bloc adaptours/destinations-suggestions — composant d'édition.
  *
- * Textes éditoriaux (surtitre / titre / description / bouton) dans le panneau latéral ;
- * les destinations affichées sont lues côté serveur depuis la fiche. Aperçu ServerSideRender.
+ * Tout se règle dans le panneau latéral : textes, bouton et destinations affichées.
+ * Aperçu ServerSideRender.
  */
 
 import { registerBlockType } from '@wordpress/blocks';
 import { useBlockProps, InspectorControls } from '@wordpress/block-editor';
-import { PanelBody, TextControl, TextareaControl } from '@wordpress/components';
+import {
+	PanelBody,
+	TextControl,
+	TextareaControl,
+	ComboboxControl,
+} from '@wordpress/components';
 import ServerSideRender from '@wordpress/server-side-render';
 import { useSelect } from '@wordpress/data';
+import { store as coreStore } from '@wordpress/core-data';
 import { __ } from '@wordpress/i18n';
 import metadata from './block.json';
 
@@ -23,6 +29,39 @@ registerBlockType( metadata.name, {
 			( select ) => select( 'core/editor' )?.getCurrentPostId(),
 			[]
 		);
+
+		const destinations = useSelect(
+			( select ) =>
+				select( coreStore ).getEntityRecords( 'postType', 'destination', {
+					per_page: -1,
+					status: 'publish',
+					_fields: 'id,title',
+					orderby: 'title',
+					order: 'asc',
+				} ),
+			[]
+		);
+
+		const options = [
+			{ value: '0', label: __( '— Aucune —', 'adaptours' ) },
+			...( destinations || [] )
+				.filter( ( d ) => d.id !== postId )
+				.map( ( d ) => ( {
+					value: String( d.id ),
+					label: d.title?.rendered || `#${ d.id }`,
+				} ) ),
+		];
+
+		const choisies = attributes.suggestion_ids || [];
+		const setSlot = ( index, valeur ) => {
+			const suite = [ 0, 1, 2, 3 ].map( ( i ) =>
+				i === index ? valeur : Number( choisies[ i ] ) || 0
+			);
+			while ( suite.length && ! suite[ suite.length - 1 ] ) {
+				suite.pop();
+			}
+			setAttributes( { suggestion_ids: suite } );
+		};
 
 		return (
 			<>
@@ -71,9 +110,20 @@ registerBlockType( metadata.name, {
 								'adaptours'
 							) }
 						/>
+					</PanelBody>
+					<PanelBody title={ __( 'Destinations affichées', 'adaptours' ) }>
+						{ [ 0, 1, 2, 3 ].map( ( i ) => (
+							<ComboboxControl
+								key={ i }
+								label={ `${ __( 'Destination', 'adaptours' ) } ${ i + 1 }` }
+								value={ String( choisies[ i ] || 0 ) }
+								options={ options }
+								onChange={ ( v ) => setSlot( i, v ? Number( v ) : 0 ) }
+							/>
+						) ) }
 						<p className="adaptours-editor-note">
 							{ __(
-								'Les destinations affichées se choisissent dans la fiche, champ « Destinations suggérées ».',
+								'Sans destination choisie, la section ne s’affiche pas sur le site.',
 								'adaptours'
 							) }
 						</p>

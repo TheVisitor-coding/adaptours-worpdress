@@ -160,5 +160,23 @@ function adaptours_enqueue_block_editor_assets() {
 			(string) filemtime( $css_path )
 		);
 	}
+
+	// Liste fermée d'icônes exposée une seule fois : sans ça chaque bloc qui propose un choix
+	// d'icône recopie inc/icons.php en dur dans son index.js. Le SVG accompagne le libellé pour
+	// que l'aperçu montre l'icône choisie.
+	$icons = array();
+	foreach ( adaptours_get_icons() as $slug => $label ) {
+		$icons[] = array(
+			'value' => $slug,
+			'label' => $label,
+			'svg'   => adaptours_icon_svg( $slug ),
+		);
+	}
+
+	wp_add_inline_script(
+		'wp-blocks',
+		'window.adaptoursIcons = ' . wp_json_encode( $icons ) . ';',
+		'before'
+	);
 }
 add_action( 'enqueue_block_editor_assets', 'adaptours_enqueue_block_editor_assets' );

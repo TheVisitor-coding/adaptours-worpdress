@@ -48,7 +48,6 @@ msgstr "Continent"
 #: archive-destination.php:99
 #: archive-destination.php:101
 #: inc/icons.php:25
-#: blocks/practical-card/index.js:26
 msgid "Budget"
 msgstr "Budget"
 
@@ -89,11 +88,11 @@ msgid_plural "%s avis"
 msgstr[0] "%s review"
 msgstr[1] "%s reviews"
 
-#: blocks/avis-spotlight/render.php:43
+#: blocks/avis-spotlight/render.php:46
 msgid "Témoignage en avant"
 msgstr "Featured testimonial"
 
-#: blocks/avis-spotlight/render.php:67
+#: blocks/avis-spotlight/render.php:70
 #: template-parts/card-avis.php:106
 msgid "PHOTO"
 msgstr "PHOTO"
@@ -143,7 +142,6 @@ msgid "dès %s"
 msgstr "from %s"
 
 #: blocks/destinations-suggestions/render.php:45
-#: inc/acf-config.php:346
 msgid "Destinations suggérées"
 msgstr "Suggested destinations"
 
@@ -185,11 +183,11 @@ msgid "100% sur mesure"
 msgstr "100% tailor-made"
 
 #: blocks/itinerary-step/render.php:28
-#: blocks/itinerary-step/index.js:58
+#: blocks/itinerary-step/index.js:99
 msgid "Jour"
 msgstr "Day"
 
-#: blocks/itinerary/render.php:27
+#: blocks/itinerary/render.php:31
 msgid "Programme du voyage"
 msgstr "Trip itinerary"
 
@@ -198,12 +196,12 @@ msgid "Chiffres clés"
 msgstr "Key figures"
 
 #: blocks/legal-info/render.php:16
-#: inc/options.php:174
+#: inc/options.php:202
 msgid "Forme juridique"
 msgstr "Legal form"
 
 #: blocks/legal-info/render.php:17
-#: inc/options.php:179
+#: inc/options.php:207
 msgid "SIRET"
 msgstr "SIRET"
 
@@ -212,7 +210,7 @@ msgid "NAF"
 msgstr "NAF"
 
 #: blocks/legal-info/render.php:19
-#: inc/options.php:188
+#: inc/options.php:216
 msgid "RCS"
 msgstr "RCS"
 
@@ -226,7 +224,7 @@ msgstr "Atout France"
 
 #: blocks/legal-info/render.php:40
 #: blocks/legal-info/render.php:41
-#: inc/options.php:171
+#: inc/options.php:199
 #: blocks/legal-info/index.js:17
 msgid "Informations légales"
 msgstr "Legal information"
@@ -236,17 +234,16 @@ msgstr "Legal information"
 msgid "Merci d’envoyer votre CV à"
 msgstr "Please send your CV to"
 
-#: blocks/section-accessibility/render.php:34
+#: blocks/section-accessibility/render.php:38
 #: inc/icons.php:29
-#: blocks/practical-card/index.js:30
 msgid "Accessibilité"
 msgstr "Accessibility"
 
-#: blocks/section-map/render.php:42
+#: blocks/section-map/render.php:44
 msgid "Carte du voyage"
 msgstr "Trip map"
 
-#: blocks/section-practical/render.php:27
+#: blocks/section-practical/render.php:31
 msgid "Ce qu’il faut savoir"
 msgstr "What you need to know"
 
@@ -282,340 +279,233 @@ msgstr "Available 24/7"
 msgid "Une équipe joignable, même à l’autre bout du monde."
 msgstr "A team you can reach, even on the other side of the world."
 
-#: inc/acf-config.php:58
+#: inc/acf-config.php:59
 msgid "Détails de la destination"
 msgstr "Destination details"
 
-#: inc/acf-config.php:62
+#: inc/acf-config.php:70
 msgid "Ville"
 msgstr "City"
 
-#: inc/acf-config.php:68
+#: inc/acf-config.php:106
 #: inc/helpers.php:295
 msgid "Durée"
 msgstr "Duration"
 
-#: inc/acf-config.php:74
+#: inc/acf-config.php:160
 msgid "Prix à partir de (€)"
 msgstr "Price from (€)"
 
-#: inc/acf-config.php:79
+#: inc/acf-config.php:165
 msgid "Montant numérique (sert au filtre budget de l’archive)."
 msgstr "Numeric amount (used by the budget filter on the archive)."
 
-#: inc/acf-config.php:83
+#: inc/acf-config.php:227
 #: template-parts/card-destination.php:117
 msgid "Coup de cœur"
 msgstr "Our favorite"
 
-#: inc/acf-config.php:90
+#: blocks/avis-spotlight/index.js:44
 msgid "Avis mis en avant"
 msgstr "Featured review"
 
-#: inc/acf-config.php:98
-msgid "Avis client à mettre en avant sur cette destination. Laissez vide pour ne rien afficher."
-msgstr "Customer review to feature on this destination. Leave empty to show nothing."
-
-#: inc/acf-config.php:104
+#: inc/acf-config.php:76
 msgid "Coordonnées GPS"
 msgstr "GPS coordinates"
 
-#: inc/acf-config.php:107
+#: inc/acf-config.php:79
 msgid "Affichées sous le titre, à côté de la ville (ex. : 8°25′S 115°11′E). Facultatif."
 msgstr "Shown under the title, next to the city (e.g. 8°25′S 115°11′E). Optional."
 
-#: inc/acf-config.php:111
-#: blocks/destination-gallery/index.js:53
+#: inc/acf-config.php:83
+#: blocks/destination-gallery/index.js:64
 msgid "Petite phrase manuscrite"
 msgstr "Short handwritten phrase"
 
-#: inc/acf-config.php:114
+#: inc/acf-config.php:86
 msgid "Courte phrase écrite à la main affichée près du titre (ex. : l’île qui s’adapte). Facultatif."
 msgstr "Short handwritten phrase shown near the title (e.g. the island that adapts). Optional."
 
-#: inc/acf-config.php:118
+#: inc/acf-config.php:90
 msgid "Phrase d’introduction"
 msgstr "Introduction sentence"
 
-#: inc/acf-config.php:123
+#: inc/acf-config.php:95
 msgid "Quelques lignes de présentation affichées sous le titre, en haut de la page."
 msgstr "A few introductory lines shown under the title, at the top of the page."
 
-#: inc/acf-config.php:128
+#: inc/acf-config.php:112
 msgid "Nombre de nuits sur place"
 msgstr "Number of nights on site"
 
-#: inc/acf-config.php:133
+#: inc/acf-config.php:117
 msgid "Affiché sous la durée (ex. : 9 nuits sur place)."
 msgstr "Shown under the duration (e.g. 9 nights on site)."
 
-#: inc/acf-config.php:137
+#: inc/acf-config.php:121
 #: inc/helpers.php:300
 msgid "Période idéale"
 msgstr "Best time to go"
 
-#: inc/acf-config.php:140
+#: inc/acf-config.php:124
 msgid "Meilleure période pour partir (ex. : Mai → Sep)."
 msgstr "Best time to travel (e.g. May → Sep)."
 
-#: inc/acf-config.php:144
+#: inc/acf-config.php:128
 msgid "Précision sur la saison"
 msgstr "Season detail"
 
-#: inc/acf-config.php:147
+#: inc/acf-config.php:131
 msgid "Petit complément affiché sous la période (ex. : saison sèche)."
 msgstr "Small note shown under the period (e.g. dry season)."
 
-#: inc/acf-config.php:151
+#: inc/acf-config.php:135
 msgid "Nombre de voyageurs (minimum)"
 msgstr "Number of travelers (minimum)"
 
-#: inc/acf-config.php:156
+#: inc/acf-config.php:140
 msgid "Taille de groupe minimum (ex. : 1)."
 msgstr "Minimum group size (e.g. 1)."
 
-#: inc/acf-config.php:160
+#: inc/acf-config.php:144
 msgid "Nombre de voyageurs (maximum)"
 msgstr "Number of travelers (maximum)"
 
-#: inc/acf-config.php:165
+#: inc/acf-config.php:149
 msgid "Taille de groupe maximum (ex. : 6)."
 msgstr "Maximum group size (e.g. 6)."
 
-#: inc/acf-config.php:169
+#: inc/acf-config.php:153
 #: inc/helpers.php:310
 msgid "Temps de vol moyen"
 msgstr "Average flight time"
 
-#: inc/acf-config.php:172
+#: inc/acf-config.php:156
 msgid "Durée de vol indicative (ex. : 2h)."
 msgstr "Indicative flight duration (e.g. 2h)."
 
-#: inc/acf-config.php:177
-msgid "Carte de la destination"
-msgstr "Destination map"
-
-#: inc/acf-config.php:183
-msgid "Image de la carte affichée dans le bloc « Carte du voyage ». Facultatif."
-msgstr "Map image shown in the “Trip map” block. Optional."
-
-#: inc/acf-config.php:187
+#: inc/acf-config.php:176
 msgid "Distance depuis Paris (km)"
 msgstr "Distance from Paris (km)"
 
-#: inc/acf-config.php:192
+#: inc/acf-config.php:181
 msgid "Distance à vol d’oiseau, en kilomètres (ex. : 11868). Affichée sous le texte de vol."
 msgstr "As-the-crow-flies distance, in kilometers (e.g. 11868). Shown under the flight text."
 
-#: inc/acf-config.php:196
+#: inc/acf-config.php:185
 #: inc/helpers.php:374
 #: inc/icons.php:23
-#: blocks/practical-card/index.js:24
 msgid "Décalage horaire"
 msgstr "Time difference"
 
-#: inc/acf-config.php:199
+#: inc/acf-config.php:188
 msgid "Affiché dans la bande sous la carte (ex. : +6h en été)."
 msgstr "Shown in the bar under the map (e.g. +6h in summer)."
 
-#: inc/acf-config.php:203
+#: inc/acf-config.php:192
 #: inc/helpers.php:378
 msgid "Visa"
 msgstr "Visa"
 
-#: inc/acf-config.php:206
+#: inc/acf-config.php:195
 msgid "Formalités d’entrée, en quelques mots (ex. : Sur place 35€)."
 msgstr "Entry requirements, in a few words (e.g. On arrival €35)."
 
-#: inc/acf-config.php:210
+#: inc/acf-config.php:199
 #: inc/helpers.php:382
 #: inc/icons.php:27
-#: blocks/practical-card/index.js:28
 msgid "Monnaie"
 msgstr "Currency"
 
-#: inc/acf-config.php:213
+#: inc/acf-config.php:202
 msgid "Nom de la monnaie locale (ex. : Rupiah)."
 msgstr "Name of the local currency (e.g. Rupiah)."
 
-#: inc/acf-config.php:217
+#: inc/acf-config.php:206
 msgid "Code de la monnaie"
 msgstr "Currency code"
 
-#: inc/acf-config.php:220
+#: inc/acf-config.php:209
 msgid "Code court de la monnaie (ex. : IDR). Facultatif."
 msgstr "Short currency code (e.g. IDR). Optional."
 
-#: inc/acf-config.php:224
+#: inc/acf-config.php:213
 msgid "Langue(s)"
 msgstr "Language(s)"
 
-#: inc/acf-config.php:227
+#: inc/acf-config.php:216
 msgid "Langue(s) parlée(s) sur place (ex. : Bahasa + anglais)."
 msgstr "Language(s) spoken locally (e.g. Bahasa + English)."
 
-#: inc/acf-config.php:232
-msgid "Accessibilité — texte d’introduction"
-msgstr "Accessibility — introduction text"
-
-#: inc/acf-config.php:237
-msgid "Quelques lignes affichées à gauche, à côté des cartes d’accessibilité."
-msgstr "A few lines shown on the left, next to the accessibility cards."
-
-#: inc/acf-config.php:241
-msgid "Carte 1 — icône"
-msgstr "Card 1 — icon"
-
-#: inc/acf-config.php:247
-#: inc/acf-config.php:273
-#: inc/acf-config.php:299
-#: inc/acf-config.php:325
-msgid "Choisissez une icône pour cette carte."
-msgstr "Choose an icon for this card."
-
-#: inc/acf-config.php:251
-msgid "Carte 1 — titre"
-msgstr "Card 1 — title"
-
-#: inc/acf-config.php:254
-#: inc/acf-config.php:280
-#: inc/acf-config.php:306
-#: inc/acf-config.php:332
-msgid "Titre court de la carte (ex. : Fauteuil roulant)."
-msgstr "Short card title (e.g. Wheelchair)."
-
-#: inc/acf-config.php:258
-msgid "Carte 1 — description"
-msgstr "Card 1 — description"
-
-#: inc/acf-config.php:263
-#: inc/acf-config.php:289
-#: inc/acf-config.php:315
-#: inc/acf-config.php:341
-msgid "Une phrase de détail. Laissez les 3 champs de la carte vides pour la masquer."
-msgstr "A detail sentence. Leave the card’s 3 fields empty to hide it."
-
-#: inc/acf-config.php:267
-msgid "Carte 2 — icône"
-msgstr "Card 2 — icon"
-
-#: inc/acf-config.php:277
-msgid "Carte 2 — titre"
-msgstr "Card 2 — title"
-
-#: inc/acf-config.php:284
-msgid "Carte 2 — description"
-msgstr "Card 2 — description"
-
-#: inc/acf-config.php:293
-msgid "Carte 3 — icône"
-msgstr "Card 3 — icon"
-
-#: inc/acf-config.php:303
-msgid "Carte 3 — titre"
-msgstr "Card 3 — title"
-
-#: inc/acf-config.php:310
-msgid "Carte 3 — description"
-msgstr "Card 3 — description"
-
-#: inc/acf-config.php:319
-msgid "Carte 4 — icône"
-msgstr "Card 4 — icon"
-
-#: inc/acf-config.php:329
-msgid "Carte 4 — titre"
-msgstr "Card 4 — title"
-
-#: inc/acf-config.php:336
-msgid "Carte 4 — description"
-msgstr "Card 4 — description"
-
-#: inc/acf-config.php:353
-msgid "Jusqu’à 4 destinations affichées en bas de page (« Vous aimerez aussi »). Laissez vide pour ne rien afficher."
-msgstr "Up to 4 destinations shown at the bottom of the page (“You may also like”). Leave empty to show nothing."
-
-#: inc/acf-config.php:387
+#: inc/acf-config.php:264
 msgid "Contenu de l’avis"
 msgstr "Review content"
 
-#: inc/acf-config.php:391
+#: inc/acf-config.php:268
 #: inc/devis.php:212
 msgid "Nom du voyageur"
 msgstr "Traveler name"
 
-#: inc/acf-config.php:395
+#: inc/acf-config.php:272
 msgid "Nom affiché sous l’avis (ex. : Claire M.)."
 msgstr "Name shown under the review (e.g. Claire M.)."
 
-#: inc/acf-config.php:399
+#: inc/acf-config.php:276
 msgid "Témoignage"
 msgstr "Testimonial"
 
-#: inc/acf-config.php:405
+#: inc/acf-config.php:282
 msgid "Le texte de l’avis."
 msgstr "The review text."
 
-#: inc/acf-config.php:409
+#: inc/acf-config.php:286
 msgid "Contexte"
 msgstr "Context"
 
-#: inc/acf-config.php:412
+#: inc/acf-config.php:289
 msgid "Petite précision affichée sous le nom (ex. : Voyage en famille)."
 msgstr "Small note shown under the name (e.g. Family trip)."
 
-#: inc/acf-config.php:416
+#: inc/acf-config.php:293
 msgid "Mois du voyage"
 msgstr "Month of travel"
 
-#: inc/acf-config.php:422
+#: inc/acf-config.php:299
 msgid "Mois et année du voyage."
 msgstr "Month and year of the trip."
 
-#: inc/acf-config.php:426
+#: inc/acf-config.php:303
 msgid "Note (sur 5)"
 msgstr "Rating (out of 5)"
 
-#: inc/acf-config.php:433
+#: inc/acf-config.php:310
 msgid "Note de 1 à 5 étoiles."
 msgstr "Rating from 1 to 5 stars."
 
-#: inc/acf-config.php:437
+#: inc/acf-config.php:314
 msgid "Destination liée"
 msgstr "Linked destination"
 
-#: inc/acf-config.php:445
+#: inc/acf-config.php:322
 msgid "Destination concernée par cet avis."
 msgstr "Destination this review relates to."
 
-#: inc/acf-config.php:449
+#: inc/acf-config.php:326
 msgid "Photo du voyageur"
 msgstr "Traveler photo"
 
-#: inc/acf-config.php:455
+#: inc/acf-config.php:332
 msgid "Photo du voyageur (facultatif)."
 msgstr "Traveler photo (optional)."
 
-#: inc/acf-config.php:459
+#: inc/acf-config.php:336
 #: blocks/avis-grid/index.js:77
 msgid "Avis du mois"
 msgstr "Review of the month"
 
-#: inc/acf-config.php:463
+#: inc/acf-config.php:340
 msgid "Affiche cet avis comme « avis du mois » sur la page d’accueil."
 msgstr "Show this review as the “review of the month” on the homepage."
-
-#: inc/acf-config.php:495
-msgid "Galerie Adaptours"
-msgstr "Adaptours gallery"
-
-#: inc/acf-config.php:499
-msgid "Badge « jour »"
-msgstr "“Day” badge"
-
-#: inc/acf-config.php:502
-msgid "Petit badge affiché sur la photo dans la galerie (ex. : Jour 2). Laissez vide pour ne rien afficher."
-msgstr "Small badge shown on the photo in the gallery (e.g. Day 2). Leave empty to show nothing."
 
 #: inc/archive-destination.php:28
 msgid "Moins de 2 000 €"
@@ -710,6 +600,7 @@ msgid "Autre"
 msgstr "Other"
 
 #: inc/cf7.php:213
+#: inc/options.php:43
 msgid "Message"
 msgstr "Message"
 
@@ -1205,7 +1096,7 @@ msgid "Nom"
 msgstr "Name"
 
 #: inc/devis.php:387
-#: inc/options.php:37
+#: inc/options.php:65
 msgid "Coordonnées"
 msgstr "Contact details"
 
@@ -1214,6 +1105,7 @@ msgid "Voyage"
 msgstr "Trip"
 
 #: inc/devis.php:397
+#: blocks/destinations-suggestions/index.js:118
 msgid "Destination"
 msgstr "Destination"
 
@@ -1262,23 +1154,6 @@ msgstr "New quote request"
 msgid "Sur-mesure / je ne sais pas encore"
 msgstr "Tailor-made / I don’t know yet"
 
-#: inc/gallery-metabox.php:25
-#: inc/gallery-metabox.php:164
-msgid "Galerie de la destination"
-msgstr "Destination gallery"
-
-#: inc/gallery-metabox.php:47
-msgid "Sélectionnez les images de la galerie depuis la médiathèque. L'ordre est conservé."
-msgstr "Select the gallery images from the media library. The order is kept."
-
-#: inc/gallery-metabox.php:61
-msgid "Sélectionner des images"
-msgstr "Select images"
-
-#: inc/gallery-metabox.php:64
-msgid "Tout retirer"
-msgstr "Remove all"
-
 #. translators: %d: nombre de nuits sur place.
 #: inc/helpers.php:280
 #, php-format
@@ -1298,7 +1173,7 @@ msgid "/ personne"
 msgstr "/ person"
 
 #: inc/helpers.php:339
-#: parts/header.php:63
+#: parts/header.php:65
 msgid "Demander un devis"
 msgstr "Request a quote"
 
@@ -1308,50 +1183,42 @@ msgstr "km as the crow flies"
 
 #: inc/helpers.php:386
 #: inc/icons.php:26
-#: blocks/practical-card/index.js:27
 msgid "Langue"
 msgstr "Language"
 
 #. translators: %d: note de 1 à 5.
-#: inc/helpers.php:661
+#: inc/helpers.php:749
 #, php-format
 msgid "Note : %d sur 5"
 msgstr "Rating: %d out of 5"
 
 #: inc/icons.php:21
-#: blocks/practical-card/index.js:22
 msgid "Visa / formalités"
 msgstr "Visa / formalities"
 
 #: inc/icons.php:22
-#: blocks/practical-card/index.js:23
 msgid "Santé"
 msgstr "Health"
 
 #: inc/icons.php:24
 #: inc/itinerary-tags.php:21
-#: blocks/practical-card/index.js:25
 msgid "Vol"
 msgstr "Flight"
 
 #: inc/icons.php:28
 #: inc/itinerary-tags.php:22
-#: blocks/practical-card/index.js:29
 msgid "Transport"
 msgstr "Transport"
 
 #: inc/icons.php:30
-#: blocks/practical-card/index.js:31
 msgid "Rythme adapté"
 msgstr "Adapted pace"
 
 #: inc/icons.php:31
-#: blocks/practical-card/index.js:32
 msgid "Accompagnement"
 msgstr "Support"
 
 #: inc/icons.php:32
-#: blocks/practical-card/index.js:33
 msgid "Confort"
 msgstr "Comfort"
 
@@ -1388,7 +1255,7 @@ msgid "Marche"
 msgstr "Walking"
 
 #: inc/menus.php:20
-#: parts/header.php:45
+#: parts/header.php:47
 msgid "Menu principal"
 msgstr "Main menu"
 
@@ -1400,66 +1267,66 @@ msgstr "Footer — Column 1"
 msgid "Footer — Colonne 2"
 msgstr "Footer — Column 2"
 
-#: inc/options.php:50
+#: inc/options.php:78
 msgid "Horaires d’appel"
 msgstr "Calling hours"
 
-#: inc/options.php:52
+#: inc/options.php:80
 msgid "Ex. « Lundi – Vendredi · 9h → 18h ». Traduisible (Polylang)."
 msgstr "E.g. “Monday – Friday · 9am → 6pm”. Translatable (Polylang)."
 
-#: inc/options.php:55
+#: inc/options.php:83
 msgid "Email de contact"
 msgstr "Contact e-mail"
 
-#: inc/options.php:59
+#: inc/options.php:87
 msgid "Délai de réponse"
 msgstr "Response time"
 
-#: inc/options.php:61
+#: inc/options.php:89
 msgid "Ex. « Réponse sous 24h ouvrées ». Traduisible (Polylang)."
 msgstr "E.g. “Reply within 24 business hours”. Translatable (Polylang)."
 
-#: inc/options.php:64
+#: inc/options.php:92
 msgid "Adresse postale"
 msgstr "Postal address"
 
-#: inc/options.php:70
+#: inc/options.php:98
 msgid "Liens internes"
 msgstr "Internal links"
 
-#: inc/options.php:95
+#: inc/options.php:123
 msgid "Réseaux sociaux"
 msgstr "Social networks"
 
-#: inc/options.php:112
+#: inc/options.php:140
 msgid "Avis Google"
 msgstr "Google reviews"
 
-#: inc/options.php:115
+#: inc/options.php:143
 msgid "Note Google (★)"
 msgstr "Google rating (★)"
 
-#: inc/options.php:117
+#: inc/options.php:145
 msgid "Saisie manuelle, ex. « 4.9 ». Fallback si pas d’API."
 msgstr "Manual entry, e.g. “4.9”. Fallback if no API."
 
-#: inc/options.php:120
+#: inc/options.php:148
 msgid "Nombre d’avis Google"
 msgstr "Number of Google reviews"
 
-#: inc/options.php:126
+#: inc/options.php:154
 msgid "Page Destinations"
 msgstr "Destinations page"
 
-#: inc/options.php:129
+#: inc/options.php:157
 #: blocks/avis-grid/index.js:50
 #: blocks/card-grid/index.js:64
 #: blocks/cards-numbered/index.js:62
 #: blocks/contact-form/index.js:19
-#: blocks/destination-gallery/index.js:33
+#: blocks/destination-gallery/index.js:44
 #: blocks/destinations-grid/index.js:64
-#: blocks/destinations-suggestions/index.js:32
+#: blocks/destinations-suggestions/index.js:71
 #: blocks/dual-cta/index.js:25
 #: blocks/dual-cta/index.js:59
 #: blocks/hero-contact/index.js:19
@@ -1473,8 +1340,8 @@ msgstr "Destinations page"
 #: blocks/recruitment/index.js:64
 #: blocks/recruitment/index.js:107
 #: blocks/rich-text/index.js:46
-#: blocks/section-accessibility/index.js:33
-#: blocks/section-map/index.js:36
+#: blocks/section-accessibility/index.js:47
+#: blocks/section-map/index.js:45
 #: blocks/section-practical/index.js:50
 #: blocks/section-promise/index.js:62
 #: blocks/team-grid/index.js:67
@@ -1482,46 +1349,49 @@ msgstr "Destinations page"
 msgid "Surtitre"
 msgstr "Small heading"
 
-#: inc/options.php:131
+#: inc/options.php:159
 msgid "Petit mot affiché au-dessus du titre. Laissez vide pour afficher « CATALOGUE »."
 msgstr "Small text shown above the title. Leave empty to show “CATALOG”."
 
-#: inc/options.php:134
+#: inc/options.php:162
 #: blocks/avis-grid/index.js:56
 #: blocks/card-grid-card/index.js:82
 #: blocks/card-grid/index.js:62
 #: blocks/cards-numbered/index.js:60
-#: blocks/destination-gallery/index.js:39
-#: blocks/destinations-suggestions/index.js:38
+#: blocks/destination-gallery/index.js:50
+#: blocks/destinations-suggestions/index.js:77
 #: blocks/founder-story/index.js:52
 #: blocks/hero-home/index.js:56
 #: blocks/hero-qsn/index.js:28
+#: blocks/itinerary-step/index.js:50
 #: blocks/itinerary/index.js:54
 #: blocks/media-text/index.js:87
 #: blocks/page-header/index.js:42
+#: blocks/practical-card/index.js:35
 #: blocks/process/index.js:21
 #: blocks/process/index.js:64
 #: blocks/rich-text/index.js:44
-#: blocks/section-accessibility/index.js:39
-#: blocks/section-map/index.js:42
+#: blocks/section-accessibility/index.js:53
+#: blocks/section-accessibility/index.js:86
+#: blocks/section-map/index.js:51
 #: blocks/section-practical/index.js:56
 #: blocks/section-promise/index.js:60
 msgid "Titre"
 msgstr "Title"
 
-#: inc/options.php:136
+#: inc/options.php:164
 msgid "Début du grand titre de la page. Laissez vide pour « Destinations »."
 msgstr "Start of the page’s main title. Leave empty for “Destinations”."
 
-#: inc/options.php:139
+#: inc/options.php:167
 #: blocks/avis-grid/index.js:61
 #: blocks/card-grid/index.js:75
 #: blocks/cards-numbered/index.js:73
 #: blocks/contact-form/index.js:30
 #: blocks/content-storytelling/index.js:63
-#: blocks/destination-gallery/index.js:44
+#: blocks/destination-gallery/index.js:55
 #: blocks/destinations-grid/index.js:74
-#: blocks/destinations-suggestions/index.js:43
+#: blocks/destinations-suggestions/index.js:82
 #: blocks/dual-cta/index.js:35
 #: blocks/dual-cta/index.js:69
 #: blocks/founder-story/index.js:64
@@ -1529,60 +1399,61 @@ msgstr "Start of the page’s main title. Leave empty for “Destinations”."
 #: blocks/hero-devis/index.js:35
 #: blocks/hero-home/index.js:69
 #: blocks/hero-qsn/index.js:41
-#: blocks/itinerary-step/index.js:44
+#: blocks/itinerary-step/index.js:55
 #: blocks/itinerary/index.js:59
 #: blocks/media-text/index.js:100
 #: blocks/page-header/index.js:55
 #: blocks/process/index.js:76
 #: blocks/quote/index.js:49
 #: blocks/rich-text/index.js:57
-#: blocks/section-accessibility/index.js:44
-#: blocks/section-map/index.js:51
+#: blocks/section-accessibility/index.js:58
+#: blocks/section-map/index.js:60
 #: blocks/section-practical/index.js:61
 #: blocks/section-promise/index.js:73
 #: blocks/team-intro/index.js:39
 msgid "Mot(s) en orange"
 msgstr "Word(s) in orange"
 
-#: inc/options.php:141
+#: inc/options.php:169
 msgid "Mot(s) affiché(s) en orange, à la suite du titre. Laissez vide pour « accessibles. »."
 msgstr "Word(s) shown in orange, after the title. Leave empty for “accessible.”."
 
-#: inc/options.php:144
+#: inc/options.php:172
 #: blocks/hero-contact/index.js:42
 #: blocks/hero-devis/index.js:41
 #: blocks/hero-home/index.js:89
 #: blocks/hero-qsn/index.js:55
 #: blocks/page-header/index.js:61
+#: blocks/section-accessibility/index.js:67
 msgid "Texte d’introduction"
 msgstr "Introduction text"
 
-#: inc/options.php:146
+#: inc/options.php:174
 msgid "Court texte de présentation, à droite du titre."
 msgstr "Short introductory text, to the right of the title."
 
-#: inc/options.php:149
+#: inc/options.php:177
 msgid "Phrase manuscrite"
 msgstr "Handwritten phrase"
 
-#: inc/options.php:176
+#: inc/options.php:204
 msgid "Ex. « SARL au capital de 10 000 € »."
 msgstr "E.g. “LLC with capital of €10,000”."
 
-#: inc/options.php:183
+#: inc/options.php:211
 msgid "Code NAF"
 msgstr "NAF code"
 
-#: inc/options.php:198
+#: inc/options.php:226
 msgid "N° Atout France"
 msgstr "Atout France no."
 
-#: inc/options.php:202
+#: inc/options.php:230
 msgid "Garantie APST"
 msgstr "APST guarantee"
 
-#: inc/options.php:231
-#: inc/options.php:232
+#: inc/options.php:259
+#: inc/options.php:260
 msgid "Coordonnées & liens"
 msgstr "Contact details & links"
 
@@ -1690,7 +1561,7 @@ msgstr "Legal links"
 msgid "Aller au contenu"
 msgstr "Skip to content"
 
-#: parts/header.php:39
+#: parts/header.php:41
 msgid "Menu"
 msgstr "Menu"
 
@@ -1779,43 +1650,46 @@ msgid "Automatique (avis du mois)"
 msgstr "Automatic (review of the month)"
 
 #: blocks/avis-grid/index.js:48
-#: blocks/destination-gallery/index.js:31
+#: blocks/destination-gallery/index.js:42
 #: blocks/destinations-grid/index.js:62
-#: blocks/destinations-suggestions/index.js:30
+#: blocks/destinations-suggestions/index.js:69
 #: blocks/itinerary/index.js:46
-#: blocks/section-accessibility/index.js:31
-#: blocks/section-map/index.js:34
+#: blocks/section-accessibility/index.js:45
+#: blocks/section-map/index.js:43
 #: blocks/section-practical/index.js:48
 msgid "Textes"
 msgstr "Texts"
 
 #: blocks/avis-grid/index.js:53
-#: blocks/destination-gallery/index.js:36
-#: blocks/destinations-suggestions/index.js:35
+#: blocks/destination-gallery/index.js:47
+#: blocks/destinations-suggestions/index.js:74
 #: blocks/hero-contact/index.js:22
 #: blocks/hero-devis/index.js:27
 #: blocks/hero-home/index.js:61
 #: blocks/hero-qsn/index.js:33
 #: blocks/itinerary/index.js:51
-#: blocks/section-accessibility/index.js:36
-#: blocks/section-map/index.js:39
+#: blocks/section-accessibility/index.js:50
+#: blocks/section-map/index.js:48
 #: blocks/section-practical/index.js:53
 #: blocks/section-promise/index.js:65
 msgid "Petit texte au-dessus du titre."
 msgstr "Small text above the title."
 
 #: blocks/avis-grid/index.js:64
-#: blocks/destination-gallery/index.js:47
-#: blocks/destinations-suggestions/index.js:46
-#: blocks/section-accessibility/index.js:47
+#: blocks/destination-gallery/index.js:58
+#: blocks/destinations-suggestions/index.js:85
+#: blocks/section-accessibility/index.js:61
 #: blocks/section-practical/index.js:64
 msgid "Le ou les mots du titre à mettre en orange."
 msgstr "The word(s) of the title to put in orange."
 
 #: blocks/avis-grid/index.js:70
 #: blocks/cards-numbered-card/index.js:31
-#: blocks/destinations-suggestions/index.js:52
+#: blocks/destinations-suggestions/index.js:91
+#: blocks/itinerary-step/index.js:64
 #: blocks/itinerary/index.js:68
+#: blocks/practical-card/index.js:41
+#: blocks/section-accessibility/index.js:94
 #: blocks/section-practical/index.js:70
 msgid "Description"
 msgstr "Description"
@@ -1855,7 +1729,7 @@ msgstr "Sentence shown at the bottom of the section."
 
 #: blocks/avis-grid/index.js:102
 #: blocks/destinations-grid/index.js:84
-#: blocks/destinations-suggestions/index.js:60
+#: blocks/destinations-suggestions/index.js:99
 #: blocks/hero-qsn/index.js:62
 #: blocks/team-grid/index.js:114
 #: blocks/team-intro/index.js:56
@@ -1864,7 +1738,7 @@ msgstr "Button text"
 
 #: blocks/avis-grid/index.js:107
 #: blocks/destinations-grid/index.js:89
-#: blocks/destinations-suggestions/index.js:65
+#: blocks/destinations-suggestions/index.js:104
 #: blocks/hero-qsn/index.js:67
 #: blocks/team-grid/index.js:49
 #: blocks/team-intro/index.js:61
@@ -1875,16 +1749,11 @@ msgstr "Button link"
 msgid "Laissez vide pour aller vers la page Devis."
 msgstr "Leave empty to go to the Quote page."
 
-#: blocks/avis-spotlight/index.js:25
-msgid "L’avis affiché ici se choisit dans la fiche de cette destination, champ « Avis mis en avant »."
-msgstr "The review shown here is chosen on this destination’s page, in the “Featured review” field."
-
 #: blocks/card-grid-card/index.js:93
 msgid "Lien de la carte"
 msgstr "Card link"
 
 #: blocks/card-grid-card/index.js:38
-#: blocks/itinerary-step/index.js:96
 #: blocks/media-full/index.js:67
 #: blocks/media-full/index.js:69
 #: blocks/media-text/index.js:143
@@ -1994,17 +1863,14 @@ msgid "Laissez une ligne vide entre deux paragraphes."
 msgstr "Leave an empty line between two paragraphs."
 
 #: blocks/content-storytelling/index.js:75
+#: blocks/destination-gallery/index.js:70
 #: blocks/founder-story/index.js:106
 msgid "Photos"
 msgstr "Photos"
 
-#: blocks/destination-gallery/index.js:56
+#: blocks/destination-gallery/index.js:67
 msgid "Affichée à droite du titre, en écriture manuscrite."
 msgstr "Shown to the right of the title, in handwriting."
-
-#: blocks/destination-gallery/index.js:59
-msgid "Les photos se choisissent dans « Galerie de la destination », sur la fiche."
-msgstr "The photos are chosen in “Destination gallery”, on the destination page."
 
 #: blocks/destinations-grid/index.js:24
 msgid "Destination en grand (1re)"
@@ -2023,7 +1889,9 @@ msgid "Destination 4 (large)"
 msgstr "Destination 4 (wide)"
 
 #: blocks/destinations-grid/index.js:46
-#: blocks/practical-card/index.js:21
+#: blocks/destinations-suggestions/index.js:46
+#: blocks/practical-card/index.js:18
+#: blocks/section-accessibility/index.js:26
 msgid "— Aucune —"
 msgstr "— None —"
 
@@ -2032,6 +1900,7 @@ msgid "Laissez vide pour aller vers la liste des destinations."
 msgstr "Leave empty to go to the destinations list."
 
 #: blocks/destinations-grid/index.js:97
+#: blocks/destinations-suggestions/index.js:114
 msgid "Destinations affichées"
 msgstr "Displayed destinations"
 
@@ -2041,24 +1910,20 @@ msgstr "Displayed destinations"
 msgid "Choisissez %d destinations. La 1re s’affiche en grand à gauche."
 msgstr "Choose %d destinations. The 1st is shown large on the left."
 
-#: blocks/destinations-suggestions/index.js:55
+#: blocks/destinations-suggestions/index.js:94
 #: blocks/itinerary/index.js:71
 #: blocks/section-practical/index.js:73
 msgid "Texte affiché à droite du titre."
 msgstr "Text shown to the right of the title."
 
-#: blocks/destinations-suggestions/index.js:58
+#: blocks/destinations-suggestions/index.js:97
 #: blocks/hero-qsn/index.js:60
 msgid "Bouton"
 msgstr "Button"
 
-#: blocks/destinations-suggestions/index.js:69
+#: blocks/destinations-suggestions/index.js:108
 msgid "Laissez vide pour aller vers la liste de toutes les destinations."
 msgstr "Leave empty to go to the list of all destinations."
-
-#: blocks/destinations-suggestions/index.js:75
-msgid "Les destinations affichées se choisissent dans la fiche, champ « Destinations suggérées »."
-msgstr "The displayed destinations are chosen on the destination page, in the “Suggested destinations” field."
 
 #: blocks/devis-form/index.js:17
 msgid "Formulaire de devis"
@@ -2159,6 +2024,7 @@ msgstr "Change photo"
 #: blocks/hero-devis/index.js:57
 #: blocks/hero-home/index.js:36
 #: blocks/hero-qsn/index.js:84
+#: blocks/itinerary-step/index.js:79
 msgid "Choisir une photo"
 msgstr "Choose a photo"
 
@@ -2214,19 +2080,11 @@ msgstr "By default, leads to the Team section further down the page."
 msgid "Photo principale"
 msgstr "Main photo"
 
-#: blocks/itinerary-step/index.js:42
+#: blocks/itinerary-step/index.js:48
 msgid "Étape"
 msgstr "Step"
 
-#: blocks/itinerary-step/index.js:47
-msgid "Le ou les mots du titre de l’étape à mettre en orange (facultatif)."
-msgstr "The word(s) of the step title to put in orange (optional)."
-
-#: blocks/itinerary-step/index.js:70
-msgid "Titre de l’étape…"
-msgstr "Step title…"
-
-#: blocks/itinerary-step/index.js:78
+#: blocks/itinerary-step/index.js:68
 msgid "Que se passe-t-il ce jour-là ?"
 msgstr "What happens that day?"
 
@@ -2288,21 +2146,15 @@ msgstr "Your text…"
 
 #: blocks/card-grid-card/index.js:36
 #: blocks/cards-numbered-card/index.js:24
-#: blocks/practical-card/index.js:44
+#: blocks/practical-card/index.js:33
+#: blocks/section-map/index.js:78
 msgid "Carte"
 msgstr "Card"
 
-#: blocks/practical-card/index.js:46
+#: blocks/practical-card/index.js:47
+#: blocks/section-accessibility/index.js:106
 msgid "Icône"
 msgstr "Icon"
-
-#: blocks/practical-card/index.js:65
-msgid "Titre (ex. : Visa & formalités)"
-msgstr "Title (e.g. Visa & formalities)"
-
-#: blocks/practical-card/index.js:73
-msgid "Détail pratique…"
-msgstr "Practical detail…"
 
 #. translators: %d = numéro d'étape.
 #: blocks/process/index.js:17
@@ -2374,33 +2226,21 @@ msgstr "(site’s general e-mail)"
 msgid "Sous-titre…"
 msgstr "Subtitle…"
 
-#: blocks/section-accessibility/index.js:53
-msgid "Le texte d’introduction et les 4 cartes se remplissent dans la fiche de cette destination."
-msgstr "The introduction text and the 4 cards are filled in on this destination’s page."
-
-#: blocks/section-map/index.js:45
+#: blocks/section-map/index.js:54
 msgid "Par exemple « De Paris à ». Le mot suivant (la destination) se met en orange ci-dessous."
 msgstr "For example “From Paris to”. The next word (the destination) goes in orange below."
 
-#: blocks/section-map/index.js:54
+#: blocks/section-map/index.js:63
 msgid "Le nom de la destination, mis en orange à la fin du titre (ex. : Denpasar)."
 msgstr "The destination name, shown in orange at the end of the title (e.g. Denpasar)."
 
-#: blocks/section-map/index.js:60
+#: blocks/section-map/index.js:69
 msgid "Texte sur le vol"
 msgstr "Flight text"
 
-#: blocks/section-map/index.js:63
+#: blocks/section-map/index.js:72
 msgid "Quelques lignes sur le trajet, affichées à droite du titre."
 msgstr "A few lines about the journey, shown to the right of the title."
-
-#: blocks/section-map/index.js:69
-msgid "Distance"
-msgstr "Distance"
-
-#: blocks/section-map/index.js:72
-msgid "Laissez vide pour calculer automatiquement la distance à partir de la fiche destination."
-msgstr "Leave empty to compute the distance automatically from the destination page."
 
 #: blocks/section-promise/index.js:76
 msgid "La fin du titre, mise en avant en orange."
@@ -2912,75 +2752,75 @@ msgstr "tried-and-tested destinations"
 msgid "sur mesure"
 msgstr "tailor-made"
 
-#: inc/options.php:40
+#: inc/options.php:68
 msgid "Téléphone (affiché sur le site)"
 msgstr ""
 
-#: inc/options.php:42
+#: inc/options.php:70
 msgid "Numéro tel qu’il apparaît sur le site, ex. « 04 XX XX XX XX »."
 msgstr ""
 
-#: inc/options.php:45
+#: inc/options.php:73
 msgid "Téléphone (numéro cliquable)"
 msgstr ""
 
-#: inc/options.php:47
+#: inc/options.php:75
 msgid "Au format international, sans espaces, ex. « +33XXXXXXXXX ». Permet d’appeler d’un clic depuis un mobile."
 msgstr ""
 
-#: inc/options.php:73
+#: inc/options.php:101
 msgid "Lien vers la page Devis"
 msgstr ""
 
-#: inc/options.php:77
+#: inc/options.php:105
 msgid "Lien vers la page Contact"
 msgstr ""
 
-#: inc/options.php:81
+#: inc/options.php:109
 msgid "Lien vers les CGV"
 msgstr ""
 
-#: inc/options.php:85
+#: inc/options.php:113
 msgid "Lien vers les Mentions légales"
 msgstr ""
 
-#: inc/options.php:89
+#: inc/options.php:117
 msgid "Lien vers la Politique de confidentialité"
 msgstr ""
 
-#: inc/options.php:98
+#: inc/options.php:126
 msgid "Lien Facebook"
 msgstr ""
 
-#: inc/options.php:102
+#: inc/options.php:130
 msgid "Lien Instagram"
 msgstr ""
 
-#: inc/options.php:106
+#: inc/options.php:134
 msgid "Lien LinkedIn"
 msgstr ""
 
-#: inc/options.php:151
+#: inc/options.php:179
 msgid "Petite phrase manuscrite. Écrivez {n} à l’endroit où doit apparaître le nombre de voyages, ex. « {n} voyages prêts à partir » ; le {n} est remplacé automatiquement par le nombre réel."
 msgstr ""
 
-#: inc/options.php:185
+#: inc/options.php:213
 msgid "Code d’activité de l’entreprise, ex. « 7911Z ». Laissez vide pour ne pas l’afficher."
 msgstr ""
 
-#: inc/options.php:190
+#: inc/options.php:218
 msgid "Immatriculation au registre du commerce, ex. « Lyon B 123 456 789 ». Laissez vide pour ne pas l’afficher."
 msgstr ""
 
-#: inc/options.php:193
+#: inc/options.php:221
 msgid "Numéro de TVA"
 msgstr ""
 
-#: inc/options.php:195
+#: inc/options.php:223
 msgid "Numéro de TVA intracommunautaire, ex. « FR12 345678901 ». Laissez vide pour ne pas l’afficher."
 msgstr ""
 
-#: inc/options.php:204
+#: inc/options.php:232
 msgid "Si vous êtes adhérent, ex. « Adhérent APST — … ». Laissez vide sinon."
 msgstr ""
 
@@ -3226,11 +3066,6 @@ msgstr ""
 #: blocks/avis-spotlight/block.json
 msgctxt "block title"
 msgid "Fiche destination — avis en avant"
-msgstr ""
-
-#: blocks/avis-spotlight/block.json
-msgctxt "block description"
-msgid "Sur une fiche destination : met en avant l'avis choisi dans le champ « Avis mis en avant » de la destination. Aucun réglage ici, tout vient de la fiche."
 msgstr ""
 
 #: blocks/content-storytelling/block.json
@@ -3686,51 +3521,36 @@ msgid "<p>Une trentaine de guides, chauffeurs et hôtes répartis sur trois cont
 msgstr "<p>Around thirty guides, drivers and hosts spread across three continents. We meet every one of them, sleep in their homes and taste their cooking before recommending them to you.</p>"
 
 #: inc/block-default-strings.php:89
-msgctxt "adaptours/page-header:title_part_1"
-msgid "Page de"
-msgstr "Rich content"
-
-#: inc/block-default-strings.php:90
-msgctxt "adaptours/page-header:title_part_2"
-msgid "contenu riche"
-msgstr "page"
-
-#: inc/block-default-strings.php:91
-msgctxt "adaptours/page-header:description"
-msgid "Cette page rassemble les briques de contenu standard du site Adaptours. Chacune est conçue pour être réutilisable, lisible, et combinable librement pour assembler une page éditoriale, une destination, une page de conseils."
-msgstr "This page brings together the standard content blocks of the Adaptours site. Each one is designed to be reusable, readable and freely combined to build an editorial page, a destination or an advice page."
-
-#: inc/block-default-strings.php:92
 msgctxt "adaptours/process:eyebrow"
 msgid "Comment ça marche"
 msgstr "How it works"
 
-#: inc/block-default-strings.php:93
+#: inc/block-default-strings.php:90
 msgctxt "adaptours/process:title_part_1"
 msgid "Du"
 msgstr "From the"
 
-#: inc/block-default-strings.php:94
+#: inc/block-default-strings.php:91
 msgctxt "adaptours/process:title_part_2"
 msgid "premier mot au dernier souvenir."
 msgstr "first word to the last memory."
 
-#: inc/block-default-strings.php:95
+#: inc/block-default-strings.php:92
 msgctxt "adaptours/process:description"
 msgid "Une fois votre demande envoyée, voici exactement ce qui se passe. Pas de mauvaise surprise, pas de zone grise."
 msgstr "Once your request is sent, here is exactly what happens. No unpleasant surprises, no grey areas."
 
-#: inc/block-default-strings.php:96
+#: inc/block-default-strings.php:93
 msgctxt "adaptours/process:process_1_title"
 msgid "Dites-nous où vous rêvez d’aller"
 msgstr "Tell us where you dream of going"
 
-#: inc/block-default-strings.php:97
+#: inc/block-default-strings.php:94
 msgctxt "adaptours/process:process_1_description"
 msgid "Un formulaire ou un appel. On écoute, on prend des notes, on pose des questions. Premier échange sous 48h. Le devis, lui, demande un peu plus de temps : tout est fait sur mesure."
 msgstr "A form or a call. We listen, take notes, ask questions. First exchange within 48 hours. The quote itself takes a little longer: everything is made to measure."
 
-#: inc/block-default-strings.php:98
+#: inc/block-default-strings.php:95
 msgctxt "adaptours/process:process_1_features"
 msgid ""
 "Premier échange gratuit\n"
@@ -3741,22 +3561,22 @@ msgstr ""
 "Reply within 48h\n"
 "No commitment"
 
-#: inc/block-default-strings.php:99
+#: inc/block-default-strings.php:96
 msgctxt "adaptours/process:process_1_meta"
 msgid "~ 30 min d’échange"
 msgstr "~ 30 min conversation"
 
-#: inc/block-default-strings.php:100
+#: inc/block-default-strings.php:97
 msgctxt "adaptours/process:process_2_title"
 msgid "On organise tout, dans le détail"
 msgstr "We organize everything, down to the detail"
 
-#: inc/block-default-strings.php:101
+#: inc/block-default-strings.php:98
 msgctxt "adaptours/process:process_2_description"
 msgid "Vols, hébergement adapté, matériel médical, soins, transferts, activités. Chaque ligne du voyage est validée avec vous avant de partir."
 msgstr "Flights, accessible accommodation, medical equipment, care, transfers, activities. Every line of the trip is confirmed with you before departure."
 
-#: inc/block-default-strings.php:102
+#: inc/block-default-strings.php:99
 msgctxt "adaptours/process:process_2_features"
 msgid ""
 "Vols + transferts adaptés\n"
@@ -3767,22 +3587,22 @@ msgstr ""
 "Accommodation checked on site\n"
 "Tailor-made medical equipment"
 
-#: inc/block-default-strings.php:103
+#: inc/block-default-strings.php:100
 msgctxt "adaptours/process:process_2_meta"
 msgid "~ 2 à 4 semaines"
 msgstr "~ 2 to 4 weeks"
 
-#: inc/block-default-strings.php:104
+#: inc/block-default-strings.php:101
 msgctxt "adaptours/process:process_3_title"
 msgid "Partez l’esprit tranquille"
 msgstr "Set off with peace of mind"
 
-#: inc/block-default-strings.php:105
+#: inc/block-default-strings.php:102
 msgctxt "adaptours/process:process_3_description"
 msgid "Équipe sur place formée, joignable 24/7. Carnet de route personnalisé dans votre valise. Au retour, on prend des nouvelles."
 msgstr "A trained team on site, reachable 24/7. A personalized travel book in your suitcase. Once you are home, we check in."
 
-#: inc/block-default-strings.php:106
+#: inc/block-default-strings.php:103
 msgctxt "adaptours/process:process_3_features"
 msgid ""
 "Accompagnant local formé\n"
@@ -3793,127 +3613,127 @@ msgstr ""
 "24/7 assistance in French\n"
 "Post-trip follow-up"
 
-#: inc/block-default-strings.php:107
+#: inc/block-default-strings.php:104
 msgctxt "adaptours/process:process_3_meta"
 msgid "jusqu’au retour"
 msgstr "until you are home"
 
-#: inc/block-default-strings.php:108
+#: inc/block-default-strings.php:105
 msgctxt "adaptours/quote:quote"
 msgid "On nous a livré un voyage cousu main, jusqu’au moindre détail. Et surtout : on a senti une équipe qui répondait, vraiment, quand il y a eu un imprévu."
 msgstr "They delivered a trip tailored by hand, down to the smallest detail. And above all: we felt a team that answered, truly answered, when something unexpected came up."
 
-#: inc/block-default-strings.php:109
+#: inc/block-default-strings.php:106
 msgctxt "adaptours/quote:quote_accent"
 msgid "cousu main"
 msgstr "tailored by hand"
 
-#: inc/block-default-strings.php:110
+#: inc/block-default-strings.php:107
 msgctxt "adaptours/recruitment:eyebrow"
 msgid "Nous rejoindre"
 msgstr "Join us"
 
-#: inc/block-default-strings.php:111
+#: inc/block-default-strings.php:108
 msgctxt "adaptours/recruitment:title_part_1"
 msgid "Adaptours recherche des"
 msgstr "Adaptours is looking for"
 
-#: inc/block-default-strings.php:112
+#: inc/block-default-strings.php:109
 msgctxt "adaptours/recruitment:title_part_2"
 msgid "accompagnateurs."
 msgstr "travel companions."
 
-#: inc/block-default-strings.php:113
+#: inc/block-default-strings.php:110
 msgctxt "adaptours/recruitment:description"
 msgid "Vous partez quelques jours, parfois quelques semaines, avec un petit groupe. Vous veillez à ce que tout se passe bien, du transfert aéroport jusqu’au dernier verre, le soir, sur la terrasse. C’est exigeant, c’est humain, et ça ne ressemble à aucun autre métier."
 msgstr "You leave for a few days, sometimes a few weeks, with a small group. You make sure everything goes well, from the airport transfer to the last drink on the terrace in the evening. It is demanding, it is deeply human, and it is like no other job."
 
-#: inc/block-default-strings.php:114
+#: inc/block-default-strings.php:111
 msgctxt "adaptours/recruitment:conditions_eyebrow"
 msgid "Conditions"
 msgstr "Requirements"
 
-#: inc/block-default-strings.php:115
+#: inc/block-default-strings.php:112
 msgctxt "adaptours/recruitment:conditions_title_1"
 msgid "Vous remplissez impérativement"
 msgstr "You must meet"
 
-#: inc/block-default-strings.php:116
+#: inc/block-default-strings.php:113
 msgctxt "adaptours/recruitment:conditions_title_2"
 msgid "ces conditions."
 msgstr "these requirements."
 
-#: inc/block-default-strings.php:117
+#: inc/block-default-strings.php:114
 msgctxt "adaptours/recruitment:conditions_subtitle"
 msgid "Pas un CV-type, mais quelques points sur lesquels on ne transige pas."
 msgstr "Not a standard CV, but a few points we will not compromise on."
 
-#: inc/block-default-strings.php:118
+#: inc/block-default-strings.php:115
 msgctxt "adaptours/rich-text:title_part_1"
 msgid "Titre de la"
 msgstr "Section"
 
-#: inc/block-default-strings.php:119
+#: inc/block-default-strings.php:116
 msgctxt "adaptours/rich-text:title_part_2"
 msgid "section"
 msgstr "title"
 
-#: inc/block-default-strings.php:120
+#: inc/block-default-strings.php:117
 msgctxt "adaptours/section-accessibility:eyebrow"
 msgid "Accessibilité"
 msgstr "Accessibility"
 
-#: inc/block-default-strings.php:121
+#: inc/block-default-strings.php:118
 msgctxt "adaptours/section-accessibility:title"
 msgid "Pensé pour tous, quel que soit votre rythme."
 msgstr "Designed for everyone, whatever your pace."
 
-#: inc/block-default-strings.php:122
+#: inc/block-default-strings.php:119
 msgctxt "adaptours/section-accessibility:title_accent"
 msgid "tous"
 msgstr "everyone"
 
-#: inc/block-default-strings.php:123
+#: inc/block-default-strings.php:120
 msgctxt "adaptours/section-map:eyebrow"
 msgid "Sur la carte"
 msgstr "On the map"
 
-#: inc/block-default-strings.php:124
+#: inc/block-default-strings.php:121
 msgctxt "adaptours/section-map:title"
 msgid "De Paris à"
 msgstr "From Paris to"
 
-#: inc/block-default-strings.php:125
+#: inc/block-default-strings.php:122
 msgctxt "adaptours/section-practical:eyebrow"
 msgid "Pratique"
 msgstr "Practical"
 
-#: inc/block-default-strings.php:126
+#: inc/block-default-strings.php:123
 msgctxt "adaptours/section-practical:title"
 msgid "Ce qu’il faut savoir."
 msgstr "What you need to know."
 
-#: inc/block-default-strings.php:127
+#: inc/block-default-strings.php:124
 msgctxt "adaptours/section-practical:title_accent"
 msgid "savoir"
 msgstr "know"
 
-#: inc/block-default-strings.php:128
+#: inc/block-default-strings.php:125
 msgctxt "adaptours/section-promise:eyebrow"
 msgid "Pourquoi Adaptours"
 msgstr "Why Adaptours"
 
-#: inc/block-default-strings.php:129
+#: inc/block-default-strings.php:126
 msgctxt "adaptours/section-promise:title_part_1"
 msgid "Le voyage, pensé"
 msgstr "Travel, designed"
 
-#: inc/block-default-strings.php:130
+#: inc/block-default-strings.php:127
 msgctxt "adaptours/section-promise:title_part_2"
 msgid "autour de vous."
 msgstr "around you."
 
-#: inc/block-default-strings.php:131
+#: inc/block-default-strings.php:128
 msgctxt "adaptours/section-promise:description"
 msgid ""
 "Adaptours, c’est d’abord des personnes. Des voyageurs en situation de handicap, des proches aidants, des familles, des seniors. Et derrière, une équipe qui croit qu’aucune mobilité ne devrait empêcher de partir.\n"
@@ -3924,99 +3744,99 @@ msgstr ""
 "\n"
 "We do not offer trips that are “adapted” in the medical sense of the word. Together with you, we design a stay built around your pace, your equipment, your wishes and those of the people traveling with you."
 
-#: inc/block-default-strings.php:132
+#: inc/block-default-strings.php:129
 msgctxt "adaptours/team-grid:eyebrow"
 msgid "L’équipe"
 msgstr "The team"
 
-#: inc/block-default-strings.php:133
+#: inc/block-default-strings.php:130
 msgctxt "adaptours/team-grid:title_part_1"
 msgid "Des personnes"
 msgstr "Experienced,"
 
-#: inc/block-default-strings.php:134
+#: inc/block-default-strings.php:131
 msgctxt "adaptours/team-grid:title_part_2"
 msgid "expérimentées et motivées"
 msgstr "committed people"
 
-#: inc/block-default-strings.php:135
+#: inc/block-default-strings.php:132
 msgctxt "adaptours/team-grid:description"
 msgid "On ne recrute pas sur un CV. On recrute sur une histoire : quelqu’un qui a déjà aidé un proche à voyager, qui sait ce que ça veut dire d’attendre une réponse. Voici qui décroche quand vous appelez."
 msgstr "We do not hire on a CV. We hire on a story: someone who has already helped a loved one travel, who knows what it means to wait for an answer. Here is who picks up when you call."
 
-#: inc/block-default-strings.php:136
+#: inc/block-default-strings.php:133
 msgctxt "adaptours/team-grid:band_text"
 msgid "on recrute, par curiosité ?"
 msgstr "we are hiring, curious?"
 
-#: inc/block-default-strings.php:137
+#: inc/block-default-strings.php:134
 msgctxt "adaptours/team-grid:cta_label"
 msgid "Voir les conditions"
 msgstr "See the requirements"
 
-#: inc/block-default-strings.php:138
+#: inc/block-default-strings.php:135
 msgctxt "adaptours/team-intro:eyebrow"
 msgid "L’équipe"
 msgstr "The team"
 
-#: inc/block-default-strings.php:139
+#: inc/block-default-strings.php:136
 msgctxt "adaptours/team-intro:title_part_1"
 msgid "Trois personnes,"
 msgstr "Three people,"
 
-#: inc/block-default-strings.php:140
+#: inc/block-default-strings.php:137
 msgctxt "adaptours/team-intro:title_part_2"
 msgid "et 19 ans à repenser le voyage."
 msgstr "and 19 years rethinking travel."
 
-#: inc/block-default-strings.php:141
+#: inc/block-default-strings.php:138
 msgctxt "adaptours/team-intro:paragraph_1"
 msgid "Adaptours est née d’un constat simple : voyager avec un handicap, ou accompagner un proche dépendant, c’était jusqu’ici un parcours du combattant. On a décidé que ça n’avait plus lieu d’être."
 msgstr "Adaptours was born from a simple observation: traveling with a disability, or accompanying a dependent relative, had always been an uphill battle. We decided that had gone on long enough."
 
-#: inc/block-default-strings.php:142
+#: inc/block-default-strings.php:139
 msgctxt "adaptours/team-intro:paragraph_2"
 msgid "Adaptours a été fondée en 2007 par Hervé Guichard, puis reprise en 2024 par Caroline, qu’il a formée. Aujourd’hui l’équipe compte 3 personnes et une trentaine de destinations testées sur le terrain. Chaque voyage est pensé un par un : on ne fait pas de volume, on fait du juste."
 msgstr "Adaptours was founded in 2007 by Hervé Guichard, then taken over in 2024 by Caroline, whom he trained. Today the team counts 3 people and around thirty destinations tested in the field. Every trip is designed one by one: we do not do volume, we do it right."
 
-#: inc/block-default-strings.php:143
+#: inc/block-default-strings.php:140
 msgctxt "adaptours/team-intro:cta_label"
 msgid "Voir l’équipe"
 msgstr "Meet the team"
 
-#: inc/enqueue.php:141
+#: inc/enqueue.php:113
 msgid "Diminuer"
 msgstr "Decrease"
 
-#: inc/enqueue.php:142
+#: inc/enqueue.php:114
 msgid "Augmenter"
 msgstr "Increase"
 
-#: inc/options.php:154
+#: inc/options.php:182
 #: inc/seo-fields.php:174
 #: inc/seo-fields.php:327
 msgid "Titre dans Google"
 msgstr ""
 
-#: inc/options.php:156
+#: inc/options.php:184
 msgid "Titre de la page Destinations dans les résultats Google, 60 caractères maximum. Laissez vide pour « Destinations – nom du site »."
 msgstr ""
 
-#: inc/options.php:159
+#: inc/options.php:187
 #: inc/seo-fields.php:200
 #: inc/seo-fields.php:342
 msgid "Description dans Google"
 msgstr ""
 
-#: inc/options.php:161
+#: inc/options.php:189
 msgid "Description de la page Destinations dans les résultats Google, 160 caractères maximum. Laissez vide pour réutiliser le texte d’introduction ci-dessus."
 msgstr ""
 
-#: inc/options.php:164
+#: inc/options.php:192
 msgid "Suffixe des titres destination"
 msgstr ""
 
-#: inc/options.php:166
+#: inc/options.php:194
 msgid "Ajouté après le nom du pays dans le titre Google de chaque fiche destination, ex. « Maroc - Adaptours voyages adaptés personnes mobilité réduite ». Laissez vide pour utiliser le suffixe par défaut du thème. Ne concerne pas les fiches dont le titre est saisi à la main."
 msgstr ""
 
@@ -4055,3 +3875,148 @@ msgstr ""
 #: inc/seo.php:124
 msgid "Adaptours voyages adaptés personnes mobilité réduite"
 msgstr "Adaptours accessible travel for people with reduced mobility"
+
+#: inc/acf-config.php:63
+msgid "En haut de la fiche"
+msgstr ""
+
+#: inc/acf-config.php:99
+msgid "Bande d’informations sous le titre"
+msgstr ""
+
+#: inc/acf-config.php:169
+msgid "Le pays en bref, sous la carte"
+msgstr ""
+
+#: inc/acf-config.php:220
+msgid "Dans la liste des destinations"
+msgstr ""
+
+#: inc/options.php:40
+msgid "Bandeau d’annonce"
+msgstr ""
+
+#: inc/options.php:45
+msgid "Le bandeau s’affiche en haut de toutes les pages dès que ce champ est rempli. Videz-le pour le faire disparaître. Ex. « 5 nouvelles destinations en Asie ». Si le site est traduit, pensez à repasser par Langues → Traductions des chaînes après chaque modification, sinon le texte français s’affiche aussi en anglais et en espagnol."
+msgstr ""
+
+#: inc/options.php:48
+msgid "Lien (facultatif)"
+msgstr ""
+
+#: inc/options.php:50
+msgid "Page vers laquelle le bandeau renvoie, ex. « /destinations/ ». Laissez vide pour un bandeau sans lien."
+msgstr ""
+
+#: inc/options.php:53
+msgid "Texte du lien"
+msgstr ""
+
+#: inc/options.php:55
+msgid "Ex. « Voir les destinations ». Sans texte, le lien n’apparaît pas."
+msgstr ""
+
+#: inc/options.php:58
+msgid "Dernier jour d’affichage"
+msgstr ""
+
+#: inc/options.php:60
+msgid "Le bandeau disparaît tout seul le lendemain de cette date. Laissez vide pour l’afficher sans limite de temps."
+msgstr ""
+
+#: blocks/avis-spotlight/index.js:34
+msgid "— Aucun avis —"
+msgstr ""
+
+#: blocks/avis-spotlight/index.js:46
+msgid "Avis affiché"
+msgstr ""
+
+#: blocks/avis-spotlight/index.js:52
+msgid "Sans avis choisi, la section ne s’affiche pas sur le site."
+msgstr ""
+
+#: blocks/destination-gallery/index.js:89
+msgid "Modifier les photos"
+msgstr ""
+
+#: blocks/destination-gallery/index.js:90
+msgid "Choisir des photos"
+msgstr ""
+
+#. translators: %d : numéro de la photo.
+#: blocks/destination-gallery/index.js:99
+#, js-format
+msgid "Photo %d — badge"
+msgstr ""
+
+#: blocks/destination-gallery/index.js:105
+msgid "Le badge s’affiche sur la photo (ex. : Jour 2). Laissez vide pour ne rien afficher. Sans photo, la section ne s’affiche pas sur le site."
+msgstr ""
+
+#: blocks/destinations-suggestions/index.js:125
+msgid "Sans destination choisie, la section ne s’affiche pas sur le site."
+msgstr ""
+
+#: blocks/itinerary-step/index.js:58
+msgid "Ajouté à la fin du titre, en orange (facultatif)."
+msgstr ""
+
+#: blocks/itinerary-step/index.js:78
+msgid "Remplacer la photo"
+msgstr ""
+
+#: blocks/itinerary-step/index.js:90
+msgid "Retirer la photo"
+msgstr ""
+
+#: blocks/itinerary-step/index.js:107
+msgid "Étape à remplir dans le panneau de droite."
+msgstr ""
+
+#: blocks/practical-card/index.js:38
+msgid "Par exemple : Visa & formalités."
+msgstr ""
+
+#: blocks/practical-card/index.js:66
+msgid "Carte à remplir dans le panneau de droite."
+msgstr ""
+
+#: blocks/section-accessibility/index.js:71
+msgid "Quelques lignes affichées à gauche, à côté des cartes."
+msgstr ""
+
+#. translators: %d : numéro de la carte.
+#: blocks/section-accessibility/index.js:82
+#, js-format
+msgid "Carte %d"
+msgstr ""
+
+#: blocks/section-accessibility/index.js:91
+msgid "Par exemple : Fauteuil roulant."
+msgstr ""
+
+#: blocks/section-accessibility/index.js:100
+msgid "Laissez le titre et la description vides pour masquer cette carte."
+msgstr ""
+
+#: blocks/section-map/index.js:87
+msgid "Remplacer la carte"
+msgstr ""
+
+#: blocks/section-map/index.js:88
+msgid "Choisir une carte"
+msgstr ""
+
+#: blocks/section-map/index.js:99
+msgid "Retirer la carte"
+msgstr ""
+
+#: blocks/section-map/index.js:103
+msgid "La distance et la bande d’infos sous la carte (décalage, visa, monnaie, langue) se remplissent dans la fiche de cette destination, plus bas sur cette page."
+msgstr ""
+
+#: blocks/avis-spotlight/block.json
+msgctxt "block description"
+msgid "Sur une fiche destination : met en avant un avis client. L'avis se choisit dans le panneau de droite."
+msgstr ""

@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-02T10:03:24+00:00\n"
+"POT-Creation-Date: 2026-09-10T09:13:32+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: adaptours\n"
@@ -49,8 +49,6 @@ msgstr ""
 #: archive-destination.php:99
 #: archive-destination.php:101
 #: inc/icons.php:25
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:26
 msgid "Budget"
 msgstr ""
 
@@ -79,13 +77,11 @@ msgstr ""
 msgid "Aucune destination ne correspond à votre recherche."
 msgstr ""
 
-#: assets/build/blocks/avis-grid/render.php:85
 #: blocks/avis-grid/render.php:85
 msgid "Avis clients"
 msgstr ""
 
 #. translators: %s: nombre d'avis Google.
-#: assets/build/blocks/avis-grid/render.php:121
 #: blocks/avis-grid/render.php:121
 #, php-format
 msgid "%s avis"
@@ -93,53 +89,42 @@ msgid_plural "%s avis"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/build/blocks/avis-spotlight/render.php:43
-#: blocks/avis-spotlight/render.php:43
+#: blocks/avis-spotlight/render.php:46
 msgid "Témoignage en avant"
 msgstr ""
 
-#: assets/build/blocks/avis-spotlight/render.php:67
-#: blocks/avis-spotlight/render.php:67
+#: blocks/avis-spotlight/render.php:70
 #: template-parts/card-avis.php:106
 msgid "PHOTO"
 msgstr ""
 
-#: assets/build/blocks/contact-form/render.php:37
 #: blocks/contact-form/render.php:37
 msgid "Adresse"
 msgstr ""
 
-#: assets/build/blocks/contact-form/render.php:44
 #: blocks/contact-form/render.php:44
 msgid "Par téléphone"
 msgstr ""
 
-#: assets/build/blocks/contact-form/render.php:60
 #: blocks/contact-form/render.php:60
 msgid "Par e-mail"
 msgstr ""
 
-#: assets/build/blocks/contact-form/render.php:86
 #: blocks/contact-form/render.php:86
 msgid "Le formulaire de contact sera disponible très prochainement. En attendant, écrivez-nous directement par e-mail."
 msgstr ""
 
-#: assets/build/blocks/destination-gallery/render.php:46
 #: blocks/destination-gallery/render.php:46
 msgid "Galerie"
 msgstr ""
 
 #. translators: %s: légende de la photo.
-#: assets/build/blocks/destination-gallery/render.php:70
-#: assets/build/blocks/destination-gallery/render.php:105
 #: blocks/destination-gallery/render.php:70
 #: blocks/destination-gallery/render.php:105
 msgid "Photo de la galerie"
 msgstr ""
 
 #. translators: %s: légende de la photo.
-#: assets/build/blocks/destination-gallery/render.php:77
-#: assets/build/blocks/destination-gallery/render.php:105
 #: blocks/destination-gallery/render.php:77
 #: blocks/destination-gallery/render.php:105
 #, php-format
@@ -147,539 +132,398 @@ msgid "Agrandir : %s"
 msgstr ""
 
 #. translators: %s: légende de la photo.
-#: assets/build/blocks/destination-gallery/render.php:106
 #: blocks/destination-gallery/render.php:106
 msgid "Voir la photo"
 msgstr ""
 
 #. translators: %s = prix formaté, ex. « 2 490€ ».
-#: assets/build/blocks/destinations-grid/render.php:81
 #: blocks/destinations-grid/render.php:81
 #, php-format
 msgid "dès %s"
 msgstr ""
 
-#: assets/build/blocks/destinations-grid/render.php:83
 #: blocks/destinations-grid/render.php:83
 #: inc/helpers.php:337
 #: template-parts/card-destination.php:130
 msgid "/ personne"
 msgstr ""
 
-#: assets/build/blocks/destinations-suggestions/render.php:45
 #: blocks/destinations-suggestions/render.php:45
-#: inc/acf-config.php:346
 msgid "Destinations suggérées"
 msgstr ""
 
-#: assets/build/blocks/devis-form/render.php:25
 #: blocks/devis-form/render.php:25
 msgid "Le formulaire de devis sera disponible très prochainement. En attendant, écrivez-nous directement par e-mail."
 msgstr ""
 
-#: assets/build/blocks/dual-cta/render.php:44
 #: blocks/dual-cta/render.php:44
 msgid "Nous écrire"
 msgstr ""
 
-#: assets/build/blocks/hero-devis/render.php:43
 #: blocks/hero-devis/render.php:43
 #: parts/prefooter.php:25
 msgid "Réponse sous 48h"
 msgstr ""
 
-#: assets/build/blocks/hero-devis/render.php:47
 #: blocks/hero-devis/render.php:47
 msgid "Gratuit, sans engagement"
 msgstr ""
 
-#: assets/build/blocks/hero-devis/render.php:51
 #: blocks/hero-devis/render.php:51
 msgid "Données protégées"
 msgstr ""
 
-#: assets/build/blocks/hero-home/render.php:51
 #: blocks/hero-home/render.php:51
 msgid "19 ans d’expérience"
 msgstr ""
 
-#: assets/build/blocks/hero-home/render.php:55
 #: blocks/hero-home/render.php:55
 msgid "Hébergements vérifiés"
 msgstr ""
 
-#: assets/build/blocks/hero-home/render.php:59
 #: blocks/hero-home/render.php:59
 msgid "Matériel médical inclus"
 msgstr ""
 
-#: assets/build/blocks/hero-home/render.php:63
 #: blocks/hero-home/render.php:63
 msgid "100% sur mesure"
 msgstr ""
 
-#: assets/build/blocks/itinerary-step/render.php:28
 #: blocks/itinerary-step/render.php:28
-#: assets/build/blocks/itinerary-step/index.js:1
-#: blocks/itinerary-step/index.js:58
+#: blocks/itinerary-step/index.js:99
 msgid "Jour"
 msgstr ""
 
-#: assets/build/blocks/itinerary/render.php:27
-#: blocks/itinerary/render.php:27
+#: blocks/itinerary/render.php:31
 msgid "Programme du voyage"
 msgstr ""
 
-#: assets/build/blocks/kpi-bar/render.php:41
 #: blocks/kpi-bar/render.php:41
 msgid "Chiffres clés"
 msgstr ""
 
-#: assets/build/blocks/legal-info/render.php:16
 #: blocks/legal-info/render.php:16
 #: inc/options.php:202
 msgid "Forme juridique"
 msgstr ""
 
-#: assets/build/blocks/legal-info/render.php:17
 #: blocks/legal-info/render.php:17
 #: inc/options.php:207
 msgid "SIRET"
 msgstr ""
 
-#: assets/build/blocks/legal-info/render.php:18
 #: blocks/legal-info/render.php:18
 msgid "NAF"
 msgstr ""
 
-#: assets/build/blocks/legal-info/render.php:19
 #: blocks/legal-info/render.php:19
 #: inc/options.php:216
 msgid "RCS"
 msgstr ""
 
-#: assets/build/blocks/legal-info/render.php:20
 #: blocks/legal-info/render.php:20
 msgid "TVA intracommunautaire"
 msgstr ""
 
-#: assets/build/blocks/legal-info/render.php:21
 #: blocks/legal-info/render.php:21
 msgid "Atout France"
 msgstr ""
 
-#: assets/build/blocks/legal-info/render.php:40
-#: assets/build/blocks/legal-info/render.php:41
 #: blocks/legal-info/render.php:40
 #: blocks/legal-info/render.php:41
 #: inc/options.php:199
-#: assets/build/blocks/legal-info/index.js:1
 #: blocks/legal-info/index.js:17
 msgid "Informations légales"
 msgstr ""
 
-#: assets/build/blocks/recruitment/render.php:63
 #: blocks/recruitment/render.php:63
-#: assets/build/blocks/recruitment/index.js:1
 #: blocks/recruitment/index.js:93
 msgid "Merci d’envoyer votre CV à"
 msgstr ""
 
-#: assets/build/blocks/section-accessibility/render.php:34
-#: blocks/section-accessibility/render.php:34
+#: blocks/section-accessibility/render.php:38
 #: inc/icons.php:29
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:30
 msgid "Accessibilité"
 msgstr ""
 
-#: assets/build/blocks/section-map/render.php:42
-#: blocks/section-map/render.php:42
+#: blocks/section-map/render.php:44
 msgid "Carte du voyage"
 msgstr ""
 
-#: assets/build/blocks/section-practical/render.php:27
-#: blocks/section-practical/render.php:27
+#: blocks/section-practical/render.php:31
 msgid "Ce qu’il faut savoir"
 msgstr ""
 
-#: assets/build/blocks/section-promise/render.php:33
 #: blocks/section-promise/render.php:33
 msgid "L’humain d’abord"
 msgstr ""
 
-#: assets/build/blocks/section-promise/render.php:34
 #: blocks/section-promise/render.php:34
 msgid "Un interlocuteur dédié du devis au retour."
 msgstr ""
 
-#: assets/build/blocks/section-promise/render.php:38
 #: blocks/section-promise/render.php:38
 msgid "Vérifié sur le terrain"
 msgstr ""
 
-#: assets/build/blocks/section-promise/render.php:39
 #: blocks/section-promise/render.php:39
 msgid "Chaque hébergement testé par notre équipe."
 msgstr ""
 
-#: assets/build/blocks/section-promise/render.php:43
 #: blocks/section-promise/render.php:43
 msgid "Matériel inclus"
 msgstr ""
 
-#: assets/build/blocks/section-promise/render.php:44
 #: blocks/section-promise/render.php:44
 msgid "Fauteuil de plage, lève-personne, matériel médical."
 msgstr ""
 
-#: assets/build/blocks/section-promise/render.php:48
 #: blocks/section-promise/render.php:48
 msgid "Présents 24/7"
 msgstr ""
 
-#: assets/build/blocks/section-promise/render.php:49
 #: blocks/section-promise/render.php:49
 msgid "Une équipe joignable, même à l’autre bout du monde."
 msgstr ""
 
-#: inc/acf-config.php:58
+#: inc/acf-config.php:59
 msgid "Détails de la destination"
 msgstr ""
 
-#: inc/acf-config.php:62
+#: inc/acf-config.php:63
+msgid "En haut de la fiche"
+msgstr ""
+
+#: inc/acf-config.php:70
 msgid "Ville"
 msgstr ""
 
-#: inc/acf-config.php:68
+#: inc/acf-config.php:76
+msgid "Coordonnées GPS"
+msgstr ""
+
+#: inc/acf-config.php:79
+msgid "Affichées sous le titre, à côté de la ville (ex. : 8°25′S 115°11′E). Facultatif."
+msgstr ""
+
+#: inc/acf-config.php:83
+#: blocks/destination-gallery/index.js:64
+msgid "Petite phrase manuscrite"
+msgstr ""
+
+#: inc/acf-config.php:86
+msgid "Courte phrase écrite à la main affichée près du titre (ex. : l’île qui s’adapte). Facultatif."
+msgstr ""
+
+#: inc/acf-config.php:90
+msgid "Phrase d’introduction"
+msgstr ""
+
+#: inc/acf-config.php:95
+msgid "Quelques lignes de présentation affichées sous le titre, en haut de la page."
+msgstr ""
+
+#: inc/acf-config.php:99
+msgid "Bande d’informations sous le titre"
+msgstr ""
+
+#: inc/acf-config.php:106
 #: inc/helpers.php:295
 msgid "Durée"
 msgstr ""
 
-#: inc/acf-config.php:74
-msgid "Prix à partir de (€)"
-msgstr ""
-
-#: inc/acf-config.php:79
-msgid "Montant numérique (sert au filtre budget de l’archive)."
-msgstr ""
-
-#: inc/acf-config.php:83
-#: template-parts/card-destination.php:117
-msgid "Coup de cœur"
-msgstr ""
-
-#: inc/acf-config.php:90
-msgid "Avis mis en avant"
-msgstr ""
-
-#: inc/acf-config.php:98
-msgid "Avis client à mettre en avant sur cette destination. Laissez vide pour ne rien afficher."
-msgstr ""
-
-#: inc/acf-config.php:104
-msgid "Coordonnées GPS"
-msgstr ""
-
-#: inc/acf-config.php:107
-msgid "Affichées sous le titre, à côté de la ville (ex. : 8°25′S 115°11′E). Facultatif."
-msgstr ""
-
-#: inc/acf-config.php:111
-#: assets/build/blocks/destination-gallery/index.js:1
-#: blocks/destination-gallery/index.js:53
-msgid "Petite phrase manuscrite"
-msgstr ""
-
-#: inc/acf-config.php:114
-msgid "Courte phrase écrite à la main affichée près du titre (ex. : l’île qui s’adapte). Facultatif."
-msgstr ""
-
-#: inc/acf-config.php:118
-msgid "Phrase d’introduction"
-msgstr ""
-
-#: inc/acf-config.php:123
-msgid "Quelques lignes de présentation affichées sous le titre, en haut de la page."
-msgstr ""
-
-#: inc/acf-config.php:128
+#: inc/acf-config.php:112
 msgid "Nombre de nuits sur place"
 msgstr ""
 
-#: inc/acf-config.php:133
+#: inc/acf-config.php:117
 msgid "Affiché sous la durée (ex. : 9 nuits sur place)."
 msgstr ""
 
-#: inc/acf-config.php:137
+#: inc/acf-config.php:121
 #: inc/helpers.php:300
 msgid "Période idéale"
 msgstr ""
 
-#: inc/acf-config.php:140
+#: inc/acf-config.php:124
 msgid "Meilleure période pour partir (ex. : Mai → Sep)."
 msgstr ""
 
-#: inc/acf-config.php:144
+#: inc/acf-config.php:128
 msgid "Précision sur la saison"
 msgstr ""
 
-#: inc/acf-config.php:147
+#: inc/acf-config.php:131
 msgid "Petit complément affiché sous la période (ex. : saison sèche)."
 msgstr ""
 
-#: inc/acf-config.php:151
+#: inc/acf-config.php:135
 msgid "Nombre de voyageurs (minimum)"
 msgstr ""
 
-#: inc/acf-config.php:156
+#: inc/acf-config.php:140
 msgid "Taille de groupe minimum (ex. : 1)."
 msgstr ""
 
-#: inc/acf-config.php:160
+#: inc/acf-config.php:144
 msgid "Nombre de voyageurs (maximum)"
 msgstr ""
 
-#: inc/acf-config.php:165
+#: inc/acf-config.php:149
 msgid "Taille de groupe maximum (ex. : 6)."
 msgstr ""
 
-#: inc/acf-config.php:169
+#: inc/acf-config.php:153
 #: inc/helpers.php:310
 msgid "Temps de vol moyen"
 msgstr ""
 
-#: inc/acf-config.php:172
+#: inc/acf-config.php:156
 msgid "Durée de vol indicative (ex. : 2h)."
 msgstr ""
 
-#: inc/acf-config.php:177
-msgid "Carte de la destination"
+#: inc/acf-config.php:160
+msgid "Prix à partir de (€)"
 msgstr ""
 
-#: inc/acf-config.php:183
-msgid "Image de la carte affichée dans le bloc « Carte du voyage ». Facultatif."
+#: inc/acf-config.php:165
+msgid "Montant numérique (sert au filtre budget de l’archive)."
 msgstr ""
 
-#: inc/acf-config.php:187
+#: inc/acf-config.php:169
+msgid "Le pays en bref, sous la carte"
+msgstr ""
+
+#: inc/acf-config.php:176
 msgid "Distance depuis Paris (km)"
 msgstr ""
 
-#: inc/acf-config.php:192
+#: inc/acf-config.php:181
 msgid "Distance à vol d’oiseau, en kilomètres (ex. : 11868). Affichée sous le texte de vol."
 msgstr ""
 
-#: inc/acf-config.php:196
+#: inc/acf-config.php:185
 #: inc/helpers.php:374
 #: inc/icons.php:23
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:24
 msgid "Décalage horaire"
 msgstr ""
 
-#: inc/acf-config.php:199
+#: inc/acf-config.php:188
 msgid "Affiché dans la bande sous la carte (ex. : +6h en été)."
 msgstr ""
 
-#: inc/acf-config.php:203
+#: inc/acf-config.php:192
 #: inc/helpers.php:378
 msgid "Visa"
 msgstr ""
 
-#: inc/acf-config.php:206
+#: inc/acf-config.php:195
 msgid "Formalités d’entrée, en quelques mots (ex. : Sur place 35€)."
 msgstr ""
 
-#: inc/acf-config.php:210
+#: inc/acf-config.php:199
 #: inc/helpers.php:382
 #: inc/icons.php:27
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:28
 msgid "Monnaie"
 msgstr ""
 
-#: inc/acf-config.php:213
+#: inc/acf-config.php:202
 msgid "Nom de la monnaie locale (ex. : Rupiah)."
 msgstr ""
 
-#: inc/acf-config.php:217
+#: inc/acf-config.php:206
 msgid "Code de la monnaie"
 msgstr ""
 
-#: inc/acf-config.php:220
+#: inc/acf-config.php:209
 msgid "Code court de la monnaie (ex. : IDR). Facultatif."
 msgstr ""
 
-#: inc/acf-config.php:224
+#: inc/acf-config.php:213
 msgid "Langue(s)"
 msgstr ""
 
-#: inc/acf-config.php:227
+#: inc/acf-config.php:216
 msgid "Langue(s) parlée(s) sur place (ex. : Bahasa + anglais)."
 msgstr ""
 
-#: inc/acf-config.php:232
-msgid "Accessibilité — texte d’introduction"
+#: inc/acf-config.php:220
+msgid "Dans la liste des destinations"
 msgstr ""
 
-#: inc/acf-config.php:237
-msgid "Quelques lignes affichées à gauche, à côté des cartes d’accessibilité."
+#: inc/acf-config.php:227
+#: template-parts/card-destination.php:117
+msgid "Coup de cœur"
 msgstr ""
 
-#: inc/acf-config.php:241
-msgid "Carte 1 — icône"
-msgstr ""
-
-#: inc/acf-config.php:247
-#: inc/acf-config.php:273
-#: inc/acf-config.php:299
-#: inc/acf-config.php:325
-msgid "Choisissez une icône pour cette carte."
-msgstr ""
-
-#: inc/acf-config.php:251
-msgid "Carte 1 — titre"
-msgstr ""
-
-#: inc/acf-config.php:254
-#: inc/acf-config.php:280
-#: inc/acf-config.php:306
-#: inc/acf-config.php:332
-msgid "Titre court de la carte (ex. : Fauteuil roulant)."
-msgstr ""
-
-#: inc/acf-config.php:258
-msgid "Carte 1 — description"
-msgstr ""
-
-#: inc/acf-config.php:263
-#: inc/acf-config.php:289
-#: inc/acf-config.php:315
-#: inc/acf-config.php:341
-msgid "Une phrase de détail. Laissez les 3 champs de la carte vides pour la masquer."
-msgstr ""
-
-#: inc/acf-config.php:267
-msgid "Carte 2 — icône"
-msgstr ""
-
-#: inc/acf-config.php:277
-msgid "Carte 2 — titre"
-msgstr ""
-
-#: inc/acf-config.php:284
-msgid "Carte 2 — description"
-msgstr ""
-
-#: inc/acf-config.php:293
-msgid "Carte 3 — icône"
-msgstr ""
-
-#: inc/acf-config.php:303
-msgid "Carte 3 — titre"
-msgstr ""
-
-#: inc/acf-config.php:310
-msgid "Carte 3 — description"
-msgstr ""
-
-#: inc/acf-config.php:319
-msgid "Carte 4 — icône"
-msgstr ""
-
-#: inc/acf-config.php:329
-msgid "Carte 4 — titre"
-msgstr ""
-
-#: inc/acf-config.php:336
-msgid "Carte 4 — description"
-msgstr ""
-
-#: inc/acf-config.php:353
-msgid "Jusqu’à 4 destinations affichées en bas de page (« Vous aimerez aussi »). Laissez vide pour ne rien afficher."
-msgstr ""
-
-#: inc/acf-config.php:387
+#: inc/acf-config.php:264
 msgid "Contenu de l’avis"
 msgstr ""
 
-#: inc/acf-config.php:391
+#: inc/acf-config.php:268
 #: inc/devis.php:212
 msgid "Nom du voyageur"
 msgstr ""
 
-#: inc/acf-config.php:395
+#: inc/acf-config.php:272
 msgid "Nom affiché sous l’avis (ex. : Claire M.)."
 msgstr ""
 
-#: inc/acf-config.php:399
+#: inc/acf-config.php:276
 msgid "Témoignage"
 msgstr ""
 
-#: inc/acf-config.php:405
+#: inc/acf-config.php:282
 msgid "Le texte de l’avis."
 msgstr ""
 
-#: inc/acf-config.php:409
+#: inc/acf-config.php:286
 msgid "Contexte"
 msgstr ""
 
-#: inc/acf-config.php:412
+#: inc/acf-config.php:289
 msgid "Petite précision affichée sous le nom (ex. : Voyage en famille)."
 msgstr ""
 
-#: inc/acf-config.php:416
+#: inc/acf-config.php:293
 msgid "Mois du voyage"
 msgstr ""
 
-#: inc/acf-config.php:422
+#: inc/acf-config.php:299
 msgid "Mois et année du voyage."
 msgstr ""
 
-#: inc/acf-config.php:426
+#: inc/acf-config.php:303
 msgid "Note (sur 5)"
 msgstr ""
 
-#: inc/acf-config.php:433
+#: inc/acf-config.php:310
 msgid "Note de 1 à 5 étoiles."
 msgstr ""
 
-#: inc/acf-config.php:437
+#: inc/acf-config.php:314
 msgid "Destination liée"
 msgstr ""
 
-#: inc/acf-config.php:445
+#: inc/acf-config.php:322
 msgid "Destination concernée par cet avis."
 msgstr ""
 
-#: inc/acf-config.php:449
+#: inc/acf-config.php:326
 msgid "Photo du voyageur"
 msgstr ""
 
-#: inc/acf-config.php:455
+#: inc/acf-config.php:332
 msgid "Photo du voyageur (facultatif)."
 msgstr ""
 
-#: inc/acf-config.php:459
-#: assets/build/blocks/avis-grid/index.js:1
+#: inc/acf-config.php:336
 #: blocks/avis-grid/index.js:77
 msgid "Avis du mois"
 msgstr ""
 
-#: inc/acf-config.php:463
+#: inc/acf-config.php:340
 msgid "Affiche cet avis comme « avis du mois » sur la page d’accueil."
-msgstr ""
-
-#: inc/acf-config.php:495
-msgid "Galerie Adaptours"
-msgstr ""
-
-#: inc/acf-config.php:499
-msgid "Badge « jour »"
-msgstr ""
-
-#: inc/acf-config.php:502
-msgid "Petit badge affiché sur la photo dans la galerie (ex. : Jour 2). Laissez vide pour ne rien afficher."
 msgstr ""
 
 #: inc/archive-destination.php:28
@@ -1101,51 +945,36 @@ msgid "<p>Une trentaine de guides, chauffeurs et hôtes répartis sur trois cont
 msgstr ""
 
 #: inc/block-default-strings.php:89
-msgctxt "adaptours/page-header:title_part_1"
-msgid "Page de"
-msgstr ""
-
-#: inc/block-default-strings.php:90
-msgctxt "adaptours/page-header:title_part_2"
-msgid "contenu riche"
-msgstr ""
-
-#: inc/block-default-strings.php:91
-msgctxt "adaptours/page-header:description"
-msgid "Cette page rassemble les briques de contenu standard du site Adaptours. Chacune est conçue pour être réutilisable, lisible, et combinable librement pour assembler une page éditoriale, une destination, une page de conseils."
-msgstr ""
-
-#: inc/block-default-strings.php:92
 msgctxt "adaptours/process:eyebrow"
 msgid "Comment ça marche"
 msgstr ""
 
-#: inc/block-default-strings.php:93
+#: inc/block-default-strings.php:90
 msgctxt "adaptours/process:title_part_1"
 msgid "Du"
 msgstr ""
 
-#: inc/block-default-strings.php:94
+#: inc/block-default-strings.php:91
 msgctxt "adaptours/process:title_part_2"
 msgid "premier mot au dernier souvenir."
 msgstr ""
 
-#: inc/block-default-strings.php:95
+#: inc/block-default-strings.php:92
 msgctxt "adaptours/process:description"
 msgid "Une fois votre demande envoyée, voici exactement ce qui se passe. Pas de mauvaise surprise, pas de zone grise."
 msgstr ""
 
-#: inc/block-default-strings.php:96
+#: inc/block-default-strings.php:93
 msgctxt "adaptours/process:process_1_title"
 msgid "Dites-nous où vous rêvez d’aller"
 msgstr ""
 
-#: inc/block-default-strings.php:97
+#: inc/block-default-strings.php:94
 msgctxt "adaptours/process:process_1_description"
 msgid "Un formulaire ou un appel. On écoute, on prend des notes, on pose des questions. Premier échange sous 48h. Le devis, lui, demande un peu plus de temps : tout est fait sur mesure."
 msgstr ""
 
-#: inc/block-default-strings.php:98
+#: inc/block-default-strings.php:95
 msgctxt "adaptours/process:process_1_features"
 msgid ""
 "Premier échange gratuit\n"
@@ -1153,22 +982,22 @@ msgid ""
 "Aucun engagement"
 msgstr ""
 
-#: inc/block-default-strings.php:99
+#: inc/block-default-strings.php:96
 msgctxt "adaptours/process:process_1_meta"
 msgid "~ 30 min d’échange"
 msgstr ""
 
-#: inc/block-default-strings.php:100
+#: inc/block-default-strings.php:97
 msgctxt "adaptours/process:process_2_title"
 msgid "On organise tout, dans le détail"
 msgstr ""
 
-#: inc/block-default-strings.php:101
+#: inc/block-default-strings.php:98
 msgctxt "adaptours/process:process_2_description"
 msgid "Vols, hébergement adapté, matériel médical, soins, transferts, activités. Chaque ligne du voyage est validée avec vous avant de partir."
 msgstr ""
 
-#: inc/block-default-strings.php:102
+#: inc/block-default-strings.php:99
 msgctxt "adaptours/process:process_2_features"
 msgid ""
 "Vols + transferts adaptés\n"
@@ -1176,22 +1005,22 @@ msgid ""
 "Matériel médical sur mesure"
 msgstr ""
 
-#: inc/block-default-strings.php:103
+#: inc/block-default-strings.php:100
 msgctxt "adaptours/process:process_2_meta"
 msgid "~ 2 à 4 semaines"
 msgstr ""
 
-#: inc/block-default-strings.php:104
+#: inc/block-default-strings.php:101
 msgctxt "adaptours/process:process_3_title"
 msgid "Partez l’esprit tranquille"
 msgstr ""
 
-#: inc/block-default-strings.php:105
+#: inc/block-default-strings.php:102
 msgctxt "adaptours/process:process_3_description"
 msgid "Équipe sur place formée, joignable 24/7. Carnet de route personnalisé dans votre valise. Au retour, on prend des nouvelles."
 msgstr ""
 
-#: inc/block-default-strings.php:106
+#: inc/block-default-strings.php:103
 msgctxt "adaptours/process:process_3_features"
 msgid ""
 "Accompagnant local formé\n"
@@ -1199,127 +1028,127 @@ msgid ""
 "Suivi post-voyage"
 msgstr ""
 
-#: inc/block-default-strings.php:107
+#: inc/block-default-strings.php:104
 msgctxt "adaptours/process:process_3_meta"
 msgid "jusqu’au retour"
 msgstr ""
 
-#: inc/block-default-strings.php:108
+#: inc/block-default-strings.php:105
 msgctxt "adaptours/quote:quote"
 msgid "On nous a livré un voyage cousu main, jusqu’au moindre détail. Et surtout : on a senti une équipe qui répondait, vraiment, quand il y a eu un imprévu."
 msgstr ""
 
-#: inc/block-default-strings.php:109
+#: inc/block-default-strings.php:106
 msgctxt "adaptours/quote:quote_accent"
 msgid "cousu main"
 msgstr ""
 
-#: inc/block-default-strings.php:110
+#: inc/block-default-strings.php:107
 msgctxt "adaptours/recruitment:eyebrow"
 msgid "Nous rejoindre"
 msgstr ""
 
-#: inc/block-default-strings.php:111
+#: inc/block-default-strings.php:108
 msgctxt "adaptours/recruitment:title_part_1"
 msgid "Adaptours recherche des"
 msgstr ""
 
-#: inc/block-default-strings.php:112
+#: inc/block-default-strings.php:109
 msgctxt "adaptours/recruitment:title_part_2"
 msgid "accompagnateurs."
 msgstr ""
 
-#: inc/block-default-strings.php:113
+#: inc/block-default-strings.php:110
 msgctxt "adaptours/recruitment:description"
 msgid "Vous partez quelques jours, parfois quelques semaines, avec un petit groupe. Vous veillez à ce que tout se passe bien, du transfert aéroport jusqu’au dernier verre, le soir, sur la terrasse. C’est exigeant, c’est humain, et ça ne ressemble à aucun autre métier."
 msgstr ""
 
-#: inc/block-default-strings.php:114
+#: inc/block-default-strings.php:111
 msgctxt "adaptours/recruitment:conditions_eyebrow"
 msgid "Conditions"
 msgstr ""
 
-#: inc/block-default-strings.php:115
+#: inc/block-default-strings.php:112
 msgctxt "adaptours/recruitment:conditions_title_1"
 msgid "Vous remplissez impérativement"
 msgstr ""
 
-#: inc/block-default-strings.php:116
+#: inc/block-default-strings.php:113
 msgctxt "adaptours/recruitment:conditions_title_2"
 msgid "ces conditions."
 msgstr ""
 
-#: inc/block-default-strings.php:117
+#: inc/block-default-strings.php:114
 msgctxt "adaptours/recruitment:conditions_subtitle"
 msgid "Pas un CV-type, mais quelques points sur lesquels on ne transige pas."
 msgstr ""
 
-#: inc/block-default-strings.php:118
+#: inc/block-default-strings.php:115
 msgctxt "adaptours/rich-text:title_part_1"
 msgid "Titre de la"
 msgstr ""
 
-#: inc/block-default-strings.php:119
+#: inc/block-default-strings.php:116
 msgctxt "adaptours/rich-text:title_part_2"
 msgid "section"
 msgstr ""
 
-#: inc/block-default-strings.php:120
+#: inc/block-default-strings.php:117
 msgctxt "adaptours/section-accessibility:eyebrow"
 msgid "Accessibilité"
 msgstr ""
 
-#: inc/block-default-strings.php:121
+#: inc/block-default-strings.php:118
 msgctxt "adaptours/section-accessibility:title"
 msgid "Pensé pour tous, quel que soit votre rythme."
 msgstr ""
 
-#: inc/block-default-strings.php:122
+#: inc/block-default-strings.php:119
 msgctxt "adaptours/section-accessibility:title_accent"
 msgid "tous"
 msgstr ""
 
-#: inc/block-default-strings.php:123
+#: inc/block-default-strings.php:120
 msgctxt "adaptours/section-map:eyebrow"
 msgid "Sur la carte"
 msgstr ""
 
-#: inc/block-default-strings.php:124
+#: inc/block-default-strings.php:121
 msgctxt "adaptours/section-map:title"
 msgid "De Paris à"
 msgstr ""
 
-#: inc/block-default-strings.php:125
+#: inc/block-default-strings.php:122
 msgctxt "adaptours/section-practical:eyebrow"
 msgid "Pratique"
 msgstr ""
 
-#: inc/block-default-strings.php:126
+#: inc/block-default-strings.php:123
 msgctxt "adaptours/section-practical:title"
 msgid "Ce qu’il faut savoir."
 msgstr ""
 
-#: inc/block-default-strings.php:127
+#: inc/block-default-strings.php:124
 msgctxt "adaptours/section-practical:title_accent"
 msgid "savoir"
 msgstr ""
 
-#: inc/block-default-strings.php:128
+#: inc/block-default-strings.php:125
 msgctxt "adaptours/section-promise:eyebrow"
 msgid "Pourquoi Adaptours"
 msgstr ""
 
-#: inc/block-default-strings.php:129
+#: inc/block-default-strings.php:126
 msgctxt "adaptours/section-promise:title_part_1"
 msgid "Le voyage, pensé"
 msgstr ""
 
-#: inc/block-default-strings.php:130
+#: inc/block-default-strings.php:127
 msgctxt "adaptours/section-promise:title_part_2"
 msgid "autour de vous."
 msgstr ""
 
-#: inc/block-default-strings.php:131
+#: inc/block-default-strings.php:128
 msgctxt "adaptours/section-promise:description"
 msgid ""
 "Adaptours, c’est d’abord des personnes. Des voyageurs en situation de handicap, des proches aidants, des familles, des seniors. Et derrière, une équipe qui croit qu’aucune mobilité ne devrait empêcher de partir.\n"
@@ -1327,62 +1156,62 @@ msgid ""
 "On ne propose pas des voyages « adaptés » au sens médical du terme. On conçoit, avec vous, un séjour pensé pour votre rythme, votre matériel, vos envies et celles des personnes qui vous accompagnent."
 msgstr ""
 
-#: inc/block-default-strings.php:132
+#: inc/block-default-strings.php:129
 msgctxt "adaptours/team-grid:eyebrow"
 msgid "L’équipe"
 msgstr ""
 
-#: inc/block-default-strings.php:133
+#: inc/block-default-strings.php:130
 msgctxt "adaptours/team-grid:title_part_1"
 msgid "Des personnes"
 msgstr ""
 
-#: inc/block-default-strings.php:134
+#: inc/block-default-strings.php:131
 msgctxt "adaptours/team-grid:title_part_2"
 msgid "expérimentées et motivées"
 msgstr ""
 
-#: inc/block-default-strings.php:135
+#: inc/block-default-strings.php:132
 msgctxt "adaptours/team-grid:description"
 msgid "On ne recrute pas sur un CV. On recrute sur une histoire : quelqu’un qui a déjà aidé un proche à voyager, qui sait ce que ça veut dire d’attendre une réponse. Voici qui décroche quand vous appelez."
 msgstr ""
 
-#: inc/block-default-strings.php:136
+#: inc/block-default-strings.php:133
 msgctxt "adaptours/team-grid:band_text"
 msgid "on recrute, par curiosité ?"
 msgstr ""
 
-#: inc/block-default-strings.php:137
+#: inc/block-default-strings.php:134
 msgctxt "adaptours/team-grid:cta_label"
 msgid "Voir les conditions"
 msgstr ""
 
-#: inc/block-default-strings.php:138
+#: inc/block-default-strings.php:135
 msgctxt "adaptours/team-intro:eyebrow"
 msgid "L’équipe"
 msgstr ""
 
-#: inc/block-default-strings.php:139
+#: inc/block-default-strings.php:136
 msgctxt "adaptours/team-intro:title_part_1"
 msgid "Trois personnes,"
 msgstr ""
 
-#: inc/block-default-strings.php:140
+#: inc/block-default-strings.php:137
 msgctxt "adaptours/team-intro:title_part_2"
 msgid "et 19 ans à repenser le voyage."
 msgstr ""
 
-#: inc/block-default-strings.php:141
+#: inc/block-default-strings.php:138
 msgctxt "adaptours/team-intro:paragraph_1"
 msgid "Adaptours est née d’un constat simple : voyager avec un handicap, ou accompagner un proche dépendant, c’était jusqu’ici un parcours du combattant. On a décidé que ça n’avait plus lieu d’être."
 msgstr ""
 
-#: inc/block-default-strings.php:142
+#: inc/block-default-strings.php:139
 msgctxt "adaptours/team-intro:paragraph_2"
 msgid "Adaptours a été fondée en 2007 par Hervé Guichard, puis reprise en 2024 par Caroline, qu’il a formée. Aujourd’hui l’équipe compte 3 personnes et une trentaine de destinations testées sur le terrain. Chaque voyage est pensé un par un : on ne fait pas de volume, on fait du juste."
 msgstr ""
 
-#: inc/block-default-strings.php:143
+#: inc/block-default-strings.php:140
 msgctxt "adaptours/team-intro:cta_label"
 msgid "Voir l’équipe"
 msgstr ""
@@ -1942,8 +1771,6 @@ msgid "Profil"
 msgstr ""
 
 #: inc/devis.php:381
-#: assets/build/blocks/founder-story/index.js:1
-#: assets/build/blocks/team-grid-member/index.js:1
 #: blocks/founder-story/index.js:96
 #: blocks/team-grid-member/index.js:57
 msgid "Nom"
@@ -1959,6 +1786,7 @@ msgid "Voyage"
 msgstr ""
 
 #: inc/devis.php:397
+#: blocks/destinations-suggestions/index.js:118
 msgid "Destination"
 msgstr ""
 
@@ -2015,23 +1843,6 @@ msgstr ""
 msgid "Augmenter"
 msgstr ""
 
-#: inc/gallery-metabox.php:25
-#: inc/gallery-metabox.php:164
-msgid "Galerie de la destination"
-msgstr ""
-
-#: inc/gallery-metabox.php:47
-msgid "Sélectionnez les images de la galerie depuis la médiathèque. L'ordre est conservé."
-msgstr ""
-
-#: inc/gallery-metabox.php:61
-msgid "Sélectionner des images"
-msgstr ""
-
-#: inc/gallery-metabox.php:64
-msgid "Tout retirer"
-msgstr ""
-
 #. translators: %d: nombre de nuits sur place.
 #: inc/helpers.php:280
 #, php-format
@@ -2046,7 +1857,6 @@ msgstr ""
 
 #: inc/helpers.php:339
 #: parts/header.php:65
-#: tools/verify-langues.php:78
 msgid "Demander un devis"
 msgstr ""
 
@@ -2056,58 +1866,42 @@ msgstr ""
 
 #: inc/helpers.php:386
 #: inc/icons.php:26
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:27
 msgid "Langue"
 msgstr ""
 
 #. translators: %d: note de 1 à 5.
-#: inc/helpers.php:718
+#: inc/helpers.php:749
 #, php-format
 msgid "Note : %d sur 5"
 msgstr ""
 
 #: inc/icons.php:21
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:22
 msgid "Visa / formalités"
 msgstr ""
 
 #: inc/icons.php:22
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:23
 msgid "Santé"
 msgstr ""
 
 #: inc/icons.php:24
 #: inc/itinerary-tags.php:21
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:25
 msgid "Vol"
 msgstr ""
 
 #: inc/icons.php:28
 #: inc/itinerary-tags.php:22
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:29
 msgid "Transport"
 msgstr ""
 
 #: inc/icons.php:30
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:31
 msgid "Rythme adapté"
 msgstr ""
 
 #: inc/icons.php:31
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:32
 msgid "Accompagnement"
 msgstr ""
 
 #: inc/icons.php:32
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:33
 msgid "Confort"
 msgstr ""
 
@@ -2289,37 +2083,13 @@ msgid "Page Destinations"
 msgstr ""
 
 #: inc/options.php:157
-#: assets/build/blocks/avis-grid/index.js:1
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/contact-form/index.js:1
-#: assets/build/blocks/destination-gallery/index.js:1
-#: assets/build/blocks/destinations-grid/index.js:1
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/dual-cta/index.js:1
-#: assets/build/blocks/hero-contact/index.js:1
-#: assets/build/blocks/hero-devis/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: assets/build/blocks/itinerary/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
-#: assets/build/blocks/process/index.js:1
-#: assets/build/blocks/recruitment/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
-#: assets/build/blocks/section-accessibility/index.js:1
-#: assets/build/blocks/section-map/index.js:1
-#: assets/build/blocks/section-practical/index.js:1
-#: assets/build/blocks/section-promise/index.js:1
-#: assets/build/blocks/team-grid/index.js:1
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/avis-grid/index.js:50
 #: blocks/card-grid/index.js:64
 #: blocks/cards-numbered/index.js:62
 #: blocks/contact-form/index.js:19
-#: blocks/destination-gallery/index.js:33
+#: blocks/destination-gallery/index.js:44
 #: blocks/destinations-grid/index.js:64
-#: blocks/destinations-suggestions/index.js:32
+#: blocks/destinations-suggestions/index.js:71
 #: blocks/dual-cta/index.js:25
 #: blocks/dual-cta/index.js:59
 #: blocks/hero-contact/index.js:19
@@ -2333,8 +2103,8 @@ msgstr ""
 #: blocks/recruitment/index.js:64
 #: blocks/recruitment/index.js:107
 #: blocks/rich-text/index.js:46
-#: blocks/section-accessibility/index.js:33
-#: blocks/section-map/index.js:36
+#: blocks/section-accessibility/index.js:47
+#: blocks/section-map/index.js:45
 #: blocks/section-practical/index.js:50
 #: blocks/section-promise/index.js:62
 #: blocks/team-grid/index.js:67
@@ -2347,41 +2117,26 @@ msgid "Petit mot affiché au-dessus du titre. Laissez vide pour afficher « CATA
 msgstr ""
 
 #: inc/options.php:162
-#: assets/build/blocks/avis-grid/index.js:1
-#: assets/build/blocks/card-grid-card/index.js:1
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/destination-gallery/index.js:1
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/founder-story/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: assets/build/blocks/itinerary/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
-#: assets/build/blocks/process/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
-#: assets/build/blocks/section-accessibility/index.js:1
-#: assets/build/blocks/section-map/index.js:1
-#: assets/build/blocks/section-practical/index.js:1
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/avis-grid/index.js:56
 #: blocks/card-grid-card/index.js:82
 #: blocks/card-grid/index.js:62
 #: blocks/cards-numbered/index.js:60
-#: blocks/destination-gallery/index.js:39
-#: blocks/destinations-suggestions/index.js:38
+#: blocks/destination-gallery/index.js:50
+#: blocks/destinations-suggestions/index.js:77
 #: blocks/founder-story/index.js:52
 #: blocks/hero-home/index.js:56
 #: blocks/hero-qsn/index.js:28
+#: blocks/itinerary-step/index.js:50
 #: blocks/itinerary/index.js:54
 #: blocks/media-text/index.js:87
 #: blocks/page-header/index.js:42
+#: blocks/practical-card/index.js:35
 #: blocks/process/index.js:21
 #: blocks/process/index.js:64
 #: blocks/rich-text/index.js:44
-#: blocks/section-accessibility/index.js:39
-#: blocks/section-map/index.js:42
+#: blocks/section-accessibility/index.js:53
+#: blocks/section-accessibility/index.js:86
+#: blocks/section-map/index.js:51
 #: blocks/section-practical/index.js:56
 #: blocks/section-promise/index.js:60
 msgid "Titre"
@@ -2392,40 +2147,14 @@ msgid "Début du grand titre de la page. Laissez vide pour « Destinations »."
 msgstr ""
 
 #: inc/options.php:167
-#: assets/build/blocks/avis-grid/index.js:1
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/contact-form/index.js:1
-#: assets/build/blocks/content-storytelling/index.js:1
-#: assets/build/blocks/destination-gallery/index.js:1
-#: assets/build/blocks/destinations-grid/index.js:1
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/dual-cta/index.js:1
-#: assets/build/blocks/founder-story/index.js:1
-#: assets/build/blocks/hero-contact/index.js:1
-#: assets/build/blocks/hero-devis/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: assets/build/blocks/itinerary-step/index.js:1
-#: assets/build/blocks/itinerary/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
-#: assets/build/blocks/process/index.js:1
-#: assets/build/blocks/quote/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
-#: assets/build/blocks/section-accessibility/index.js:1
-#: assets/build/blocks/section-map/index.js:1
-#: assets/build/blocks/section-practical/index.js:1
-#: assets/build/blocks/section-promise/index.js:1
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/avis-grid/index.js:61
 #: blocks/card-grid/index.js:75
 #: blocks/cards-numbered/index.js:73
 #: blocks/contact-form/index.js:30
 #: blocks/content-storytelling/index.js:63
-#: blocks/destination-gallery/index.js:44
+#: blocks/destination-gallery/index.js:55
 #: blocks/destinations-grid/index.js:74
-#: blocks/destinations-suggestions/index.js:43
+#: blocks/destinations-suggestions/index.js:82
 #: blocks/dual-cta/index.js:35
 #: blocks/dual-cta/index.js:69
 #: blocks/founder-story/index.js:64
@@ -2433,15 +2162,15 @@ msgstr ""
 #: blocks/hero-devis/index.js:35
 #: blocks/hero-home/index.js:69
 #: blocks/hero-qsn/index.js:41
-#: blocks/itinerary-step/index.js:44
+#: blocks/itinerary-step/index.js:55
 #: blocks/itinerary/index.js:59
 #: blocks/media-text/index.js:100
 #: blocks/page-header/index.js:55
 #: blocks/process/index.js:76
 #: blocks/quote/index.js:49
 #: blocks/rich-text/index.js:57
-#: blocks/section-accessibility/index.js:44
-#: blocks/section-map/index.js:51
+#: blocks/section-accessibility/index.js:58
+#: blocks/section-map/index.js:60
 #: blocks/section-practical/index.js:61
 #: blocks/section-promise/index.js:73
 #: blocks/team-intro/index.js:39
@@ -2453,16 +2182,12 @@ msgid "Mot(s) affiché(s) en orange, à la suite du titre. Laissez vide pour « 
 msgstr ""
 
 #: inc/options.php:172
-#: assets/build/blocks/hero-contact/index.js:1
-#: assets/build/blocks/hero-devis/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/hero-contact/index.js:42
 #: blocks/hero-devis/index.js:41
 #: blocks/hero-home/index.js:89
 #: blocks/hero-qsn/index.js:55
 #: blocks/page-header/index.js:61
+#: blocks/section-accessibility/index.js:67
 msgid "Texte d’introduction"
 msgstr ""
 
@@ -2777,113 +2502,71 @@ msgstr ""
 msgid "Qui sommes-nous"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
 #: blocks/avis-grid/index.js:37
 msgid "Automatique (avis du mois)"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
-#: assets/build/blocks/destination-gallery/index.js:1
-#: assets/build/blocks/destinations-grid/index.js:1
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/itinerary/index.js:1
-#: assets/build/blocks/section-accessibility/index.js:1
-#: assets/build/blocks/section-map/index.js:1
-#: assets/build/blocks/section-practical/index.js:1
 #: blocks/avis-grid/index.js:48
-#: blocks/destination-gallery/index.js:31
+#: blocks/destination-gallery/index.js:42
 #: blocks/destinations-grid/index.js:62
-#: blocks/destinations-suggestions/index.js:30
+#: blocks/destinations-suggestions/index.js:69
 #: blocks/itinerary/index.js:46
-#: blocks/section-accessibility/index.js:31
-#: blocks/section-map/index.js:34
+#: blocks/section-accessibility/index.js:45
+#: blocks/section-map/index.js:43
 #: blocks/section-practical/index.js:48
 msgid "Textes"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
-#: assets/build/blocks/destination-gallery/index.js:1
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/hero-contact/index.js:1
-#: assets/build/blocks/hero-devis/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: assets/build/blocks/itinerary/index.js:1
-#: assets/build/blocks/section-accessibility/index.js:1
-#: assets/build/blocks/section-map/index.js:1
-#: assets/build/blocks/section-practical/index.js:1
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/avis-grid/index.js:53
-#: blocks/destination-gallery/index.js:36
-#: blocks/destinations-suggestions/index.js:35
+#: blocks/destination-gallery/index.js:47
+#: blocks/destinations-suggestions/index.js:74
 #: blocks/hero-contact/index.js:22
 #: blocks/hero-devis/index.js:27
 #: blocks/hero-home/index.js:61
 #: blocks/hero-qsn/index.js:33
 #: blocks/itinerary/index.js:51
-#: blocks/section-accessibility/index.js:36
-#: blocks/section-map/index.js:39
+#: blocks/section-accessibility/index.js:50
+#: blocks/section-map/index.js:48
 #: blocks/section-practical/index.js:53
 #: blocks/section-promise/index.js:65
 msgid "Petit texte au-dessus du titre."
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
-#: assets/build/blocks/destination-gallery/index.js:1
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/section-accessibility/index.js:1
-#: assets/build/blocks/section-practical/index.js:1
 #: blocks/avis-grid/index.js:64
-#: blocks/destination-gallery/index.js:47
-#: blocks/destinations-suggestions/index.js:46
-#: blocks/section-accessibility/index.js:47
+#: blocks/destination-gallery/index.js:58
+#: blocks/destinations-suggestions/index.js:85
+#: blocks/section-accessibility/index.js:61
 #: blocks/section-practical/index.js:64
 msgid "Le ou les mots du titre à mettre en orange."
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
-#: assets/build/blocks/cards-numbered-card/index.js:1
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/itinerary/index.js:1
-#: assets/build/blocks/section-practical/index.js:1
 #: blocks/avis-grid/index.js:70
 #: blocks/cards-numbered-card/index.js:31
-#: blocks/destinations-suggestions/index.js:52
+#: blocks/destinations-suggestions/index.js:91
+#: blocks/itinerary-step/index.js:64
 #: blocks/itinerary/index.js:68
+#: blocks/practical-card/index.js:41
+#: blocks/section-accessibility/index.js:94
 #: blocks/section-practical/index.js:70
 msgid "Description"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
 #: blocks/avis-grid/index.js:73
 msgid "Texte d’introduction, à droite du titre."
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
 #: blocks/avis-grid/index.js:79
 msgid "Avis affiché en grand"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
 #: blocks/avis-grid/index.js:87
 msgid "Sur « Automatique », c’est l’avis marqué « avis du mois » qui s’affiche."
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
 #: blocks/avis-grid/index.js:94
 msgid "Encart du bas"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/content-storytelling/index.js:1
-#: assets/build/blocks/destinations-grid/index.js:1
-#: assets/build/blocks/dual-cta/index.js:1
-#: assets/build/blocks/founder-story/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/process/index.js:1
-#: assets/build/blocks/section-promise/index.js:1
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/avis-grid/index.js:96
 #: blocks/cards-numbered/index.js:79
 #: blocks/content-storytelling/index.js:51
@@ -2901,66 +2584,56 @@ msgstr ""
 msgid "Texte"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
 #: blocks/avis-grid/index.js:99
 msgid "Phrase affichée en bas de la section."
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
-#: assets/build/blocks/destinations-grid/index.js:1
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: assets/build/blocks/team-grid/index.js:1
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/avis-grid/index.js:102
 #: blocks/destinations-grid/index.js:84
-#: blocks/destinations-suggestions/index.js:60
+#: blocks/destinations-suggestions/index.js:99
 #: blocks/hero-qsn/index.js:62
 #: blocks/team-grid/index.js:114
 #: blocks/team-intro/index.js:56
 msgid "Texte du bouton"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
-#: assets/build/blocks/destinations-grid/index.js:1
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: assets/build/blocks/team-grid/index.js:1
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/avis-grid/index.js:107
 #: blocks/destinations-grid/index.js:89
-#: blocks/destinations-suggestions/index.js:65
+#: blocks/destinations-suggestions/index.js:104
 #: blocks/hero-qsn/index.js:67
 #: blocks/team-grid/index.js:49
 #: blocks/team-intro/index.js:61
 msgid "Lien du bouton"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/index.js:1
 #: blocks/avis-grid/index.js:111
 msgid "Laissez vide pour aller vers la page Devis."
 msgstr ""
 
-#: assets/build/blocks/avis-spotlight/index.js:1
-#: blocks/avis-spotlight/index.js:25
-msgid "L’avis affiché ici se choisit dans la fiche de cette destination, champ « Avis mis en avant »."
+#: blocks/avis-spotlight/index.js:34
+msgid "— Aucun avis —"
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
-#: assets/build/blocks/cards-numbered-card/index.js:1
-#: assets/build/blocks/practical-card/index.js:1
+#: blocks/avis-spotlight/index.js:44
+msgid "Avis mis en avant"
+msgstr ""
+
+#: blocks/avis-spotlight/index.js:46
+msgid "Avis affiché"
+msgstr ""
+
+#: blocks/avis-spotlight/index.js:52
+msgid "Sans avis choisi, la section ne s’affiche pas sur le site."
+msgstr ""
+
 #: blocks/card-grid-card/index.js:36
 #: blocks/cards-numbered-card/index.js:24
-#: blocks/practical-card/index.js:44
+#: blocks/practical-card/index.js:33
+#: blocks/section-map/index.js:78
 msgid "Carte"
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
-#: assets/build/blocks/itinerary-step/index.js:1
-#: assets/build/blocks/media-full/index.js:1
-#: assets/build/blocks/media-text/index.js:1
 #: blocks/card-grid-card/index.js:38
-#: blocks/itinerary-step/index.js:96
 #: blocks/media-full/index.js:67
 #: blocks/media-full/index.js:69
 #: blocks/media-text/index.js:143
@@ -2968,15 +2641,10 @@ msgstr ""
 msgid "Image"
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
 #: blocks/card-grid-card/index.js:39
 msgid "La photo qui remplit la carte."
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
-#: assets/build/blocks/media-full/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/card-grid-card/index.js:57
 #: blocks/media-full/index.js:44
 #: blocks/media-text/index.js:65
@@ -2984,10 +2652,6 @@ msgstr ""
 msgid "Changer l’image"
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
-#: assets/build/blocks/media-full/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/card-grid-card/index.js:58
 #: blocks/media-full/index.js:45
 #: blocks/media-text/index.js:66
@@ -2995,16 +2659,6 @@ msgstr ""
 msgid "Choisir une image"
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
-#: assets/build/blocks/content-storytelling/index.js:1
-#: assets/build/blocks/founder-story/index.js:1
-#: assets/build/blocks/hero-devis/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: assets/build/blocks/media-full/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/section-promise/index.js:1
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/card-grid-card/index.js:69
 #: blocks/content-storytelling/index.js:35
 #: blocks/founder-story/index.js:36
@@ -3018,56 +2672,39 @@ msgstr ""
 msgid "Retirer"
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
-#: assets/build/blocks/media-full/index.js:1
-#: assets/build/blocks/media-text/index.js:1
 #: blocks/card-grid-card/index.js:75
 #: blocks/media-full/index.js:75
 #: blocks/media-text/index.js:151
 msgid "Description de l’image"
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
-#: assets/build/blocks/media-full/index.js:1
-#: assets/build/blocks/media-text/index.js:1
 #: blocks/card-grid-card/index.js:76
 #: blocks/media-full/index.js:76
 #: blocks/media-text/index.js:152
 msgid "Décrivez l’image en quelques mots (pour l’accessibilité)."
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
 #: blocks/card-grid-card/index.js:87
 msgid "Texte court"
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
 #: blocks/card-grid-card/index.js:88
 msgid "Une phrase affichée sous le titre. Laissez vide pour aucune."
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
 #: blocks/card-grid-card/index.js:93
 msgid "Lien de la carte"
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
 #: blocks/card-grid-card/index.js:95
 msgid "La page ouverte au clic sur la carte. Laissez vide pour une carte non cliquable."
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/index.js:1
-#: assets/build/blocks/cards-numbered-card/index.js:1
 #: blocks/card-grid-card/index.js:114
 #: blocks/cards-numbered-card/index.js:26
 msgid "Titre de la carte"
 msgstr ""
 
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/quote/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
 #: blocks/card-grid/index.js:33
 #: blocks/cards-numbered/index.js:33
 #: blocks/media-text/index.js:32
@@ -3076,11 +2713,6 @@ msgstr ""
 msgid "Blanc cassé"
 msgstr ""
 
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/quote/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
 #: blocks/card-grid/index.js:34
 #: blocks/cards-numbered/index.js:34
 #: blocks/media-text/index.js:33
@@ -3089,11 +2721,6 @@ msgstr ""
 msgid "Beige"
 msgstr ""
 
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/quote/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
 #: blocks/card-grid/index.js:35
 #: blocks/cards-numbered/index.js:35
 #: blocks/media-text/index.js:34
@@ -3102,11 +2729,6 @@ msgstr ""
 msgid "Pêche"
 msgstr ""
 
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
 #: blocks/card-grid/index.js:65
 #: blocks/cards-numbered/index.js:63
 #: blocks/media-text/index.js:90
@@ -3115,23 +2737,6 @@ msgstr ""
 msgid "Petit texte au-dessus du titre. Laissez vide pour aucun."
 msgstr ""
 
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/contact-form/index.js:1
-#: assets/build/blocks/content-storytelling/index.js:1
-#: assets/build/blocks/destinations-grid/index.js:1
-#: assets/build/blocks/dual-cta/index.js:1
-#: assets/build/blocks/founder-story/index.js:1
-#: assets/build/blocks/hero-contact/index.js:1
-#: assets/build/blocks/hero-devis/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
-#: assets/build/blocks/process/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
-#: assets/build/blocks/section-promise/index.js:1
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/card-grid/index.js:70
 #: blocks/cards-numbered/index.js:68
 #: blocks/contact-form/index.js:25
@@ -3153,11 +2758,6 @@ msgstr ""
 msgid "Titre — début"
 msgstr ""
 
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
 #: blocks/card-grid/index.js:76
 #: blocks/cards-numbered/index.js:74
 #: blocks/media-text/index.js:101
@@ -3166,12 +2766,6 @@ msgstr ""
 msgid "La fin du titre, affichée en orange."
 msgstr ""
 
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/media-full/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/quote/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
 #: blocks/card-grid/index.js:81
 #: blocks/cards-numbered/index.js:88
 #: blocks/media-full/index.js:88
@@ -3181,16 +2775,10 @@ msgstr ""
 msgid "Mise en page"
 msgstr ""
 
-#: assets/build/blocks/card-grid/index.js:1
 #: blocks/card-grid/index.js:83
 msgid "Nombre de colonnes"
 msgstr ""
 
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/quote/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
 #: blocks/card-grid/index.js:93
 #: blocks/cards-numbered/index.js:90
 #: blocks/media-text/index.js:169
@@ -3199,11 +2787,6 @@ msgstr ""
 msgid "Couleur de fond"
 msgstr ""
 
-#: assets/build/blocks/card-grid/index.js:1
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/quote/index.js:1
-#: assets/build/blocks/rich-text/index.js:1
 #: blocks/card-grid/index.js:94
 #: blocks/cards-numbered/index.js:91
 #: blocks/media-text/index.js:170
@@ -3212,482 +2795,397 @@ msgstr ""
 msgid "La couleur derrière cette section."
 msgstr ""
 
-#: assets/build/blocks/cards-numbered-card/index.js:1
 #: blocks/cards-numbered-card/index.js:43
 msgid "Carte vide : remplissez les champs dans la colonne de droite."
 msgstr ""
 
-#: assets/build/blocks/cards-numbered/index.js:1
-#: assets/build/blocks/team-grid/index.js:1
 #: blocks/cards-numbered/index.js:81
 #: blocks/team-grid/index.js:93
 msgid "Texte à droite du titre"
 msgstr ""
 
-#: assets/build/blocks/cards-numbered/index.js:1
 #: blocks/cards-numbered/index.js:82
 msgid "Petit texte affiché à droite du titre. Laissez vide pour aucun."
 msgstr ""
 
-#: assets/build/blocks/contact-form/index.js:1
 #: blocks/contact-form/index.js:17
 msgid "Titre du formulaire"
 msgstr ""
 
-#: assets/build/blocks/contact-form/index.js:1
 #: blocks/contact-form/index.js:22
 msgid "Petit texte au-dessus du titre du formulaire."
 msgstr ""
 
-#: assets/build/blocks/contact-form/index.js:1
-#: assets/build/blocks/hero-contact/index.js:1
 #: blocks/contact-form/index.js:33
 #: blocks/hero-contact/index.js:33
 msgid "Le ou les mots du titre mis en avant en orange."
 msgstr ""
 
 #. translators: %d = numéro de photo.
-#: assets/build/blocks/content-storytelling/index.js:1
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/content-storytelling/index.js:30
 #: blocks/founder-story/index.js:31
 #, js-format
 msgid "Changer la photo %d"
 msgstr ""
 
-#: assets/build/blocks/content-storytelling/index.js:1
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/content-storytelling/index.js:31
 #: blocks/founder-story/index.js:32
 #, js-format
 msgid "Choisir la photo %d"
 msgstr ""
 
-#: assets/build/blocks/content-storytelling/index.js:1
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/content-storytelling/index.js:53
 #: blocks/founder-story/index.js:54
 msgid "Surtitre (facultatif)"
 msgstr ""
 
-#: assets/build/blocks/content-storytelling/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/content-storytelling/index.js:72
 #: blocks/media-text/index.js:109
 #: blocks/section-promise/index.js:85
 msgid "Laissez une ligne vide entre deux paragraphes."
 msgstr ""
 
-#: assets/build/blocks/content-storytelling/index.js:1
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/content-storytelling/index.js:75
+#: blocks/destination-gallery/index.js:70
 #: blocks/founder-story/index.js:106
 msgid "Photos"
 msgstr ""
 
-#: assets/build/blocks/destination-gallery/index.js:1
-#: blocks/destination-gallery/index.js:56
+#: blocks/destination-gallery/index.js:67
 msgid "Affichée à droite du titre, en écriture manuscrite."
 msgstr ""
 
-#: assets/build/blocks/destination-gallery/index.js:1
-#: blocks/destination-gallery/index.js:59
-msgid "Les photos se choisissent dans « Galerie de la destination », sur la fiche."
+#: blocks/destination-gallery/index.js:89
+msgid "Modifier les photos"
 msgstr ""
 
-#: assets/build/blocks/destinations-grid/index.js:1
+#: blocks/destination-gallery/index.js:90
+msgid "Choisir des photos"
+msgstr ""
+
+#. translators: %d : numéro de la photo.
+#: blocks/destination-gallery/index.js:99
+#, js-format
+msgid "Photo %d — badge"
+msgstr ""
+
+#: blocks/destination-gallery/index.js:105
+msgid "Le badge s’affiche sur la photo (ex. : Jour 2). Laissez vide pour ne rien afficher. Sans photo, la section ne s’affiche pas sur le site."
+msgstr ""
+
 #: blocks/destinations-grid/index.js:24
 msgid "Destination en grand (1re)"
 msgstr ""
 
-#: assets/build/blocks/destinations-grid/index.js:1
 #: blocks/destinations-grid/index.js:25
 msgid "Destination 2"
 msgstr ""
 
-#: assets/build/blocks/destinations-grid/index.js:1
 #: blocks/destinations-grid/index.js:26
 msgid "Destination 3"
 msgstr ""
 
-#: assets/build/blocks/destinations-grid/index.js:1
 #: blocks/destinations-grid/index.js:27
 msgid "Destination 4 (large)"
 msgstr ""
 
-#: assets/build/blocks/destinations-grid/index.js:1
-#: assets/build/blocks/practical-card/index.js:1
 #: blocks/destinations-grid/index.js:46
-#: blocks/practical-card/index.js:21
+#: blocks/destinations-suggestions/index.js:46
+#: blocks/practical-card/index.js:18
+#: blocks/section-accessibility/index.js:26
 msgid "— Aucune —"
 msgstr ""
 
-#: assets/build/blocks/destinations-grid/index.js:1
 #: blocks/destinations-grid/index.js:93
 msgid "Laissez vide pour aller vers la liste des destinations."
 msgstr ""
 
-#: assets/build/blocks/destinations-grid/index.js:1
 #: blocks/destinations-grid/index.js:97
+#: blocks/destinations-suggestions/index.js:114
 msgid "Destinations affichées"
 msgstr ""
 
 #. translators: %d = nombre de destinations.
-#: assets/build/blocks/destinations-grid/index.js:2
 #: blocks/destinations-grid/index.js:110
 #, js-format
 msgid "Choisissez %d destinations. La 1re s’affiche en grand à gauche."
 msgstr ""
 
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/itinerary/index.js:1
-#: assets/build/blocks/section-practical/index.js:1
-#: blocks/destinations-suggestions/index.js:55
+#: blocks/destinations-suggestions/index.js:94
 #: blocks/itinerary/index.js:71
 #: blocks/section-practical/index.js:73
 msgid "Texte affiché à droite du titre."
 msgstr ""
 
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: blocks/destinations-suggestions/index.js:58
+#: blocks/destinations-suggestions/index.js:97
 #: blocks/hero-qsn/index.js:60
 msgid "Bouton"
 msgstr ""
 
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: blocks/destinations-suggestions/index.js:69
+#: blocks/destinations-suggestions/index.js:108
 msgid "Laissez vide pour aller vers la liste de toutes les destinations."
 msgstr ""
 
-#: assets/build/blocks/destinations-suggestions/index.js:1
-#: blocks/destinations-suggestions/index.js:75
-msgid "Les destinations affichées se choisissent dans la fiche, champ « Destinations suggérées »."
+#: blocks/destinations-suggestions/index.js:125
+msgid "Sans destination choisie, la section ne s’affiche pas sur le site."
 msgstr ""
 
-#: assets/build/blocks/devis-form/index.js:1
 #: blocks/devis-form/index.js:17
 msgid "Formulaire de devis"
 msgstr ""
 
-#: assets/build/blocks/devis-form/index.js:1
 #: blocks/devis-form/index.js:19
 msgid "Le formulaire et les questions sont gérés par l’équipe Adaptours. Il n’y a rien à régler ici."
 msgstr ""
 
-#: assets/build/blocks/dual-cta/index.js:1
 #: blocks/dual-cta/index.js:23
 msgid "Carte 1 — Voyager"
 msgstr ""
 
-#: assets/build/blocks/dual-cta/index.js:1
 #: blocks/dual-cta/index.js:46
 #: blocks/dual-cta/index.js:80
 msgid "Bouton — texte"
 msgstr ""
 
-#: assets/build/blocks/dual-cta/index.js:1
 #: blocks/dual-cta/index.js:51
 #: blocks/dual-cta/index.js:86
 msgid "Bouton — lien"
 msgstr ""
 
-#: assets/build/blocks/dual-cta/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/dual-cta/index.js:54
 #: blocks/hero-home/index.js:104
 msgid "Laissez vide pour pointer vers la page Devis."
 msgstr ""
 
-#: assets/build/blocks/dual-cta/index.js:1
 #: blocks/dual-cta/index.js:57
 msgid "Carte 2 — Nous rejoindre"
 msgstr ""
 
-#: assets/build/blocks/dual-cta/index.js:1
 #: blocks/dual-cta/index.js:83
 msgid "Laissez vide pour afficher l’e-mail général du site."
 msgstr ""
 
-#: assets/build/blocks/dual-cta/index.js:1
 #: blocks/dual-cta/index.js:89
 msgid "Laissez vide pour écrire à l’e-mail général du site."
 msgstr ""
 
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/founder-story/index.js:71
 msgid "Paragraphe d’introduction"
 msgstr ""
 
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/founder-story/index.js:77
 msgid "Citation — début"
 msgstr ""
 
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/founder-story/index.js:82
 msgid "Citation — fin en orange"
 msgstr ""
 
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/founder-story/index.js:85
 msgid "Derniers mots de la citation, mis en avant."
 msgstr ""
 
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/founder-story/index.js:88
 msgid "Paragraphe de conclusion"
 msgstr ""
 
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/founder-story/index.js:94
 msgid "Signature"
 msgstr ""
 
-#: assets/build/blocks/founder-story/index.js:1
 #: blocks/founder-story/index.js:101
 msgid "Rôle"
 msgstr ""
 
-#: assets/build/blocks/hero-contact/index.js:1
-#: assets/build/blocks/hero-devis/index.js:1
 #: blocks/hero-contact/index.js:17
 #: blocks/hero-devis/index.js:22
 msgid "En-tête"
 msgstr ""
 
-#: assets/build/blocks/hero-contact/index.js:1
 #: blocks/hero-contact/index.js:36
 msgid "Titre — fin"
 msgstr ""
 
-#: assets/build/blocks/hero-contact/index.js:1
 #: blocks/hero-contact/index.js:39
 msgid "Laissez vide si le titre se termine par le mot en orange."
 msgstr ""
 
-#: assets/build/blocks/hero-devis/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
 #: blocks/hero-devis/index.js:38
 #: blocks/hero-home/index.js:72
 #: blocks/hero-qsn/index.js:44
 msgid "Le ou les mots du titre mis en avant."
 msgstr ""
 
-#: assets/build/blocks/hero-devis/index.js:1
 #: blocks/hero-devis/index.js:46
 msgid "Photo de fond"
 msgstr ""
 
-#: assets/build/blocks/hero-devis/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
 #: blocks/hero-devis/index.js:56
 #: blocks/hero-home/index.js:35
 #: blocks/hero-qsn/index.js:83
 msgid "Changer la photo"
 msgstr ""
 
-#: assets/build/blocks/hero-devis/index.js:1
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
 #: blocks/hero-devis/index.js:57
 #: blocks/hero-home/index.js:36
 #: blocks/hero-qsn/index.js:84
+#: blocks/itinerary-step/index.js:79
 msgid "Choisir une photo"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/hero-home/index.js:31
 #, js-format
 msgid "Photo %d du collage"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/hero-home/index.js:75
 msgid "Ligne manuscrite — début"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/hero-home/index.js:78
 msgid "Texte manuscrit avant les destinations qui défilent (ex. « d’ici »). Laissez vide pour masquer la ligne."
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/hero-home/index.js:81
 msgid "Destinations qui défilent (une par ligne)"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/hero-home/index.js:84
 msgid "La première s’affiche, les suivantes défilent en boucle (ex. « jusqu’à Bali », « jusqu’au Kenya »). Laissez une seule ligne pour ne rien faire défiler."
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/hero-qsn/index.js:1
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/hero-home/index.js:87
 #: blocks/hero-qsn/index.js:53
 #: blocks/page-header/index.js:63
 msgid "Introduction"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/hero-home/index.js:94
 #: blocks/media-text/index.js:115
 #: blocks/page-header/index.js:70
 msgid "Boutons"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/hero-home/index.js:96
 #: blocks/media-text/index.js:117
 #: blocks/page-header/index.js:72
 msgid "Bouton principal — texte"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/hero-home/index.js:101
 msgid "Bouton principal — lien"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/hero-home/index.js:107
 #: blocks/media-text/index.js:130
 #: blocks/page-header/index.js:85
 msgid "Bouton secondaire — texte"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/hero-home/index.js:112
 msgid "Bouton secondaire — lien"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/hero-home/index.js:115
 msgid "Laissez vide pour pointer vers la liste des destinations."
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/hero-home/index.js:118
 msgid "Photos du collage"
 msgstr ""
 
-#: assets/build/blocks/hero-home/index.js:1
 #: blocks/hero-home/index.js:120
 msgid "Les 4 photos du collage décoratif autour du titre. Affichées sur grand écran uniquement ; laissées vides, un fond de remplacement s’affiche."
 msgstr ""
 
-#: assets/build/blocks/hero-qsn/index.js:1
 #: blocks/hero-qsn/index.js:47
 msgid "Ligne manuscrite"
 msgstr ""
 
-#: assets/build/blocks/hero-qsn/index.js:1
 #: blocks/hero-qsn/index.js:50
 msgid "Dernière ligne du titre, en écriture manuscrite. Laissez vide pour la masquer."
 msgstr ""
 
-#: assets/build/blocks/hero-qsn/index.js:1
 #: blocks/hero-qsn/index.js:70
 msgid "Par défaut, mène à la section Équipe plus bas dans la page."
 msgstr ""
 
-#: assets/build/blocks/hero-qsn/index.js:1
 #: blocks/hero-qsn/index.js:73
 msgid "Photo principale"
 msgstr ""
 
-#: assets/build/blocks/itinerary-step/index.js:1
-#: blocks/itinerary-step/index.js:42
+#: blocks/itinerary-step/index.js:48
 msgid "Étape"
 msgstr ""
 
-#: assets/build/blocks/itinerary-step/index.js:1
-#: blocks/itinerary-step/index.js:47
-msgid "Le ou les mots du titre de l’étape à mettre en orange (facultatif)."
+#: blocks/itinerary-step/index.js:58
+msgid "Ajouté à la fin du titre, en orange (facultatif)."
 msgstr ""
 
-#: assets/build/blocks/itinerary-step/index.js:1
-#: blocks/itinerary-step/index.js:70
-msgid "Titre de l’étape…"
-msgstr ""
-
-#: assets/build/blocks/itinerary-step/index.js:1
-#: blocks/itinerary-step/index.js:78
+#: blocks/itinerary-step/index.js:68
 msgid "Que se passe-t-il ce jour-là ?"
 msgstr ""
 
-#: assets/build/blocks/itinerary/index.js:1
+#: blocks/itinerary-step/index.js:78
+msgid "Remplacer la photo"
+msgstr ""
+
+#: blocks/itinerary-step/index.js:90
+msgid "Retirer la photo"
+msgstr ""
+
+#: blocks/itinerary-step/index.js:107
+msgid "Étape à remplir dans le panneau de droite."
+msgstr ""
+
 #: blocks/itinerary/index.js:62
 msgid "Le ou les mots du titre à mettre en orange (facultatif)."
 msgstr ""
 
-#: assets/build/blocks/kpi-bar/index.js:1
 #: blocks/kpi-bar/index.js:53
 msgid "Chiffre"
 msgstr ""
 
-#: assets/build/blocks/kpi-bar/index.js:1
 #: blocks/kpi-bar/index.js:65
 msgid "Libellé"
 msgstr ""
 
-#: assets/build/blocks/legal-info/index.js:1
 #: blocks/legal-info/index.js:19
 msgid "Ces informations se modifient dans Réglages → Coordonnées & liens (section « Informations légales »)."
 msgstr ""
 
-#: assets/build/blocks/media-full/index.js:1
 #: blocks/media-full/index.js:70
 msgid "La grande image affichée par cette section."
 msgstr ""
 
-#: assets/build/blocks/media-full/index.js:1
 #: blocks/media-full/index.js:82
 msgid "Légende"
 msgstr ""
 
-#: assets/build/blocks/media-full/index.js:1
 #: blocks/media-full/index.js:83
 msgid "Petit texte affiché en bas de l’image. Laissez vide pour aucune."
 msgstr ""
 
-#: assets/build/blocks/media-full/index.js:1
 #: blocks/media-full/index.js:90
 msgid "Largeur"
 msgstr ""
 
-#: assets/build/blocks/media-full/index.js:1
 #: blocks/media-full/index.js:93
 msgid "Pleine largeur"
 msgstr ""
 
-#: assets/build/blocks/media-full/index.js:1
 #: blocks/media-full/index.js:94
 msgid "Cadrée"
 msgstr ""
 
-#: assets/build/blocks/media-full/index.js:1
 #: blocks/media-full/index.js:107
 msgid "Image en grand"
 msgstr ""
 
-#: assets/build/blocks/media-full/index.js:1
 #: blocks/media-full/index.js:108
 msgid "Choisissez une image dans la colonne de droite."
 msgstr ""
 
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/media-text/index.js:118
 #: blocks/media-text/index.js:131
 #: blocks/page-header/index.js:73
@@ -3695,803 +3193,678 @@ msgstr ""
 msgid "Laissez le texte vide pour masquer le bouton."
 msgstr ""
 
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/media-text/index.js:123
 #: blocks/page-header/index.js:78
 msgid "Bouton principal — adresse"
 msgstr ""
 
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/media-text/index.js:125
 #: blocks/page-header/index.js:80
 msgid "La page ouverte au clic (par exemple /devis/)."
 msgstr ""
 
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/media-text/index.js:136
 #: blocks/page-header/index.js:91
 msgid "Bouton secondaire — adresse"
 msgstr ""
 
-#: assets/build/blocks/media-text/index.js:1
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/media-text/index.js:138
 #: blocks/page-header/index.js:93
 msgid "La page ouverte au clic."
 msgstr ""
 
-#: assets/build/blocks/media-text/index.js:1
 #: blocks/media-text/index.js:146
 msgid "L’image affichée à côté du texte."
 msgstr ""
 
-#: assets/build/blocks/media-text/index.js:1
 #: blocks/media-text/index.js:160
 msgid "Position de l’image"
 msgstr ""
 
-#: assets/build/blocks/media-text/index.js:1
 #: blocks/media-text/index.js:163
 msgid "À droite"
 msgstr ""
 
-#: assets/build/blocks/media-text/index.js:1
 #: blocks/media-text/index.js:164
 msgid "À gauche"
 msgstr ""
 
-#: assets/build/blocks/media-text/index.js:1
 #: blocks/media-text/index.js:183
 msgid "Cette section est vide : remplissez les champs dans la colonne de droite."
 msgstr ""
 
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/page-header/index.js:64
 msgid "Quelques phrases affichées sous le titre. Laissez vide pour aucune."
 msgstr ""
 
-#: assets/build/blocks/page-header/index.js:1
 #: blocks/page-header/index.js:105
 msgid "Cet en-tête est vide : remplissez les champs dans la colonne de droite."
 msgstr ""
 
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:46
+#: blocks/practical-card/index.js:38
+msgid "Par exemple : Visa & formalités."
+msgstr ""
+
+#: blocks/practical-card/index.js:47
+#: blocks/section-accessibility/index.js:106
 msgid "Icône"
 msgstr ""
 
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:65
-msgid "Titre (ex. : Visa & formalités)"
-msgstr ""
-
-#: assets/build/blocks/practical-card/index.js:1
-#: blocks/practical-card/index.js:73
-msgid "Détail pratique…"
+#: blocks/practical-card/index.js:66
+msgid "Carte à remplir dans le panneau de droite."
 msgstr ""
 
 #. translators: %d = numéro d'étape.
-#: assets/build/blocks/process/index.js:1
 #: blocks/process/index.js:17
 #, js-format
 msgid "Étape %d"
 msgstr ""
 
-#: assets/build/blocks/process/index.js:1
 #: blocks/process/index.js:31
 msgid "Points clés"
 msgstr ""
 
-#: assets/build/blocks/process/index.js:1
 #: blocks/process/index.js:34
 msgid "Un point par ligne (chaque ligne s’affiche avec une coche)."
 msgstr ""
 
-#: assets/build/blocks/process/index.js:1
 #: blocks/process/index.js:38
 msgid "Durée indicative"
 msgstr ""
 
-#: assets/build/blocks/process/index.js:1
 #: blocks/process/index.js:41
 msgid "Ex. « ~ 48 h ». Laissez vide pour masquer."
 msgstr ""
 
-#: assets/build/blocks/process/index.js:1
 #: blocks/process/index.js:44
 msgid "Bouton — texte (facultatif)"
 msgstr ""
 
-#: assets/build/blocks/process/index.js:1
 #: blocks/process/index.js:49
 msgid "Bouton — lien (facultatif)"
 msgstr ""
 
-#: assets/build/blocks/quote/index.js:1
 #: blocks/quote/index.js:32
 msgid "Contenu"
 msgstr ""
 
-#: assets/build/blocks/quote/index.js:1
 #: blocks/quote/index.js:34
 msgid "Citation"
 msgstr ""
 
-#: assets/build/blocks/quote/index.js:1
 #: blocks/quote/index.js:35
 msgid "Le texte de la citation, sans guillemets : ils sont ajoutés automatiquement."
 msgstr ""
 
-#: assets/build/blocks/quote/index.js:1
 #: blocks/quote/index.js:41
 msgid "Auteur"
 msgstr ""
 
-#: assets/build/blocks/quote/index.js:1
 #: blocks/quote/index.js:42
 msgid "Exemple : Camille & Théo — Mexique, mars 2026. Laissez vide pour aucun."
 msgstr ""
 
-#: assets/build/blocks/quote/index.js:1
 #: blocks/quote/index.js:47
 msgid "Mise en avant"
 msgstr ""
 
-#: assets/build/blocks/quote/index.js:1
 #: blocks/quote/index.js:50
 msgid "Recopiez ici un court extrait de la citation à souligner. Laissez vide pour aucun."
 msgstr ""
 
-#: assets/build/blocks/quote/index.js:1
 #: blocks/quote/index.js:71
 msgid "Cette citation est vide : remplissez les champs dans la colonne de droite."
 msgstr ""
 
-#: assets/build/blocks/recruitment-condition/index.js:1
 #: blocks/recruitment-condition/index.js:28
 msgid "Titre de la condition"
 msgstr ""
 
-#: assets/build/blocks/recruitment-condition/index.js:1
 #: blocks/recruitment-condition/index.js:36
 msgid "Explication…"
 msgstr ""
 
-#: assets/build/blocks/recruitment/index.js:1
 #: blocks/recruitment/index.js:45
 msgid "Candidatures"
 msgstr ""
 
-#: assets/build/blocks/recruitment/index.js:1
 #: blocks/recruitment/index.js:47
 msgid "Adresse e-mail pour les CV"
 msgstr ""
 
-#: assets/build/blocks/recruitment/index.js:1
 #: blocks/recruitment/index.js:50
 msgid "Laissez vide pour utiliser l’e-mail général du site."
 msgstr ""
 
-#: assets/build/blocks/recruitment/index.js:1
-#: assets/build/blocks/team-grid/index.js:1
 #: blocks/recruitment/index.js:72
 #: blocks/recruitment/index.js:115
 #: blocks/team-grid/index.js:75
 msgid "Titre…"
 msgstr ""
 
-#: assets/build/blocks/recruitment/index.js:1
-#: assets/build/blocks/team-grid/index.js:1
 #: blocks/recruitment/index.js:80
 #: blocks/recruitment/index.js:123
 #: blocks/team-grid/index.js:83
 msgid "mot(s) en orange"
 msgstr ""
 
-#: assets/build/blocks/recruitment/index.js:1
 #: blocks/recruitment/index.js:89
 msgid "Présentation du poste…"
 msgstr ""
 
-#: assets/build/blocks/recruitment/index.js:1
 #: blocks/recruitment/index.js:95
 msgid "(e-mail général du site)"
 msgstr ""
 
-#: assets/build/blocks/recruitment/index.js:1
 #: blocks/recruitment/index.js:132
 msgid "Sous-titre…"
 msgstr ""
 
-#: assets/build/blocks/rich-text/index.js:1
 #: blocks/rich-text/index.js:22
 msgid "Votre texte…"
 msgstr ""
 
-#: assets/build/blocks/section-accessibility/index.js:1
-#: blocks/section-accessibility/index.js:53
-msgid "Le texte d’introduction et les 4 cartes se remplissent dans la fiche de cette destination."
+#: blocks/section-accessibility/index.js:71
+msgid "Quelques lignes affichées à gauche, à côté des cartes."
 msgstr ""
 
-#: assets/build/blocks/section-map/index.js:1
-#: blocks/section-map/index.js:45
+#. translators: %d : numéro de la carte.
+#: blocks/section-accessibility/index.js:82
+#, js-format
+msgid "Carte %d"
+msgstr ""
+
+#: blocks/section-accessibility/index.js:91
+msgid "Par exemple : Fauteuil roulant."
+msgstr ""
+
+#: blocks/section-accessibility/index.js:100
+msgid "Laissez le titre et la description vides pour masquer cette carte."
+msgstr ""
+
+#: blocks/section-map/index.js:54
 msgid "Par exemple « De Paris à ». Le mot suivant (la destination) se met en orange ci-dessous."
 msgstr ""
 
-#: assets/build/blocks/section-map/index.js:1
-#: blocks/section-map/index.js:54
+#: blocks/section-map/index.js:63
 msgid "Le nom de la destination, mis en orange à la fin du titre (ex. : Denpasar)."
 msgstr ""
 
-#: assets/build/blocks/section-map/index.js:1
-#: blocks/section-map/index.js:60
+#: blocks/section-map/index.js:69
 msgid "Texte sur le vol"
 msgstr ""
 
-#: assets/build/blocks/section-map/index.js:1
-#: blocks/section-map/index.js:63
+#: blocks/section-map/index.js:72
 msgid "Quelques lignes sur le trajet, affichées à droite du titre."
 msgstr ""
 
-#: assets/build/blocks/section-map/index.js:1
-#: blocks/section-map/index.js:69
-msgid "Distance"
+#: blocks/section-map/index.js:87
+msgid "Remplacer la carte"
 msgstr ""
 
-#: assets/build/blocks/section-map/index.js:1
-#: blocks/section-map/index.js:72
-msgid "Laissez vide pour calculer automatiquement la distance à partir de la fiche destination."
+#: blocks/section-map/index.js:88
+msgid "Choisir une carte"
 msgstr ""
 
-#: assets/build/blocks/section-promise/index.js:1
+#: blocks/section-map/index.js:99
+msgid "Retirer la carte"
+msgstr ""
+
+#: blocks/section-map/index.js:103
+msgid "La distance et la bande d’infos sous la carte (décalage, visa, monnaie, langue) se remplissent dans la fiche de cette destination, plus bas sur cette page."
+msgstr ""
+
 #: blocks/section-promise/index.js:76
 msgid "La fin du titre, mise en avant en orange."
 msgstr ""
 
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/section-promise/index.js:81
 msgid "Texte de présentation"
 msgstr ""
 
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/section-promise/index.js:88
 msgid "Images"
 msgstr ""
 
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/section-promise/index.js:90
 msgid "Grande image"
 msgstr ""
 
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/section-promise/index.js:91
 msgid "La grande carte du collage, à gauche."
 msgstr ""
 
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/section-promise/index.js:96
 msgid "Petite image"
 msgstr ""
 
-#: assets/build/blocks/section-promise/index.js:1
 #: blocks/section-promise/index.js:97
 msgid "La petite carte posée par-dessus, en bas à droite."
 msgstr ""
 
-#: assets/build/blocks/team-grid-member/index.js:1
 #: blocks/team-grid-member/index.js:45
 msgid "Photo"
 msgstr ""
 
-#: assets/build/blocks/team-grid-member/index.js:1
 #: blocks/team-grid-member/index.js:65
 msgid "Poste"
 msgstr ""
 
-#: assets/build/blocks/team-grid-member/index.js:1
 #: blocks/team-grid-member/index.js:75
 msgid "Petite phrase"
 msgstr ""
 
-#: assets/build/blocks/team-grid/index.js:1
 #: blocks/team-grid/index.js:47
 msgid "Bouton « on recrute ? »"
 msgstr ""
 
-#: assets/build/blocks/team-grid/index.js:1
 #: blocks/team-grid/index.js:52
 msgid "Par défaut, mène à la section Recrutement plus bas dans la page."
 msgstr ""
 
-#: assets/build/blocks/team-grid/index.js:1
 #: blocks/team-grid/index.js:106
 msgid "on recrute, par curiosité ?"
 msgstr ""
 
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/team-intro/index.js:44
 msgid "Paragraphe 1"
 msgstr ""
 
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/team-intro/index.js:50
 msgid "Paragraphe 2"
 msgstr ""
 
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/team-intro/index.js:65
 msgid "Laissez vide pour aller vers la page « Qui sommes-nous »."
 msgstr ""
 
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/team-intro/index.js:68
 msgid "Visuel"
 msgstr ""
 
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/team-intro/index.js:78
 msgid "Changer le visuel"
 msgstr ""
 
-#: assets/build/blocks/team-intro/index.js:1
 #: blocks/team-intro/index.js:79
 msgid "Choisir un visuel"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/block.json
 #: blocks/avis-grid/block.json
 msgctxt "block title"
 msgid "Avis clients (grille)"
 msgstr ""
 
-#: assets/build/blocks/avis-grid/block.json
 #: blocks/avis-grid/block.json
 msgctxt "block description"
 msgid "Section « avis clients » : l'avis du mois (grande carte sombre) + les 2 avis les plus récents + la note Google + un encart avec bouton. Les avis proviennent de la rubrique « Avis »."
 msgstr ""
 
-#: assets/build/blocks/avis-spotlight/block.json
 #: blocks/avis-spotlight/block.json
 msgctxt "block title"
 msgid "Fiche destination — avis en avant"
 msgstr ""
 
-#: assets/build/blocks/avis-spotlight/block.json
 #: blocks/avis-spotlight/block.json
 msgctxt "block description"
-msgid "Sur une fiche destination : met en avant l'avis choisi dans le champ « Avis mis en avant » de la destination. Aucun réglage ici, tout vient de la fiche."
+msgid "Sur une fiche destination : met en avant un avis client. L'avis se choisit dans le panneau de droite."
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/block.json
 #: blocks/card-grid-card/block.json
 msgctxt "block title"
 msgid "Carte illustrée"
 msgstr ""
 
-#: assets/build/blocks/card-grid-card/block.json
 #: blocks/card-grid-card/block.json
 msgctxt "block description"
 msgid "Une carte illustrée : image, titre, texte et lien facultatif. À utiliser dans le bloc « Grille de cartes »."
 msgstr ""
 
-#: assets/build/blocks/card-grid/block.json
 #: blocks/card-grid/block.json
 msgctxt "block title"
 msgid "Grille de cartes"
 msgstr ""
 
-#: assets/build/blocks/card-grid/block.json
 #: blocks/card-grid/block.json
 msgctxt "block description"
 msgid "En-tête (surtitre, titre) et une grille de cartes illustrées (image, titre, texte, lien facultatif). Ajoutez autant de cartes que nécessaire."
 msgstr ""
 
-#: assets/build/blocks/cards-numbered-card/block.json
 #: blocks/cards-numbered-card/block.json
 msgctxt "block title"
 msgid "Carte numérotée"
 msgstr ""
 
-#: assets/build/blocks/cards-numbered-card/block.json
 #: blocks/cards-numbered-card/block.json
 msgctxt "block description"
 msgid "Une carte numérotée : titre et description. À utiliser dans le bloc « Cartes numérotées »."
 msgstr ""
 
-#: assets/build/blocks/cards-numbered/block.json
 #: blocks/cards-numbered/block.json
 msgctxt "block title"
 msgid "Cartes numérotées"
 msgstr ""
 
-#: assets/build/blocks/cards-numbered/block.json
 #: blocks/cards-numbered/block.json
 msgctxt "block description"
 msgid "En-tête (surtitre, titre, texte) et une série de cartes numérotées automatiquement. Ajoutez autant de cartes que nécessaire."
 msgstr ""
 
-#: assets/build/blocks/contact-form/block.json
 #: blocks/contact-form/block.json
 msgctxt "block title"
 msgid "Contact — coordonnées + formulaire"
 msgstr ""
 
-#: assets/build/blocks/contact-form/block.json
 #: blocks/contact-form/block.json
 msgctxt "block description"
 msgid "Deux colonnes : coordonnées (adresse, téléphone, e-mail repris des réglages) et formulaire de contact."
 msgstr ""
 
-#: assets/build/blocks/content-storytelling/block.json
 #: blocks/content-storytelling/block.json
 msgctxt "block title"
 msgid "Contenu — texte + photos"
 msgstr ""
 
-#: assets/build/blocks/content-storytelling/block.json
 #: blocks/content-storytelling/block.json
 msgctxt "block description"
 msgid "Contenu : surtitre, titre et texte à gauche, 3 photos façon Polaroïd à droite."
 msgstr ""
 
-#: assets/build/blocks/destination-gallery/block.json
 #: blocks/destination-gallery/block.json
 msgctxt "block title"
 msgid "Galerie de la destination"
 msgstr ""
 
-#: assets/build/blocks/destination-gallery/block.json
 #: blocks/destination-gallery/block.json
 msgctxt "block description"
 msgid "Section « ce que vous allez voir » : titre et grille de photos (clic = agrandissement plein écran). Les photos viennent de la galerie de la fiche destination."
 msgstr ""
 
-#: assets/build/blocks/destinations-grid/block.json
 #: blocks/destinations-grid/block.json
 msgctxt "block title"
 msgid "Accueil — destinations"
 msgstr ""
 
-#: assets/build/blocks/destinations-grid/block.json
 #: blocks/destinations-grid/block.json
 msgctxt "block description"
 msgid "Section « Des destinations variées » : surtitre, titre, texte, bouton et une sélection de 4 destinations (la 1re en grand)."
 msgstr ""
 
-#: assets/build/blocks/destinations-suggestions/block.json
 #: blocks/destinations-suggestions/block.json
 msgctxt "block title"
 msgid "Destinations suggérées"
 msgstr ""
 
-#: assets/build/blocks/destinations-suggestions/block.json
 #: blocks/destinations-suggestions/block.json
 msgctxt "block description"
 msgid "Section « vous aimerez aussi » : titre, texte d’intro, bouton et jusqu’à 4 destinations. Les destinations se choisissent dans la fiche."
 msgstr ""
 
-#: assets/build/blocks/devis-form/block.json
 #: blocks/devis-form/block.json
 msgctxt "block title"
 msgid "Devis — formulaire"
 msgstr ""
 
-#: assets/build/blocks/devis-form/block.json
 #: blocks/devis-form/block.json
 msgctxt "block description"
 msgid "Le formulaire de demande de devis. Sa structure est gérée par l'équipe Adaptours ; rien à régler ici."
 msgstr ""
 
-#: assets/build/blocks/dual-cta/block.json
 #: blocks/dual-cta/block.json
 msgctxt "block title"
 msgid "Qui sommes-nous — deux cartes-boutons"
 msgstr ""
 
-#: assets/build/blocks/dual-cta/block.json
 #: blocks/dual-cta/block.json
 msgctxt "block description"
 msgid "Deux cartes côte à côte (l'une pour voyager, l'autre pour nous rejoindre), chacune avec surtitre, titre, texte et bouton."
 msgstr ""
 
-#: assets/build/blocks/founder-story/block.json
 #: blocks/founder-story/block.json
 msgctxt "block title"
 msgid "Qui sommes-nous — histoire"
 msgstr ""
 
-#: assets/build/blocks/founder-story/block.json
 #: blocks/founder-story/block.json
 msgctxt "block description"
 msgid "Histoire de la maison : titre, paragraphe d'intro, citation mise en avant, paragraphe de conclusion, signature et trois photos façon Polaroïd."
 msgstr ""
 
-#: assets/build/blocks/hero-contact/block.json
 #: blocks/hero-contact/block.json
 msgctxt "block title"
 msgid "Contact — en-tête"
 msgstr ""
 
-#: assets/build/blocks/hero-contact/block.json
 #: blocks/hero-contact/block.json
 msgctxt "block description"
 msgid "En-tête de la page Contact : surtitre, titre (avec mot(s) en orange) et texte d'introduction."
 msgstr ""
 
-#: assets/build/blocks/hero-devis/block.json
 #: blocks/hero-devis/block.json
 msgctxt "block title"
 msgid "Devis — en-tête"
 msgstr ""
 
-#: assets/build/blocks/hero-devis/block.json
 #: blocks/hero-devis/block.json
 msgctxt "block description"
 msgid "En-tête de la page Devis : surtitre, titre (avec mot(s) en orange), texte d'introduction et photo de fond."
 msgstr ""
 
-#: assets/build/blocks/hero-home/block.json
 #: blocks/hero-home/block.json
 msgctxt "block title"
 msgid "Accueil — en-tête"
 msgstr ""
 
-#: assets/build/blocks/hero-home/block.json
 #: blocks/hero-home/block.json
 msgctxt "block description"
 msgid "Grand en-tête de la page d'accueil : surtitre, titre (avec mot(s) en orange et une ligne manuscrite), texte d'introduction et deux boutons."
 msgstr ""
 
-#: assets/build/blocks/hero-qsn/block.json
 #: blocks/hero-qsn/block.json
 msgctxt "block title"
 msgid "Qui sommes-nous — en-tête"
 msgstr ""
 
-#: assets/build/blocks/hero-qsn/block.json
 #: blocks/hero-qsn/block.json
 msgctxt "block description"
 msgid "En-tête de la page Qui sommes-nous : surtitre, titre (avec mot(s) en orange et une ligne manuscrite), texte d'introduction, un bouton et une grande photo."
 msgstr ""
 
-#: assets/build/blocks/itinerary-step/block.json
 #: blocks/itinerary-step/block.json
 msgctxt "block title"
 msgid "Étape du programme"
 msgstr ""
 
-#: assets/build/blocks/itinerary-step/block.json
 #: blocks/itinerary-step/block.json
 msgctxt "block description"
 msgid "Une étape (un jour) du programme : titre, description et image. À utiliser dans le bloc « Le programme »."
 msgstr ""
 
-#: assets/build/blocks/itinerary/block.json
 #: blocks/itinerary/block.json
 msgctxt "block title"
 msgid "Le programme"
 msgstr ""
 
-#: assets/build/blocks/itinerary/block.json
 #: blocks/itinerary/block.json
 msgctxt "block description"
 msgid "Section « le programme » : titre, texte d’intro et liste d’étapes (jour par jour). Ajoutez une étape par jour."
 msgstr ""
 
-#: assets/build/blocks/kpi-bar/block.json
 #: blocks/kpi-bar/block.json
 msgctxt "block title"
 msgid "Chiffres clés (barre)"
 msgstr ""
 
-#: assets/build/blocks/kpi-bar/block.json
 #: blocks/kpi-bar/block.json
 msgctxt "block description"
 msgid "Barre de chiffres clés : une valeur + un libellé par colonne (ex. « +800 voyageurs »). Le nombre de colonnes est fixé par le design."
 msgstr ""
 
-#: assets/build/blocks/legal-info/block.json
 #: blocks/legal-info/block.json
 msgctxt "block title"
 msgid "Contact — informations légales"
 msgstr ""
 
-#: assets/build/blocks/legal-info/block.json
 #: blocks/legal-info/block.json
 msgctxt "block description"
 msgid "Bandeau des mentions légales (forme juridique, SIRET, NAF, RCS, TVA, Atout France, APST). Contenu repris des réglages du site."
 msgstr ""
 
-#: assets/build/blocks/media-full/block.json
 #: blocks/media-full/block.json
 msgctxt "block title"
 msgid "Image en grand"
 msgstr ""
 
-#: assets/build/blocks/media-full/block.json
 #: blocks/media-full/block.json
 msgctxt "block description"
 msgid "Une grande image, pleine largeur ou cadrée, avec une légende facultative."
 msgstr ""
 
-#: assets/build/blocks/media-text/block.json
 #: blocks/media-text/block.json
 msgctxt "block title"
 msgid "Texte + image"
 msgstr ""
 
-#: assets/build/blocks/media-text/block.json
 #: blocks/media-text/block.json
 msgctxt "block description"
 msgid "Deux colonnes : un texte (surtitre, titre, paragraphes, boutons) et une image, à droite ou à gauche."
 msgstr ""
 
-#: assets/build/blocks/page-header/block.json
 #: blocks/page-header/block.json
 msgctxt "block title"
 msgid "En-tête de page"
 msgstr ""
 
-#: assets/build/blocks/page-header/block.json
 #: blocks/page-header/block.json
 msgctxt "block description"
 msgid "En-tête de page sur fond dégradé : surtitre, titre (avec mot(s) en orange), texte d'introduction et deux boutons."
 msgstr ""
 
-#: assets/build/blocks/practical-card/block.json
 #: blocks/practical-card/block.json
 msgctxt "block title"
 msgid "Carte pratique"
 msgstr ""
 
-#: assets/build/blocks/practical-card/block.json
 #: blocks/practical-card/block.json
 msgctxt "block description"
 msgid "Une carte pratique (visa, santé, budget…) : icône, titre et description. À utiliser dans le bloc « Ce qu’il faut savoir »."
 msgstr ""
 
-#: assets/build/blocks/process/block.json
 #: blocks/process/block.json
 msgctxt "block title"
 msgid "Accueil — étapes"
 msgstr ""
 
-#: assets/build/blocks/process/block.json
 #: blocks/process/block.json
 msgctxt "block description"
 msgid "Section « Du premier mot au dernier souvenir » : surtitre, titre, texte et 3 étapes (la 3e sur fond sombre)."
 msgstr ""
 
-#: assets/build/blocks/quote/block.json
 #: blocks/quote/block.json
 msgctxt "block title"
 msgid "Citation"
 msgstr ""
 
-#: assets/build/blocks/quote/block.json
 #: blocks/quote/block.json
 msgctxt "block description"
 msgid "Une citation mise en avant, centrée, avec son auteur. Un extrait peut être mis en orange."
 msgstr ""
 
-#: assets/build/blocks/recruitment-condition/block.json
 #: blocks/recruitment-condition/block.json
 msgctxt "block title"
 msgid "Condition de recrutement"
 msgstr ""
 
-#: assets/build/blocks/recruitment-condition/block.json
 #: blocks/recruitment-condition/block.json
 msgctxt "block description"
 msgid "Une condition : titre court et explication. Le numéro est ajouté automatiquement. À utiliser dans le bloc « Recrutement »."
 msgstr ""
 
-#: assets/build/blocks/recruitment/block.json
 #: blocks/recruitment/block.json
 msgctxt "block title"
 msgid "Qui sommes-nous — recrutement"
 msgstr ""
 
-#: assets/build/blocks/recruitment/block.json
 #: blocks/recruitment/block.json
 msgctxt "block description"
 msgid "Section recrutement : présentation et adresse pour les CV à gauche, liste des conditions (à ajouter une par une) à droite."
 msgstr ""
 
-#: assets/build/blocks/rich-text/block.json
 #: blocks/rich-text/block.json
 msgctxt "block title"
 msgid "Texte enrichi"
 msgstr ""
 
-#: assets/build/blocks/rich-text/block.json
 #: blocks/rich-text/block.json
 msgctxt "block description"
 msgid "Bloc de texte : surtitre, titre (avec mot(s) en orange) et une zone de texte libre (paragraphes, sous-titres, listes à puces)."
 msgstr ""
 
-#: assets/build/blocks/section-accessibility/block.json
 #: blocks/section-accessibility/block.json
 msgctxt "block title"
 msgid "Accessibilité"
 msgstr ""
 
-#: assets/build/blocks/section-accessibility/block.json
 #: blocks/section-accessibility/block.json
 msgctxt "block description"
 msgid "Section « pensé pour tous » : titre, texte d’introduction et 4 cartes d’accessibilité (icône + titre + description). Le texte et les cartes viennent de la fiche destination."
 msgstr ""
 
-#: assets/build/blocks/section-map/block.json
 #: blocks/section-map/block.json
 msgctxt "block title"
 msgid "Carte du voyage"
 msgstr ""
 
-#: assets/build/blocks/section-map/block.json
 #: blocks/section-map/block.json
 msgctxt "block description"
 msgid "Section « sur la carte » : titre, texte de vol, carte de la destination et bandeau d’infos (décalage, visa, monnaie, langue). La carte et les infos viennent de la fiche destination."
 msgstr ""
 
-#: assets/build/blocks/section-practical/block.json
 #: blocks/section-practical/block.json
 msgctxt "block title"
 msgid "Ce qu’il faut savoir"
 msgstr ""
 
-#: assets/build/blocks/section-practical/block.json
 #: blocks/section-practical/block.json
 msgctxt "block description"
 msgid "Section « ce qu’il faut savoir » : titre, texte d’intro et cartes pratiques (visa, santé, budget…). Ajoutez autant de cartes que nécessaire."
 msgstr ""
 
-#: assets/build/blocks/section-promise/block.json
 #: blocks/section-promise/block.json
 msgctxt "block title"
 msgid "Accueil — la promesse"
 msgstr ""
 
-#: assets/build/blocks/section-promise/block.json
 #: blocks/section-promise/block.json
 msgctxt "block description"
 msgid "Section « Le voyage, pensé autour de vous » : surtitre, titre, texte de présentation et 4 atouts illustrés."
 msgstr ""
 
-#: assets/build/blocks/team-grid-member/block.json
 #: blocks/team-grid-member/block.json
 msgctxt "block title"
 msgid "Membre de l'équipe"
 msgstr ""
 
-#: assets/build/blocks/team-grid-member/block.json
 #: blocks/team-grid-member/block.json
 msgctxt "block description"
 msgid "Une personne de l'équipe : photo, nom, poste et petite phrase. À utiliser dans le bloc « L'équipe »."
 msgstr ""
 
-#: assets/build/blocks/team-grid/block.json
 #: blocks/team-grid/block.json
 msgctxt "block title"
 msgid "Qui sommes-nous — l'équipe"
 msgstr ""
 
-#: assets/build/blocks/team-grid/block.json
 #: blocks/team-grid/block.json
 msgctxt "block description"
 msgid "Section équipe : surtitre, titre, description et une grille de personnes (à ajouter une par une), avec un encart « on recrute ? » en bas."
 msgstr ""
 
-#: assets/build/blocks/team-intro/block.json
 #: blocks/team-intro/block.json
 msgctxt "block title"
 msgid "Accueil — l'équipe"
 msgstr ""
 
-#: assets/build/blocks/team-intro/block.json
 #: blocks/team-intro/block.json
 msgctxt "block description"
 msgid "Section de présentation de l'équipe : surtitre, titre, deux paragraphes, bouton et un visuel."

@@ -33,7 +33,7 @@ if ( ! $destination_id && isset( $_GET['post_id'] ) ) { // phpcs:ignore WordPres
 	$destination_id = (int) $_GET['post_id']; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 }
 
-$ids = adaptours_get_destination_suggestions( (int) $destination_id );
+$ids = adaptours_get_destination_suggestions( (int) $destination_id, (array) ( $attributes['suggestion_ids'] ?? array() ) );
 
 // Aucune suggestion : on masque la section.
 if ( empty( $ids ) ) {

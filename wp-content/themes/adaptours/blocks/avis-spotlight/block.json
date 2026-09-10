@@ -5,14 +5,21 @@
 	"title": "Fiche destination — avis en avant",
 	"category": "adaptours",
 	"icon": "format-quote",
-	"description": "Sur une fiche destination : met en avant l'avis choisi dans le champ « Avis mis en avant » de la destination. Aucun réglage ici, tout vient de la fiche.",
+	"description": "Sur une fiche destination : met en avant un avis client. L'avis se choisit dans le panneau de droite.",
 	"textdomain": "adaptours",
 	"supports": {
-		"align": ["full"],
+		"align": [
+			"full"
+		],
 		"html": false,
 		"anchor": true
 	},
-	"attributes": {},
+	"attributes": {
+		"avis_id": {
+			"type": "number",
+			"default": 0
+		}
+	},
 	"render": "file:./render.php",
 	"editorScript": "file:./index.js",
 	"style": "file:./style-index.css"

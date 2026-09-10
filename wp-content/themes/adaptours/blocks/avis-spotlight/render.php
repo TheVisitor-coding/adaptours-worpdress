@@ -24,8 +24,11 @@ $destination_id = get_the_ID();
 if ( ! $destination_id ) {
 	$destination_id = get_queried_object_id();
 }
+if ( ! $destination_id && isset( $_GET['post_id'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+	$destination_id = (int) $_GET['post_id']; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+}
 
-$avis_id = adaptours_get_spotlight_avis_id( $destination_id );
+$avis_id = adaptours_get_spotlight_avis_id( $destination_id, (int) ( $attributes['avis_id'] ?? 0 ) );
 if ( ! $avis_id ) {
 	return; // Aucun avis sélectionné/publié : section masquée silencieusement.
 }

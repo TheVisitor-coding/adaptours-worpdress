@@ -24,7 +24,6 @@ $eyebrow        = (string) ( $attributes['eyebrow'] ?? '' );
 $title          = (string) ( $attributes['title'] ?? '' );
 $title_accent   = (string) ( $attributes['title_accent'] ?? '' );
 $description    = (string) ( $attributes['description'] ?? '' );
-$distance_label = (string) ( $attributes['distance_label'] ?? '' );
 
 // ID destination : post courant, ou aperçu éditeur (param GET `post_id`).
 $destination_id = get_the_ID();
@@ -32,10 +31,9 @@ if ( ! $destination_id && isset( $_GET['post_id'] ) ) { // phpcs:ignore WordPres
 	$destination_id = (int) $_GET['post_id']; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 }
 
-$data = adaptours_get_destination_map_args( (int) $destination_id );
+$data = adaptours_get_destination_map_args( (int) $destination_id, (int) ( $attributes['carte_image_id'] ?? 0 ) );
 
-// Ligne distance : libellé libre prioritaire, sinon valeur auto depuis les km.
-$distance = '' !== trim( $distance_label ) ? $distance_label : $data['distance_auto'];
+$distance = $data['distance_auto'];
 
 if ( ! $data['image_id'] && empty( $data['cells'] ) && '' === trim( $distance ) && '' === trim( $description ) ) {
 	return; // Section non renseignée : pas de coquille à en-tête seul.

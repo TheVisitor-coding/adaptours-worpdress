@@ -52,7 +52,6 @@ wp-content/themes/adaptours/
 │   ├── cpt.php                   # CPT destination, avis (§11.1, §11.2)
 │   ├── taxonomies.php            # zone_geographique (§11.3)
 │   ├── acf-config.php            # chargement Local JSON + page d'options (§10.4, §11)
-│   ├── gallery-metabox.php       # métabox galerie → post meta _adaptours_gallery_ids (§11.1)
 │   ├── polylang.php              # CPT/taxos traduisibles + pll_copy_post_metas (§11.7)
 │   ├── roles.php                 # capability manage_adaptours_options + rôle cliente (§6, §12.4)
 │   ├── icons.php                 # liste fermée d'icônes partagée (§9.6.5, §9.6.9)
@@ -202,7 +201,7 @@ méthode ; reportée par bloc dans la spec §12.1 et consolidée en §12.3) :
 | **FP** — longueur figée | nombre d'items connu et fixe (kpi-bar ×4/5, destinations-grid ×5, process ×3, polaroïds storytelling/founder-story ×3, section-accessibility ×4, dual-cta ×2…) | **attributs plats** dans `block.json` (`kpi_1_value`, `kpi_1_label`…) ou champs ACF plats (`accessibility_card_1..4_*`). **Aucune UI de liste à coder**, aucun ajout/retrait côté cliente. |
 | **IB** — longueur variable | nombre d'items libre (itinerary, section-practical, team-grid, recruitment, cards-numbered, card-grid) | **InnerBlocks verrouillés** : `allowedBlocks` = **un seul** bloc enfant `adaptours/*-item`, `templateLock` adapté (`insert`/`all` selon le besoin). La cliente ajoute/réordonne des enfants, sans accès au reste de la palette. |
 | **REL** — relation de posts | sélection de posts existants (destinations-grid ×5, destinations-suggestions ×4, avis-grid, avis-spotlight ×1) | **sélecteur de recherche d'entités** : `core-data` (`useEntityRecords` / `EntitySearchInput`) côté bloc, ou champ **ACF Relationship / Post Object** (Free) côté CPT. Stocke des IDs, pas de duplication de contenu. |
-| **GAL** — galerie | images d'une destination | **métabox native custom** → post meta `_adaptours_gallery_ids` (array d'IDs médiathèque), cf. §4 et `inc/gallery-metabox.php`. |
+| **GAL** — galerie | images d'une destination | **attribut de bloc** `gallery` (liste `{id, jour}`) alimentée par `MediaUpload` dans le panneau du bloc `destination-gallery`, cf. §4. |
 
 ---
 
@@ -223,8 +222,9 @@ méthode ; reportée par bloc dans la spec §12.1 et consolidée en §12.3) :
   dernier jour d'affichage). Rendu par `template-parts/announcement-bar.php` en **premier enfant
   de `.site-header`**, dont il hérite le sticky. Message vide ou date dépassée ⇒ rien n'est rendu.
   Prédicat : `adaptours_get_announcement()` (`inc/helpers.php`).
-- **Galerie** : métabox native custom (`inc/gallery-metabox.php`) → post meta `_adaptours_gallery_ids`
-  (array d'IDs médiathèque), consommée par le bloc `destination-gallery` (§9.6.6, §11.1).
+- **Galerie** : attribut de bloc `gallery` sur `destination-gallery` (liste `{id, jour}`),
+  choisie par `MediaUpload` dans le panneau du bloc. Le badge « jour » est porté par le bloc,
+  donc propre à la destination (il vivait avant sur la pièce jointe, partagé entre destinations).
 - **Exception type** : `prix_a_partir_de` en `number` (filtre budget) ; tous les autres « chiffres »
   en `string` (§9.1).
 
@@ -240,7 +240,6 @@ require 'inc/helpers.php';        // utilitaires + adaptours_bichrome()
 require 'inc/roles.php';          // capability manage_adaptours_options
 require 'inc/cpt.php';            // CPT destination, avis
 require 'inc/taxonomies.php';     // zone_geographique
-require 'inc/gallery-metabox.php';
 require 'inc/polylang.php';       // CPT/taxos traduisibles + pll_copy_post_metas (§11.7)
 require 'inc/icons.php';
 require 'inc/itinerary-tags.php';
@@ -285,7 +284,7 @@ require 'inc/enqueue.php';        // assets front
   `pll_get_post()` (§9.7.9, §9.9.5).
 - `[ACTÉ]` CPT `destination`/`avis` et taxonomies activés dans Polylang (§11.7).
 - `[ACTÉ]` **Synchro des métas** entre traductions via le filtre `pll_copy_post_metas` (spec §7, §11.7) :
-  copiées (`prix_a_partir_de`, `_adaptours_gallery_ids`, `coup_de_coeur`) vs traduites
+  copiées (`prix_a_partir_de`, `coup_de_coeur`, `distance_km`) vs traduites
   par langue (`ville`, `duree`). `is_featured` (CPT `avis`) sera ajouté avec le groupe `avis` (§11.2).
 - `[ACTÉ]` **Traduction v1 manuelle** (Polylang free) ; DeepL utilisé hors WordPress (aide à la
   rédaction, relecture humaine) ; pas de synchro continue FR→EN/ES. Polylang Pro + DeepL = `[FUTUR]`.

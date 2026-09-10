@@ -27,7 +27,7 @@ if ( ! $destination_id && isset( $_GET['post_id'] ) ) { // phpcs:ignore WordPres
 	$destination_id = (int) $_GET['post_id']; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 }
 
-$data = adaptours_get_destination_accessibility_args( (int) $destination_id );
+$data = adaptours_get_destination_accessibility_args( (int) $destination_id, $attributes );
 
 if ( '' === trim( $data['intro'] ) && empty( $data['cards'] ) ) {
 	return; // Section non renseignée : pas de coquille à en-tête seul.

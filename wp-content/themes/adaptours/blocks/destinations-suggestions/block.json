@@ -8,17 +8,44 @@
 	"description": "Section « vous aimerez aussi » : titre, texte d’intro, bouton et jusqu’à 4 destinations. Les destinations se choisissent dans la fiche.",
 	"textdomain": "adaptours",
 	"supports": {
-		"align": ["full"],
+		"align": [
+			"full"
+		],
 		"html": false,
 		"anchor": true
 	},
 	"attributes": {
-		"eyebrow": { "type": "string", "default": "Pour aller plus loin" },
-		"title": { "type": "string", "default": "Vous aimerez aussi" },
-		"title_accent": { "type": "string", "default": "ces îles-là." },
-		"description": { "type": "string", "default": "" },
-		"cta_label": { "type": "string", "default": "Toutes les destinations" },
-		"cta_url": { "type": "string", "default": "" }
+		"eyebrow": {
+			"type": "string",
+			"default": "Pour aller plus loin"
+		},
+		"title": {
+			"type": "string",
+			"default": "Vous aimerez aussi"
+		},
+		"title_accent": {
+			"type": "string",
+			"default": "ces îles-là."
+		},
+		"description": {
+			"type": "string",
+			"default": ""
+		},
+		"cta_label": {
+			"type": "string",
+			"default": "Toutes les destinations"
+		},
+		"cta_url": {
+			"type": "string",
+			"default": ""
+		},
+		"suggestion_ids": {
+			"type": "array",
+			"default": [],
+			"items": {
+				"type": "number"
+			}
+		}
 	},
 	"render": "file:./render.php",
 	"editorScript": "file:./index.js",

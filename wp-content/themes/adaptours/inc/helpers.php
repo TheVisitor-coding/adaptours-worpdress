@@ -350,7 +350,7 @@ function adaptours_get_destination_meta_band( $post_id ) {
  * @param int $post_id ID de la destination.
  * @return array{image_id:int,distance_auto:string,cells:array<int,array{label:string,value:string}>}
  */
-function adaptours_get_destination_map_args( $post_id ) {
+function adaptours_get_destination_map_args( $post_id, $image_id = 0 ) {
 	$post_id = (int) $post_id;
 
 	$decalage      = (string) adaptours_get_destination_meta( $post_id, 'decalage_horaire' );
@@ -399,7 +399,10 @@ function adaptours_get_destination_map_args( $post_id ) {
 	);
 
 	return array(
-		'image_id'      => (int) adaptours_get_destination_meta( $post_id, 'carte_image' ),
+		// Repli sur l'ancien champ de la fiche tant que la migration n'a pas été rejouée.
+		'image_id'      => (int) $image_id > 0
+			? (int) $image_id
+			: (int) get_post_meta( $post_id, 'carte_image', true ),
 		'distance_auto' => $distance_auto,
 		'cells'         => $cells,
 	);
@@ -416,14 +419,20 @@ function adaptours_get_destination_map_args( $post_id ) {
  * @param int $post_id ID de la destination.
  * @return array{intro:string,cards:array<int,array{icon:string,title:string,description:string}>}
  */
-function adaptours_get_destination_accessibility_args( $post_id ) {
+function adaptours_get_destination_accessibility_args( $post_id, $attributes = array() ) {
 	$post_id = (int) $post_id;
+
+	// Repli champ par champ sur la fiche tant que la migration n'a pas été rejouée.
+	$valeur = static function ( $cle_bloc, $cle_fiche ) use ( $attributes, $post_id ) {
+		$v = (string) ( $attributes[ $cle_bloc ] ?? '' );
+		return '' !== trim( $v ) ? $v : (string) get_post_meta( $post_id, $cle_fiche, true );
+	};
 
 	$cards = array();
 	for ( $i = 1; $i <= 4; $i++ ) {
-		$icon  = (string) adaptours_get_destination_meta( $post_id, "accessibility_card_{$i}_icon" );
-		$title = (string) adaptours_get_destination_meta( $post_id, "accessibility_card_{$i}_title" );
-		$desc  = (string) adaptours_get_destination_meta( $post_id, "accessibility_card_{$i}_description" );
+		$icon  = $valeur( "card_{$i}_icon", "accessibility_card_{$i}_icon" );
+		$title = $valeur( "card_{$i}_title", "accessibility_card_{$i}_title" );
+		$desc  = $valeur( "card_{$i}_description", "accessibility_card_{$i}_description" );
 
 		if ( '' !== trim( $title ) || '' !== trim( $desc ) ) {
 			$cards[] = array(
@@ -435,7 +444,7 @@ function adaptours_get_destination_accessibility_args( $post_id ) {
 	}
 
 	return array(
-		'intro' => (string) adaptours_get_destination_meta( $post_id, 'accessibility_intro' ),
+		'intro' => $valeur( 'intro', 'accessibility_intro' ),
 		'cards' => $cards,
 	);
 }
@@ -443,18 +452,32 @@ function adaptours_get_destination_accessibility_args( $post_id ) {
 /**
  * Items de la galerie d'une destination.
  *
- * Lit le post meta `_adaptours_gallery_ids` (métabox native, ordre conservé) et renvoie
- * une liste normalisée pour blocs/destination-gallery : URL pleine taille (lightbox), URL
- * d'aperçu (tuile), légende, texte alternatif et badge « jour » optionnel.
+ * Normalise la sélection du bloc destination-gallery (ordre conservé) : URL pleine taille
+ * (lightbox), URL d'aperçu (tuile), légende, texte alternatif et badge « jour » optionnel.
  *
- * @param int $post_id ID de la destination.
+ * @param int                                     $post_id ID de la destination.
+ * @param array<int,array{id:int,jour:string}>    $gallery Photos choisies dans le bloc.
  * @return array<int,array{id:int,full:string,thumb:string,caption:string,alt:string,jour:string}>
  */
-function adaptours_get_destination_gallery_items( $post_id ) {
+function adaptours_get_destination_gallery_items( $post_id, $gallery = array() ) {
 	$post_id = (int) $post_id;
 
-	$ids = get_post_meta( $post_id, '_adaptours_gallery_ids', true );
-	$ids = is_array( $ids ) ? array_values( array_filter( array_map( 'absint', $ids ) ) ) : array();
+	$jours = array();
+	$ids   = array();
+	foreach ( (array) $gallery as $entree ) {
+		$id = isset( $entree['id'] ) ? absint( $entree['id'] ) : 0;
+		if ( $id > 0 ) {
+			$ids[]          = $id;
+			$jours[ $id ]   = (string) ( $entree['jour'] ?? '' );
+		}
+	}
+
+	if ( empty( $ids ) ) {
+		// Repli sur l'ancienne métabox tant que la migration n'a pas été rejouée.
+		$anciens = get_post_meta( $post_id, '_adaptours_gallery_ids', true );
+		$ids     = is_array( $anciens ) ? array_values( array_filter( array_map( 'absint', $anciens ) ) ) : array();
+	}
+
 	if ( empty( $ids ) ) {
 		return array();
 	}
@@ -466,8 +489,12 @@ function adaptours_get_destination_gallery_items( $post_id ) {
 			continue; // Pièce jointe supprimée.
 		}
 
-		// Badge « jour » : ACF si actif, sinon post meta brute (champ sur la pièce jointe).
-		$jour = function_exists( 'get_field' ) ? get_field( 'adaptours_jour', $id ) : get_post_meta( $id, 'adaptours_jour', true );
+		// Badge « jour » : porté par le bloc ; à défaut l'ancien champ de la pièce jointe,
+		// qui était partagé par toutes les destinations réutilisant la même image.
+		$jour = $jours[ $id ] ?? '';
+		if ( '' === trim( $jour ) ) {
+			$jour = get_post_meta( $id, 'adaptours_jour', true );
+		}
 
 		$items[] = array(
 			'id'      => (int) $id,
@@ -627,10 +654,14 @@ function adaptours_translate_post_id( $post_id ) {
  * @param int $post_id ID de la destination courante.
  * @return int[] IDs de destinations publiées (≤ 4).
  */
-function adaptours_get_destination_suggestions( $post_id ) {
+function adaptours_get_destination_suggestions( $post_id, $ids = array() ) {
 	$post_id = (int) $post_id;
 
-	$ids = adaptours_get_destination_meta( $post_id, 'suggestions' );
+	$ids = array_values( array_filter( array_map( 'intval', (array) $ids ) ) );
+	if ( ! $ids ) {
+		// Repli sur l'ancien champ de la fiche tant que la migration n'a pas été rejouée.
+		$ids = get_post_meta( $post_id, 'suggestions', true );
+	}
 	if ( ! is_array( $ids ) ) {
 		return array();
 	}
@@ -734,13 +765,18 @@ function adaptours_avis_stars_markup( $note, $class = '' ) {
  * @param int $destination_id ID de la destination courante.
  * @return int ID d'un avis publié, ou 0 (champ vide / avis dépublié => bloc masqué).
  */
-function adaptours_get_spotlight_avis_id( $destination_id ) {
-	$destination_id = (int) $destination_id;
-	if ( $destination_id <= 0 ) {
-		return 0;
+function adaptours_get_spotlight_avis_id( $destination_id, $avis_id = 0 ) {
+	$avis_id = (int) $avis_id;
+
+	if ( $avis_id <= 0 ) {
+		// Repli sur l'ancien champ de la fiche tant que la migration n'a pas été rejouée.
+		$destination_id = (int) $destination_id;
+		if ( $destination_id <= 0 ) {
+			return 0;
+		}
+		$avis_id = (int) get_post_meta( $destination_id, 'avis_mis_en_avant', true );
 	}
 
-	$avis_id = (int) adaptours_get_destination_meta( $destination_id, 'avis_mis_en_avant' );
 	if ( $avis_id <= 0 ) {
 		return 0;
 	}

@@ -46,8 +46,9 @@ function adaptours_acf_load_json( $paths ) {
 add_filter( 'acf/settings/load_json', 'adaptours_acf_load_json' );
 
 /**
- * Groupe de champs du CPT `destination` : carte d'identité, hero, bande méta, carte,
- * accessibilité et suggestions.
+ * Groupe de champs du CPT `destination` : uniquement les faits sur la destination, ceux
+ * repris par le hero, la bande méta et les cards des autres pages. Les données propres à une
+ * seule section (carte, accessibilité, galerie, avis, suggestions) vivent dans leur bloc.
  *
  * La synchronisation Polylang de ces métas est gérée dans inc/polylang.php.
  */
@@ -58,47 +59,18 @@ function adaptours_register_acf_fields() {
 			'title'                 => __( 'Détails de la destination', 'adaptours' ),
 			'fields'                => array(
 				array(
+					'key'     => 'field_adaptours_sep_1',
+					'label'   => __( 'En haut de la fiche', 'adaptours' ),
+					'name'    => '',
+					'type'    => 'message',
+					'message' => '',
+				),
+				array(
 					'key'   => 'field_adaptours_ville',
 					'label' => __( 'Ville', 'adaptours' ),
 					'name'  => 'ville',
 					'type'  => 'text',
 				),
-				array(
-					'key'   => 'field_adaptours_duree',
-					'label' => __( 'Durée', 'adaptours' ),
-					'name'  => 'duree',
-					'type'  => 'text',
-				),
-				array(
-					'key'           => 'field_adaptours_prix_a_partir_de',
-					'label'         => __( 'Prix à partir de (€)', 'adaptours' ),
-					'name'          => 'prix_a_partir_de',
-					'type'          => 'number',
-					'min'           => 0,
-					'step'          => 1,
-					'instructions'  => __( 'Montant numérique (sert au filtre budget de l’archive).', 'adaptours' ),
-				),
-				array(
-					'key'     => 'field_adaptours_coup_de_coeur',
-					'label'   => __( 'Coup de cœur', 'adaptours' ),
-					'name'    => 'coup_de_coeur',
-					'type'    => 'true_false',
-					'ui'      => 1,
-				),
-				array(
-					'key'           => 'field_adaptours_avis_mis_en_avant',
-					'label'         => __( 'Avis mis en avant', 'adaptours' ),
-					'name'          => 'avis_mis_en_avant',
-					'type'          => 'post_object',
-					'post_type'     => array( 'avis' ),
-					'return_format' => 'id',
-					'multiple'      => 0,
-					'allow_null'    => 1,
-					'ui'            => 1,
-					'instructions'  => __( 'Avis client à mettre en avant sur cette destination. Laissez vide pour ne rien afficher.', 'adaptours' ),
-				),
-
-				// Hero de la fiche.
 				array(
 					'key'          => 'field_adaptours_coordonnees',
 					'label'        => __( 'Coordonnées GPS', 'adaptours' ),
@@ -122,7 +94,19 @@ function adaptours_register_acf_fields() {
 					'new_lines'    => '',
 					'instructions' => __( 'Quelques lignes de présentation affichées sous le titre, en haut de la page.', 'adaptours' ),
 				),
-				// Bande d'informations sous le titre.
+				array(
+					'key'     => 'field_adaptours_sep_2',
+					'label'   => __( 'Bande d’informations sous le titre', 'adaptours' ),
+					'name'    => '',
+					'type'    => 'message',
+					'message' => '',
+				),
+				array(
+					'key'   => 'field_adaptours_duree',
+					'label' => __( 'Durée', 'adaptours' ),
+					'name'  => 'duree',
+					'type'  => 'text',
+				),
 				array(
 					'key'          => 'field_adaptours_nuits_sur_place',
 					'label'        => __( 'Nombre de nuits sur place', 'adaptours' ),
@@ -171,16 +155,21 @@ function adaptours_register_acf_fields() {
 					'type'         => 'text',
 					'instructions' => __( 'Durée de vol indicative (ex. : 2h).', 'adaptours' ),
 				),
-				// Carte du voyage.
 				array(
-					'key'           => 'field_adaptours_carte_image',
-					'label'         => __( 'Carte de la destination', 'adaptours' ),
-					'name'          => 'carte_image',
-					'type'          => 'image',
-					'return_format' => 'id',
-					'library'       => 'all',
-					'preview_size'  => 'medium',
-					'instructions'  => __( 'Image de la carte affichée dans le bloc « Carte du voyage ». Facultatif.', 'adaptours' ),
+					'key'           => 'field_adaptours_prix_a_partir_de',
+					'label'         => __( 'Prix à partir de (€)', 'adaptours' ),
+					'name'          => 'prix_a_partir_de',
+					'type'          => 'number',
+					'min'           => 0,
+					'step'          => 1,
+					'instructions'  => __( 'Montant numérique (sert au filtre budget de l’archive).', 'adaptours' ),
+				),
+				array(
+					'key'     => 'field_adaptours_sep_3',
+					'label'   => __( 'Le pays en bref, sous la carte', 'adaptours' ),
+					'name'    => '',
+					'type'    => 'message',
+					'message' => '',
 				),
 				array(
 					'key'           => 'field_adaptours_distance_km',
@@ -226,131 +215,19 @@ function adaptours_register_acf_fields() {
 					'type'          => 'text',
 					'instructions'  => __( 'Langue(s) parlée(s) sur place (ex. : Bahasa + anglais).', 'adaptours' ),
 				),
-				// Accessibilité (4 cartes).
 				array(
-					'key'           => 'field_adaptours_accessibility_intro',
-					'label'         => __( 'Accessibilité — texte d’introduction', 'adaptours' ),
-					'name'          => 'accessibility_intro',
-					'type'          => 'textarea',
-					'rows'          => 3,
-					'new_lines'     => '',
-					'instructions'  => __( 'Quelques lignes affichées à gauche, à côté des cartes d’accessibilité.', 'adaptours' ),
+					'key'     => 'field_adaptours_sep_4',
+					'label'   => __( 'Dans la liste des destinations', 'adaptours' ),
+					'name'    => '',
+					'type'    => 'message',
+					'message' => '',
 				),
 				array(
-					'key'           => 'field_adaptours_accessibility_card_1_icon',
-					'label'         => __( 'Carte 1 — icône', 'adaptours' ),
-					'name'          => 'accessibility_card_1_icon',
-					'type'          => 'select',
-					'choices'       => adaptours_get_icons(),
-					'allow_null'    => 1,
-					'ui'            => 1,
-					'instructions'  => __( 'Choisissez une icône pour cette carte.', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_1_title',
-					'label'         => __( 'Carte 1 — titre', 'adaptours' ),
-					'name'          => 'accessibility_card_1_title',
-					'type'          => 'text',
-					'instructions'  => __( 'Titre court de la carte (ex. : Fauteuil roulant).', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_1_description',
-					'label'         => __( 'Carte 1 — description', 'adaptours' ),
-					'name'          => 'accessibility_card_1_description',
-					'type'          => 'textarea',
-					'rows'          => 2,
-					'new_lines'     => '',
-					'instructions'  => __( 'Une phrase de détail. Laissez les 3 champs de la carte vides pour la masquer.', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_2_icon',
-					'label'         => __( 'Carte 2 — icône', 'adaptours' ),
-					'name'          => 'accessibility_card_2_icon',
-					'type'          => 'select',
-					'choices'       => adaptours_get_icons(),
-					'allow_null'    => 1,
-					'ui'            => 1,
-					'instructions'  => __( 'Choisissez une icône pour cette carte.', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_2_title',
-					'label'         => __( 'Carte 2 — titre', 'adaptours' ),
-					'name'          => 'accessibility_card_2_title',
-					'type'          => 'text',
-					'instructions'  => __( 'Titre court de la carte (ex. : Fauteuil roulant).', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_2_description',
-					'label'         => __( 'Carte 2 — description', 'adaptours' ),
-					'name'          => 'accessibility_card_2_description',
-					'type'          => 'textarea',
-					'rows'          => 2,
-					'new_lines'     => '',
-					'instructions'  => __( 'Une phrase de détail. Laissez les 3 champs de la carte vides pour la masquer.', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_3_icon',
-					'label'         => __( 'Carte 3 — icône', 'adaptours' ),
-					'name'          => 'accessibility_card_3_icon',
-					'type'          => 'select',
-					'choices'       => adaptours_get_icons(),
-					'allow_null'    => 1,
-					'ui'            => 1,
-					'instructions'  => __( 'Choisissez une icône pour cette carte.', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_3_title',
-					'label'         => __( 'Carte 3 — titre', 'adaptours' ),
-					'name'          => 'accessibility_card_3_title',
-					'type'          => 'text',
-					'instructions'  => __( 'Titre court de la carte (ex. : Fauteuil roulant).', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_3_description',
-					'label'         => __( 'Carte 3 — description', 'adaptours' ),
-					'name'          => 'accessibility_card_3_description',
-					'type'          => 'textarea',
-					'rows'          => 2,
-					'new_lines'     => '',
-					'instructions'  => __( 'Une phrase de détail. Laissez les 3 champs de la carte vides pour la masquer.', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_4_icon',
-					'label'         => __( 'Carte 4 — icône', 'adaptours' ),
-					'name'          => 'accessibility_card_4_icon',
-					'type'          => 'select',
-					'choices'       => adaptours_get_icons(),
-					'allow_null'    => 1,
-					'ui'            => 1,
-					'instructions'  => __( 'Choisissez une icône pour cette carte.', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_4_title',
-					'label'         => __( 'Carte 4 — titre', 'adaptours' ),
-					'name'          => 'accessibility_card_4_title',
-					'type'          => 'text',
-					'instructions'  => __( 'Titre court de la carte (ex. : Fauteuil roulant).', 'adaptours' ),
-				),
-				array(
-					'key'           => 'field_adaptours_accessibility_card_4_description',
-					'label'         => __( 'Carte 4 — description', 'adaptours' ),
-					'name'          => 'accessibility_card_4_description',
-					'type'          => 'textarea',
-					'rows'          => 2,
-					'new_lines'     => '',
-					'instructions'  => __( 'Une phrase de détail. Laissez les 3 champs de la carte vides pour la masquer.', 'adaptours' ),
-				),
-				// Suggestions « Vous aimerez aussi ».
-				array(
-					'key'           => 'field_adaptours_suggestions',
-					'label'         => __( 'Destinations suggérées', 'adaptours' ),
-					'name'          => 'suggestions',
-					'type'          => 'relationship',
-					'post_type'     => array( 'destination' ),
-					'filters'       => array( 'search' ),
-					'max'           => 4,
-					'return_format' => 'id',
-					'instructions'  => __( 'Jusqu’à 4 destinations affichées en bas de page (« Vous aimerez aussi »). Laissez vide pour ne rien afficher.', 'adaptours' ),
+					'key'     => 'field_adaptours_coup_de_coeur',
+					'label'   => __( 'Coup de cœur', 'adaptours' ),
+					'name'    => 'coup_de_coeur',
+					'type'    => 'true_false',
+					'ui'      => 1,
 				),
 			),
 			'location'              => array(
@@ -483,41 +360,3 @@ function adaptours_register_acf_avis_fields() {
 }
 add_action( 'acf/init', 'adaptours_register_acf_avis_fields' );
 
-/**
- * Champ sur les pièces jointes (images) : badge « jour » de la galerie (ex. « Jour 2 »).
- *
- * Stocké sur l'attachement, donc réutilisable quelle que soit la destination qui l'emploie.
- */
-function adaptours_register_acf_attachment_fields() {
-	acf_add_local_field_group(
-		array(
-			'key'                   => 'group_adaptours_attachment',
-			'title'                 => __( 'Galerie Adaptours', 'adaptours' ),
-			'fields'                => array(
-				array(
-					'key'          => 'field_adaptours_jour',
-					'label'        => __( 'Badge « jour »', 'adaptours' ),
-					'name'         => 'adaptours_jour',
-					'type'         => 'text',
-					'instructions' => __( 'Petit badge affiché sur la photo dans la galerie (ex. : Jour 2). Laissez vide pour ne rien afficher.', 'adaptours' ),
-				),
-			),
-			'location'              => array(
-				array(
-					array(
-						'param'    => 'attachment',
-						'operator' => '==',
-						'value'    => 'image',
-					),
-				),
-			),
-			'menu_order'            => 0,
-			'position'              => 'normal',
-			'style'                 => 'default',
-			'label_placement'       => 'top',
-			'instruction_placement' => 'label',
-			'active'                => true,
-		)
-	);
-}
-add_action( 'acf/init', 'adaptours_register_acf_attachment_fields' );

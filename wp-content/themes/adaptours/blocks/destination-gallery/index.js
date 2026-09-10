@@ -1,16 +1,21 @@
 /**
  * Bloc adaptours/destination-gallery — composant d'édition.
  *
- * Textes éditoriaux (surtitre / titre / accroche) dans le panneau latéral ; les photos
- * sont lues côté serveur depuis la galerie de la fiche destination. Aperçu ServerSideRender.
+ * Tout se règle dans le panneau latéral : textes, choix des photos et badge « jour » de
+ * chacune. Aperçu ServerSideRender, contexte post transmis.
  */
 
 import { registerBlockType } from '@wordpress/blocks';
-import { useBlockProps, InspectorControls } from '@wordpress/block-editor';
-import { PanelBody, TextControl } from '@wordpress/components';
+import {
+	useBlockProps,
+	InspectorControls,
+	MediaUpload,
+	MediaUploadCheck,
+} from '@wordpress/block-editor';
+import { PanelBody, TextControl, Button } from '@wordpress/components';
 import ServerSideRender from '@wordpress/server-side-render';
 import { useSelect } from '@wordpress/data';
-import { __ } from '@wordpress/i18n';
+import { __, sprintf } from '@wordpress/i18n';
 import metadata from './block.json';
 
 // NE PAS retirer : déclenche la compilation du SCSS en 'style-index.css' (clé "style").
@@ -24,6 +29,12 @@ registerBlockType( metadata.name, {
 			( select ) => select( 'core/editor' )?.getCurrentPostId(),
 			[]
 		);
+
+		const photos = attributes.gallery || [];
+		const setJour = ( id, jour ) =>
+			setAttributes( {
+				gallery: photos.map( ( p ) => ( p.id === id ? { ...p, jour } : p ) ),
+			} );
 
 		return (
 			<>
@@ -55,9 +66,44 @@ registerBlockType( metadata.name, {
 							onChange={ ( v ) => setAttributes( { tagline: v } ) }
 							help={ __( 'Affichée à droite du titre, en écriture manuscrite.', 'adaptours' ) }
 						/>
+					</PanelBody>
+					<PanelBody title={ __( 'Photos', 'adaptours' ) }>
+						<MediaUploadCheck>
+							<MediaUpload
+								multiple
+								gallery
+								allowedTypes={ [ 'image' ] }
+								value={ photos.map( ( p ) => p.id ) }
+								onSelect={ ( medias ) =>
+									setAttributes( {
+										gallery: medias.map( ( m ) => ( {
+											id: m.id,
+											jour:
+												photos.find( ( p ) => p.id === m.id )?.jour || '',
+										} ) ),
+									} )
+								}
+								render={ ( { open } ) => (
+									<Button variant="secondary" onClick={ open }>
+										{ photos.length
+											? __( 'Modifier les photos', 'adaptours' )
+											: __( 'Choisir des photos', 'adaptours' ) }
+									</Button>
+								) }
+							/>
+						</MediaUploadCheck>
+						{ photos.map( ( photo, i ) => (
+							<TextControl
+								key={ photo.id }
+								/* translators: %d : numéro de la photo. */
+								label={ sprintf( __( 'Photo %d — badge', 'adaptours' ), i + 1 ) }
+								value={ photo.jour || '' }
+								onChange={ ( v ) => setJour( photo.id, v ) }
+							/>
+						) ) }
 						<p className="adaptours-editor-note">
 							{ __(
-								'Les photos se choisissent dans « Galerie de la destination », sur la fiche.',
+								'Le badge s’affiche sur la photo (ex. : Jour 2). Laissez vide pour ne rien afficher. Sans photo, la section ne s’affiche pas sur le site.',
 								'adaptours'
 							) }
 						</p>

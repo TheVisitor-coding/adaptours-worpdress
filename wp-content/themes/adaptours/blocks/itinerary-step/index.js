@@ -1,21 +1,24 @@
 /**
  * Bloc adaptours/itinerary-step — composant d'édition d'une étape.
  *
- * Édition inline (ergonomie cliente) : titre + description en RichText, image via la
- * médiathèque. Le mot en orange se règle dans le panneau latéral. La numérotation « Jour N »
- * est automatique (compteur CSS), non éditable. Pas de style.scss propre : le layout est
- * porté par le bloc parent adaptours/itinerary.
+ * Tout se règle dans le panneau latéral : l'aperçu montre le rendu, il ne se modifie pas.
+ * La numérotation « Jour N » est automatique (compteur CSS), non éditable. Pas de style.scss
+ * propre : le layout est porté par le bloc parent adaptours/itinerary.
  */
 
 import { registerBlockType } from '@wordpress/blocks';
 import {
 	useBlockProps,
-	RichText,
 	InspectorControls,
 	MediaUpload,
 	MediaUploadCheck,
 } from '@wordpress/block-editor';
-import { PanelBody, TextControl } from '@wordpress/components';
+import {
+	PanelBody,
+	TextControl,
+	TextareaControl,
+	Button,
+} from '@wordpress/components';
 import { useSelect } from '@wordpress/data';
 import { store as coreStore } from '@wordpress/core-data';
 import { __ } from '@wordpress/i18n';
@@ -36,19 +39,57 @@ registerBlockType( metadata.name, {
 			media?.source_url ||
 			'';
 
+		const titreComplet = [ title, titleAccent ].filter( Boolean ).join( ' ' ).trim();
+		const estVide = ! titreComplet && ! description.trim();
+
 		return (
 			<>
 				<InspectorControls>
 					<PanelBody title={ __( 'Étape', 'adaptours' ) }>
 						<TextControl
+							label={ __( 'Titre', 'adaptours' ) }
+							value={ title }
+							onChange={ ( v ) => setAttributes( { title: v } ) }
+						/>
+						<TextControl
 							label={ __( 'Mot(s) en orange', 'adaptours' ) }
 							value={ titleAccent }
 							onChange={ ( v ) => setAttributes( { title_accent: v } ) }
 							help={ __(
-								'Le ou les mots du titre de l’étape à mettre en orange (facultatif).',
+								'Ajouté à la fin du titre, en orange (facultatif).',
 								'adaptours'
 							) }
 						/>
+						<TextareaControl
+							label={ __( 'Description', 'adaptours' ) }
+							value={ description }
+							onChange={ ( v ) => setAttributes( { description: v } ) }
+							rows={ 4 }
+							help={ __( 'Que se passe-t-il ce jour-là ?', 'adaptours' ) }
+						/>
+						<MediaUploadCheck>
+							<MediaUpload
+								allowedTypes={ [ 'image' ] }
+								value={ thumbnailId }
+								onSelect={ ( m ) => setAttributes( { thumbnail_id: m.id } ) }
+								render={ ( { open } ) => (
+									<Button variant="secondary" onClick={ open }>
+										{ thumbnailId
+											? __( 'Remplacer la photo', 'adaptours' )
+											: __( 'Choisir une photo', 'adaptours' ) }
+									</Button>
+								) }
+							/>
+						</MediaUploadCheck>
+						{ !! thumbnailId && (
+							<Button
+								variant="link"
+								isDestructive
+								onClick={ () => setAttributes( { thumbnail_id: 0 } ) }
+							>
+								{ __( 'Retirer la photo', 'adaptours' ) }
+							</Button>
+						) }
 					</PanelBody>
 				</InspectorControls>
 
@@ -61,44 +102,31 @@ registerBlockType( metadata.name, {
 					</span>
 
 					<div className="itinerary__content">
-						<RichText
-							tagName="h3"
-							className="itinerary__step-title"
-							value={ title }
-							allowedFormats={ [] }
-							onChange={ ( v ) => setAttributes( { title: v } ) }
-							placeholder={ __( 'Titre de l’étape…', 'adaptours' ) }
-						/>
-						<RichText
-							tagName="p"
-							className="itinerary__step-desc"
-							value={ description }
-							allowedFormats={ [] }
-							onChange={ ( v ) => setAttributes( { description: v } ) }
-							placeholder={ __( 'Que se passe-t-il ce jour-là ?', 'adaptours' ) }
-						/>
+						{ estVide ? (
+							<p className="itinerary__step-title">
+								{ __( 'Étape à remplir dans le panneau de droite.', 'adaptours' ) }
+							</p>
+						) : (
+							<>
+								<h3 className="itinerary__step-title">
+									{ title }
+									{ titleAccent && (
+										<>
+											{ title ? ' ' : '' }
+											<span className="accent">{ titleAccent }</span>
+										</>
+									) }
+								</h3>
+								<p className="itinerary__step-desc">{ description }</p>
+							</>
+						) }
 					</div>
 
-					<MediaUploadCheck>
-						<MediaUpload
-							allowedTypes={ [ 'image' ] }
-							value={ thumbnailId }
-							onSelect={ ( m ) => setAttributes( { thumbnail_id: m.id } ) }
-							render={ ( { open } ) => (
-								<button
-									type="button"
-									className="itinerary__thumb itinerary__thumb--button"
-									onClick={ open }
-								>
-									{ thumbUrl ? (
-										<img src={ thumbUrl } alt="" />
-									) : (
-										<span>{ __( 'Image', 'adaptours' ) }</span>
-									) }
-								</button>
-							) }
-						/>
-					</MediaUploadCheck>
+					{ !! thumbUrl && (
+						<div className="itinerary__thumb">
+							<img src={ thumbUrl } alt="" />
+						</div>
+					) }
 				</li>
 			</>
 		);

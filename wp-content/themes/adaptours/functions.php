@@ -34,7 +34,6 @@ require ADAPTOURS_DIR . '/inc/roles.php';
 require ADAPTOURS_DIR . '/inc/cpt.php';
 require ADAPTOURS_DIR . '/inc/taxonomies.php';
 require ADAPTOURS_DIR . '/inc/archive-destination.php';
-require ADAPTOURS_DIR . '/inc/gallery-metabox.php';
 require ADAPTOURS_DIR . '/inc/polylang.php';
 require ADAPTOURS_DIR . '/inc/icons.php';
 require ADAPTOURS_DIR . '/inc/itinerary-tags.php';
