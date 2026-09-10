@@ -22,6 +22,10 @@ $title        = (string) ( $attributes['title'] ?? '' );
 $title_accent = (string) ( $attributes['title_accent'] ?? '' );
 $description  = (string) ( $attributes['description'] ?? '' );
 
+if ( '' === trim( (string) $content ) ) {
+	return; // Aucune carte saisie : pas de coquille à en-tête seul.
+}
+
 $wrapper = get_block_wrapper_attributes(
 	array(
 		'aria-label' => esc_attr__( 'Ce qu’il faut savoir', 'adaptours' ),

@@ -338,6 +338,60 @@ function adaptours_lock_map_template( $key, $post ) {
 }
 
 /**
+ * Blocs à sérialiser en balise ouvrante + fermante plutôt qu'en balise auto-fermante.
+ *
+ * Un bloc à InnerBlocks privé de sa zone interne n'affiche pas l'appendeur d'enfants. Ces
+ * parents se déduisent des `parent` déclarés par leurs blocs enfants ; seul `rich-text`
+ * échappe à la déduction, ses enfants étant des blocs core.
+ *
+ * @return string[]
+ */
+function adaptours_innerblocks_parents() {
+	$parents = array( 'adaptours/rich-text' );
+
+	foreach ( WP_Block_Type_Registry::get_instance()->get_all_registered() as $type ) {
+		foreach ( (array) $type->parent as $parent ) {
+			$parents[] = $parent;
+		}
+	}
+
+	return array_values( array_unique( $parents ) );
+}
+
+/**
+ * Sérialise le gabarit d'un contexte en post_content Gutenberg.
+ *
+ * JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES écarte tout backslash de la source : les
+ * appelants déslashent à l'insertion (wp_insert_post), ce qui transformerait un « é » encodé
+ * en littéral « u00e9 ».
+ *
+ * @param string       $key  Clé de contexte de adaptours_lock_map().
+ * @param WP_Post|null $post Post cible, pour évaluer le gabarit dans sa langue.
+ * @return string Contenu sérialisé, '' si le contexte n'a pas de gabarit.
+ */
+function adaptours_block_template_markup( $key, $post = null ) {
+	$map = adaptours_lock_map();
+	if ( empty( $map[ $key ]['template'] ) ) {
+		return '';
+	}
+
+	$parents = adaptours_innerblocks_parents();
+	$markup  = array();
+
+	foreach ( adaptours_lock_map_template( $key, $post ) as $entry ) {
+		$name  = $entry[0];
+		$attrs = ( isset( $entry[1] ) && is_array( $entry[1] ) ) ? $entry[1] : array();
+		$json  = $attrs ? ' ' . wp_json_encode( $attrs, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) : '';
+
+		$markup[] = in_array( $name, $parents, true )
+			? '<!-- wp:' . $name . $json . ' -->' . "\n" . '<!-- /wp:' . $name . ' -->'
+			: '<!-- wp:' . $name . $json . ' /-->';
+	}
+
+	return implode( "\n\n", $markup );
+}
+
+/**
  * Injecte `template` + `templateLock` pour le post édité selon la carte de lock.
  *
  * @param array                   $settings Réglages de l'éditeur de blocs.

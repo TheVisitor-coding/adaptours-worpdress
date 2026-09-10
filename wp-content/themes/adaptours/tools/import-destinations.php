@@ -23,6 +23,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 	return;
 }
 
+// Squelette des 7 sections : le cœur ne pose le gabarit de l'éditeur que sur un post en
+// `auto-draft`, or l'import publie d'emblée. Sans ça les fiches ouvrent sur un éditeur vide
+// (cf. tools/backfill-destination-blocks.php).
+$adaptours_squelette = function_exists( 'adaptours_block_template_markup' )
+	? adaptours_block_template_markup( 'single-destination' )
+	: '';
+
 $adaptours_data_file = __DIR__ . '/data/destinations.php';
 if ( ! file_exists( $adaptours_data_file ) ) {
 	echo "ERREUR : fichier de données introuvable ({$adaptours_data_file})\n";
@@ -214,7 +221,7 @@ foreach ( $adaptours_destinations as $record ) {
 						'post_title'   => $record['title'],
 						'post_name'    => $slug,
 						'post_excerpt' => $record['excerpt'],
-						'post_content' => '',
+						'post_content' => $adaptours_squelette,
 					)
 				),
 				true

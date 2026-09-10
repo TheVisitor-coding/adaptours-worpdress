@@ -37,6 +37,10 @@ $data = adaptours_get_destination_map_args( (int) $destination_id );
 // Ligne distance : libellé libre prioritaire, sinon valeur auto depuis les km.
 $distance = '' !== trim( $distance_label ) ? $distance_label : $data['distance_auto'];
 
+if ( ! $data['image_id'] && empty( $data['cells'] ) && '' === trim( $distance ) && '' === trim( $description ) ) {
+	return; // Section non renseignée : pas de coquille à en-tête seul.
+}
+
 $wrapper = get_block_wrapper_attributes(
 	array(
 		'aria-label' => esc_attr__( 'Carte du voyage', 'adaptours' ),

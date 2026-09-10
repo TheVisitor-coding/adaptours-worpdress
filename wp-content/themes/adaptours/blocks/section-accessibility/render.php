@@ -29,6 +29,10 @@ if ( ! $destination_id && isset( $_GET['post_id'] ) ) { // phpcs:ignore WordPres
 
 $data = adaptours_get_destination_accessibility_args( (int) $destination_id );
 
+if ( '' === trim( $data['intro'] ) && empty( $data['cards'] ) ) {
+	return; // Section non renseignée : pas de coquille à en-tête seul.
+}
+
 $wrapper = get_block_wrapper_attributes(
 	array(
 		'aria-label' => esc_attr__( 'Accessibilité', 'adaptours' ),

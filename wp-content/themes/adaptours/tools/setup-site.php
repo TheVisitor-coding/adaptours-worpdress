@@ -19,45 +19,10 @@ if ( ! defined( 'ABSPATH' ) ) {
 	return;
 }
 
-/**
- * Blocs parents à InnerBlocks : sérialisés en balise ouvrante + fermante (pas auto-fermante),
- * pour que l'éditeur affiche l'appendeur d'éléments enfants.
- */
-$adaptours_innerblocks_parents = array(
-	'adaptours/team-grid',
-	'adaptours/recruitment',
-	'adaptours/itinerary',
-	'adaptours/section-practical',
-	'adaptours/rich-text',
-	'adaptours/cards-numbered',
-	'adaptours/card-grid',
-);
-
-/**
- * Sérialise une entrée de adaptours_lock_map() en commentaire de bloc Gutenberg.
- *
- * JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES => aucun backslash dans la source ; wp_slash à
- * l'insertion se charge des guillemets (pitfall connu : wp_insert_post déslashe le post_content).
- */
-$adaptours_block_markup = function ( $entry ) use ( $adaptours_innerblocks_parents ) {
-	$name  = $entry[0];
-	$attrs = ( isset( $entry[1] ) && is_array( $entry[1] ) ) ? $entry[1] : array();
-	$json  = $attrs ? ' ' . wp_json_encode( $attrs, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES ) : '';
-
-	if ( in_array( $name, $adaptours_innerblocks_parents, true ) ) {
-		return '<!-- wp:' . $name . $json . ' -->' . "\n" . '<!-- /wp:' . $name . ' -->';
-	}
-	return '<!-- wp:' . $name . $json . ' /-->';
-};
-
-/** Construit le post_content d'une page depuis la structure verrouillée d'un contexte. */
-$adaptours_content_from_lockmap = function ( $key ) use ( $adaptours_block_markup ) {
-	$map = function_exists( 'adaptours_lock_map' ) ? adaptours_lock_map() : array();
-	if ( empty( $map[ $key ]['template'] ) ) {
-		return '';
-	}
-	return implode( "\n\n", array_map( $adaptours_block_markup, $map[ $key ]['template'] ) );
-};
+if ( ! function_exists( 'adaptours_block_template_markup' ) ) {
+	echo "ERREUR : thème Adaptours inactif (adaptours_block_template_markup introuvable).\n";
+	return;
+}
 
 /*
  * 1. Pages FR.
@@ -76,7 +41,7 @@ $adaptours_ids = array();
 
 foreach ( $adaptours_pages as $page ) {
 	$existing = get_page_by_path( $page['slug'] );
-	$content  = $adaptours_content_from_lockmap( $page['lockmap'] );
+	$content  = adaptours_block_template_markup( $page['lockmap'] );
 
 	$postarr = array(
 		'post_type'    => 'page',
