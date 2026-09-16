@@ -23,7 +23,13 @@ pour ça que ça se saisit une seule fois, à part.
 À l'ouverture d'une fiche, les 7 sections sont déjà en place, dans cet ordre. Il n'y a rien à
 ajouter.
 
-1. **Carte du voyage** — surtitre, titre, texte sur le vol, et l'image de la carte.
+1. **Carte du voyage** — surtitre, titre, texte sur le vol, et la carte.
+   Deux façons d'afficher la carte : un lien Google Maps (recommandé, la carte reste nette
+   quelle que soit sa forme) ou une image. Pour le lien : sur Google Maps, bouton « Partager »
+   → onglet « Intégrer une carte » → « COPIER LE CODE HTML », puis coller ce code dans le
+   champ « Lien Google Maps ». S'il est rempli, il remplace l'image. Sans lien, l'image choisie
+   juste en dessous s'affiche à la place (attention : une simple capture d'écran ressort souvent
+   déformée, le lien est préférable).
    La distance et la bande d'infos sous la carte (décalage, visa, monnaie, langue) viennent de
    « Détails de la destination ».
 2. **Accessibilité** — un texte d'introduction et jusqu'à 4 cartes (titre, description, icône).

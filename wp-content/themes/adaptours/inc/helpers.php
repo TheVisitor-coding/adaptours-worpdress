@@ -341,16 +341,53 @@ function adaptours_get_destination_meta_band( $post_id ) {
 }
 
 /**
+ * Valide et normalise un lien Google Maps « Intégrer une carte ».
+ *
+ * Accepte soit le code HTML collé depuis Google Maps (contient `<iframe … src="…">`), soit
+ * l'URL seule. Rejette (chaîne vide) tout ce qui n'est pas une URL d'intégration Google
+ * (`/maps/embed`) : un lien de partage classique (`/maps/place/…`) est bloqué par Google en
+ * iframe (X-Frame-Options), afficher un cadre cassé serait pire qu'un repli silencieux.
+ *
+ * @param string $raw Contenu collé par la cliente (HTML ou URL).
+ * @return string URL d'intégration échappée, ou chaîne vide si invalide/absente.
+ */
+function adaptours_get_maps_embed_src( $raw ) {
+	$raw = trim( (string) $raw );
+	if ( '' === $raw ) {
+		return '';
+	}
+
+	if ( false !== stripos( $raw, '<iframe' ) && preg_match( '/src=["\']([^"\']+)["\']/i', $raw, $matches ) ) {
+		$url = $matches[1];
+	} else {
+		$url = $raw;
+	}
+
+	$url  = html_entity_decode( $url, ENT_QUOTES );
+	$host = wp_parse_url( $url, PHP_URL_HOST );
+	$path = wp_parse_url( $url, PHP_URL_PATH );
+
+	if ( ! $host || ! $path || ! preg_match( '/(^|\.)google\.[a-z.]+$/i', $host ) || false === strpos( $path, '/maps/embed' ) ) {
+		return '';
+	}
+
+	return esc_url( $url );
+}
+
+/**
  * Données du bloc « Carte du voyage ».
  *
- * Tableau normalisé consommé par blocks/section-map/render.php : image de la carte,
- * distance auto-formatée depuis `distance_km`, et bande d'infos (décalage horaire, visa,
- * monnaie, langue) déjà filtrée des cellules vides.
+ * Tableau normalisé consommé par blocks/section-map/render.php : image de la carte (ou lien
+ * Google Maps intégré, prioritaire s'il est renseigné), distance auto-formatée depuis
+ * `distance_km`, et bande d'infos (décalage horaire, visa, monnaie, langue) déjà filtrée des
+ * cellules vides.
  *
- * @param int $post_id ID de la destination.
- * @return array{image_id:int,distance_auto:string,cells:array<int,array{label:string,value:string}>}
+ * @param int    $post_id        ID de la destination.
+ * @param int    $image_id       Attachment de la carte (attribut de bloc `carte_image_id`).
+ * @param string $maps_embed_raw Lien/HTML Google Maps collé (attribut de bloc `carte_maps_embed`).
+ * @return array{image_id:int,maps_embed_src:string,distance_auto:string,cells:array<int,array{label:string,value:string}>}
  */
-function adaptours_get_destination_map_args( $post_id, $image_id = 0 ) {
+function adaptours_get_destination_map_args( $post_id, $image_id = 0, $maps_embed_raw = '' ) {
 	$post_id = (int) $post_id;
 
 	$decalage      = (string) adaptours_get_destination_meta( $post_id, 'decalage_horaire' );
@@ -400,11 +437,12 @@ function adaptours_get_destination_map_args( $post_id, $image_id = 0 ) {
 
 	return array(
 		// Repli sur l'ancien champ de la fiche tant que la migration n'a pas été rejouée.
-		'image_id'      => (int) $image_id > 0
+		'image_id'       => (int) $image_id > 0
 			? (int) $image_id
 			: (int) get_post_meta( $post_id, 'carte_image', true ),
-		'distance_auto' => $distance_auto,
-		'cells'         => $cells,
+		'maps_embed_src' => adaptours_get_maps_embed_src( $maps_embed_raw ),
+		'distance_auto'  => $distance_auto,
+		'cells'          => $cells,
 	);
 }
 

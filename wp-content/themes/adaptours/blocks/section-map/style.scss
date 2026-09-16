@@ -103,6 +103,15 @@
 	display: block;
 }
 
+.section-map__iframe {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+	display: block;
+}
+
 // Bande d'infos (4 cellules à libellé fixe)
 .section-map__band {
 	display: flex;

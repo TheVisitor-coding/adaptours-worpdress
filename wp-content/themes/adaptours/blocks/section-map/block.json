@@ -34,6 +34,10 @@
 		"carte_image_id": {
 			"type": "number",
 			"default": 0
+		},
+		"carte_maps_embed": {
+			"type": "string",
+			"default": ""
 		}
 	},
 	"render": "file:./render.php",

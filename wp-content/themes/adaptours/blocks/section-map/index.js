@@ -76,6 +76,20 @@ registerBlockType( metadata.name, {
 						/>
 					</PanelBody>
 					<PanelBody title={ __( 'Carte', 'adaptours' ) }>
+						<TextareaControl
+							label={ __(
+								'Lien Google Maps (remplace l’image)',
+								'adaptours'
+							) }
+							value={ attributes.carte_maps_embed }
+							onChange={ ( v ) =>
+								setAttributes( { carte_maps_embed: v } )
+							}
+							help={ __(
+								'Sur Google Maps : bouton « Partager » → onglet « Intégrer une carte » → « COPIER LE CODE HTML », et coller ici. Si ce champ est rempli, il remplace l’image ci-dessous.',
+								'adaptours'
+							) }
+						/>
 						<MediaUploadCheck>
 							<MediaUpload
 								allowedTypes={ [ 'image' ] }
@@ -99,6 +113,12 @@ registerBlockType( metadata.name, {
 								{ __( 'Retirer la carte', 'adaptours' ) }
 							</Button>
 						) }
+						<p className="adaptours-editor-note">
+							{ __(
+								'Cette image ne s’affiche que si le lien Google Maps ci-dessus est vide.',
+								'adaptours'
+							) }
+						</p>
 						<p className="adaptours-editor-note">
 							{ __(
 								'La distance et la bande d’infos sous la carte (décalage, visa, monnaie, langue) se remplissent dans la fiche de cette destination, plus bas sur cette page.',

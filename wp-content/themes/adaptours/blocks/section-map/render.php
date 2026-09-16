@@ -3,8 +3,9 @@
  * Bloc adaptours/section-map — carte du voyage.
  *
  * Compose : header (eyebrow + titre bichrome + description de vol + distance) et carte
- * (image `carte_image` + bande d'infos 4 colonnes). Les données viennent du CPT destination
- * via adaptours_get_destination_map_args() ; le bloc reste agnostique.
+ * (lien Google Maps intégré si renseigné, sinon image `carte_image_id` + bande d'infos
+ * 4 colonnes). Les données viennent du CPT destination via adaptours_get_destination_map_args() ;
+ * le bloc reste agnostique.
  *
  * L'ID destination vient du post courant (front) ou du paramètre `post_id` injecté par
  * l'éditeur (aperçu SSR).
@@ -31,11 +32,15 @@ if ( ! $destination_id && isset( $_GET['post_id'] ) ) { // phpcs:ignore WordPres
 	$destination_id = (int) $_GET['post_id']; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 }
 
-$data = adaptours_get_destination_map_args( (int) $destination_id, (int) ( $attributes['carte_image_id'] ?? 0 ) );
+$data = adaptours_get_destination_map_args(
+	(int) $destination_id,
+	(int) ( $attributes['carte_image_id'] ?? 0 ),
+	(string) ( $attributes['carte_maps_embed'] ?? '' )
+);
 
 $distance = $data['distance_auto'];
 
-if ( ! $data['image_id'] && empty( $data['cells'] ) && '' === trim( $distance ) && '' === trim( $description ) ) {
+if ( ! $data['image_id'] && ! $data['maps_embed_src'] && empty( $data['cells'] ) && '' === trim( $distance ) && '' === trim( $description ) ) {
 	return; // Section non renseignée : pas de coquille à en-tête seul.
 }
 
@@ -75,9 +80,18 @@ $wrapper = get_block_wrapper_attributes(
 		</header>
 
 		<div class="section-map__card">
-			<div class="section-map__media<?php echo $data['image_id'] ? '' : ' section-map__media--placeholder'; ?>">
-				<?php
-				if ( $data['image_id'] ) {
+			<div class="section-map__media<?php echo ( $data['image_id'] || $data['maps_embed_src'] ) ? '' : ' section-map__media--placeholder'; ?>">
+				<?php if ( $data['maps_embed_src'] ) : ?>
+					<iframe
+						class="section-map__iframe"
+						src="<?php echo esc_url( $data['maps_embed_src'] ); ?>"
+						title="<?php esc_attr_e( 'Carte de l’itinéraire', 'adaptours' ); ?>"
+						loading="lazy"
+						referrerpolicy="no-referrer-when-downgrade"
+						allowfullscreen
+					></iframe>
+				<?php elseif ( $data['image_id'] ) : ?>
+					<?php
 					echo wp_get_attachment_image(
 						$data['image_id'],
 						'large',
@@ -88,8 +102,8 @@ $wrapper = get_block_wrapper_attributes(
 							'sizes'   => '(max-width: 1280px) 100vw, 1200px',
 						)
 					);
-				}
-				?>
+					?>
+				<?php endif; ?>
 			</div>
 
 			<?php if ( ! empty( $data['cells'] ) ) : ?>
