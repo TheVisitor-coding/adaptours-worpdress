@@ -281,6 +281,21 @@ function adaptours_options_init() {
 		)
 	);
 
+	add_settings_section(
+		'adaptours_section_site',
+		__( 'Site', 'adaptours' ),
+		'__return_false',
+		ADAPTOURS_OPTION_PAGE
+	);
+	add_settings_field(
+		'adaptours_field_blogdescription',
+		__( 'Slogan', 'adaptours' ),
+		'adaptours_options_render_slogan',
+		ADAPTOURS_OPTION_PAGE,
+		'adaptours_section_site',
+		array( 'label_for' => 'adaptours_field_blogdescription' )
+	);
+
 	foreach ( adaptours_options_schema() as $section_id => $section ) {
 		add_settings_section(
 			'adaptours_section_' . $section_id,
@@ -321,6 +336,34 @@ function adaptours_options_page_capability() {
 	return ADAPTOURS_CAP_OPTIONS;
 }
 add_filter( 'option_page_capability_' . ADAPTOURS_OPTION_GROUP, 'adaptours_options_page_capability' );
+
+/**
+ * Enregistre le slogan natif de WordPress depuis cette page (Réglages → Général est réservé à
+ * l'administrateur). Ajout à la liste du groupe plutôt que register_setting(), qui écraserait
+ * la déclaration du cœur (exposition REST `description`). Sanitisé par sanitize_option().
+ *
+ * @param array $allowed Options autorisées par groupe.
+ * @return array
+ */
+function adaptours_options_allow_slogan( $allowed ) {
+	$allowed[ ADAPTOURS_OPTION_GROUP ][] = 'blogdescription';
+	return $allowed;
+}
+add_filter( 'allowed_options', 'adaptours_options_allow_slogan' );
+
+/**
+ * Rend le champ Slogan (option native `blogdescription`).
+ */
+function adaptours_options_render_slogan() {
+	printf(
+		'<input type="text" id="adaptours_field_blogdescription" name="blogdescription" value="%s" class="regular-text" />',
+		esc_attr( get_option( 'blogdescription' ) )
+	);
+	printf(
+		'<p class="description">%s</p>',
+		esc_html__( 'Courte phrase qui accompagne le nom du site dans les résultats Google.', 'adaptours' )
+	);
+}
 
 /**
  * Rend un champ du formulaire selon son type. Sortie échappée.

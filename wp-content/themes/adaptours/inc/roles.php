@@ -69,6 +69,25 @@ function adaptours_register_roles() {
 add_action( 'after_switch_theme', 'adaptours_register_roles' );
 
 /**
+ * Ouvre l'écran Polylang « Traductions des chaînes » aux détenteurs de la capability d'options.
+ *
+ * Polylang ramène `manage_translations` à `manage_options` (priorité 1), que la Cliente n'a pas :
+ * elle ne pouvait donc pas traduire les réglages qu'elle saisit (bandeau, horaires, slogan…).
+ * Les autres écrans Polylang (langues, réglages) restent réservés à l'administrateur.
+ *
+ * @param string[] $caps Capabilities primitives requises.
+ * @param string   $cap  Capability vérifiée.
+ * @return string[]
+ */
+function adaptours_map_translations_cap( $caps, $cap ) {
+	if ( 'manage_translations' === $cap ) {
+		return array( ADAPTOURS_CAP_OPTIONS );
+	}
+	return $caps;
+}
+add_filter( 'map_meta_cap', 'adaptours_map_translations_cap', 10, 2 );
+
+/**
  * Masque les menus Extensions / Thèmes / Mises à jour pour les non-administrateurs.
  *
  * Filet d'affichage doublant la restriction par capabilities : même si une extension

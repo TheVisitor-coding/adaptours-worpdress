@@ -49,7 +49,7 @@ function adaptours_register_post_types() {
 				'slug'       => 'destinations',
 				'with_front' => false,
 			),
-			'supports'     => array( 'title', 'editor', 'thumbnail', 'revisions' ),
+			'supports'     => array( 'title', 'editor', 'excerpt', 'thumbnail', 'revisions' ),
 			'show_in_rest' => true,
 			'menu_position' => 5,
 			'menu_icon'    => 'dashicons-palmtree',

@@ -62,6 +62,10 @@ c'est ce qui permet de revenir la remplir plus tard.
   langues.
 - **Dans la liste des destinations** — la case « Coup de cœur ».
 
+## Description apparaissant dans la liste des destinations
+
+Colonne de droite, onglet « Destination », champ « Extrait ».
+
 ## Deux points d'attention
 
 **Supprimer une section supprime son contenu.** Les sections peuvent être réordonnées ou
