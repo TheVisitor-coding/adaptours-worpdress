@@ -4026,8 +4026,8 @@ msgid "Comment nous avez-vous connus ?"
 msgstr "¿Cómo nos conoció?"
 
 #: inc/devis.php
-msgid "— Choisir une réponse —"
-msgstr "— Elija una respuesta —"
+msgid "Choisir une réponse"
+msgstr "Elija una respuesta"
 
 #: inc/devis.php
 msgid "Internet"

@@ -4010,7 +4010,7 @@ msgid "Comment nous avez-vous connus ?"
 msgstr ""
 
 #: inc/devis.php
-msgid "— Choisir une réponse —"
+msgid "Choisir une réponse"
 msgstr ""
 
 #: inc/devis.php

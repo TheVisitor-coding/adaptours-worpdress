@@ -37,7 +37,7 @@ const ADAPTOURS_DEVIS_PREFILL_PARAM = 'dest';
  * Version du corps du formulaire. L'incrémenter réécrit le corps et le mail interne des formulaires
  * déjà créés (adaptours_devis_upsert_form()), sans toucher à leurs autres réglages.
  */
-const ADAPTOURS_DEVIS_FORM_VERSION = 2;
+const ADAPTOURS_DEVIS_FORM_VERSION = 3;
 
 /**
  * ID du formulaire Devis FR (0 si non encore créé / CF7 absent).
@@ -374,7 +374,7 @@ function adaptours_devis_form_body( $statut, $privacy_link ) {
 	<legend class="devis-form__legend"><?php esc_html_e( 'Autre chose ?', 'adaptours' ); ?></legend>
 	<p class="devis-form__field">
 		<label class="devis-form__label"><?php esc_html_e( 'Comment nous avez-vous connus ?', 'adaptours' ); ?> <span class="devis-form__optional"><?php esc_html_e( 'facultatif', 'adaptours' ); ?></span></label>
-		[select devis-connu first_as_label "<?php esc_attr_e( '— Choisir une réponse —', 'adaptours' ); ?>" "<?php esc_attr_e( 'Réseaux sociaux', 'adaptours' ); ?>" "<?php esc_attr_e( 'Internet', 'adaptours' ); ?>" "<?php esc_attr_e( 'Bouche à oreille', 'adaptours' ); ?>" "<?php esc_attr_e( 'En salon', 'adaptours' ); ?>" "<?php esc_attr_e( 'Autre', 'adaptours' ); ?>"]
+		[select devis-connu first_as_label "<?php esc_attr_e( 'Choisir une réponse', 'adaptours' ); ?>" "<?php esc_attr_e( 'Réseaux sociaux', 'adaptours' ); ?>" "<?php esc_attr_e( 'Internet', 'adaptours' ); ?>" "<?php esc_attr_e( 'Bouche à oreille', 'adaptours' ); ?>" "<?php esc_attr_e( 'En salon', 'adaptours' ); ?>" "<?php esc_attr_e( 'Autre', 'adaptours' ); ?>"]
 	</p>
 	<p class="devis-form__field">
 		<label class="devis-form__label"><?php esc_html_e( 'Besoins spécifiques ou demandes particulières', 'adaptours' ); ?> <span class="devis-form__optional"><?php esc_html_e( 'facultatif', 'adaptours' ); ?></span></label>
