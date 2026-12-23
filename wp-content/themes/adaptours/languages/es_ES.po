@@ -2020,7 +2020,7 @@ msgstr ""
 
 #: inc/options.php:123
 msgid "Réseaux sociaux"
-msgstr ""
+msgstr "Redes sociales"
 
 #: inc/options.php:126
 msgid "Lien Facebook"
@@ -4020,3 +4020,23 @@ msgstr ""
 msgctxt "block description"
 msgid "Sur une fiche destination : met en avant un avis client. L'avis se choisit dans le panneau de droite."
 msgstr ""
+
+#: inc/devis.php
+msgid "Comment nous avez-vous connus ?"
+msgstr "¿Cómo nos conoció?"
+
+#: inc/devis.php
+msgid "— Choisir une réponse —"
+msgstr "— Elija una respuesta —"
+
+#: inc/devis.php
+msgid "Internet"
+msgstr "Internet"
+
+#: inc/devis.php
+msgid "Bouche à oreille"
+msgstr "Boca a boca"
+
+#: inc/devis.php
+msgid "En salon"
+msgstr "En una feria"

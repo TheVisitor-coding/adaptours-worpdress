@@ -4020,3 +4020,23 @@ msgstr ""
 msgctxt "block description"
 msgid "Sur une fiche destination : met en avant un avis client. L'avis se choisit dans le panneau de droite."
 msgstr ""
+
+#: inc/devis.php
+msgid "Comment nous avez-vous connus ?"
+msgstr "How did you hear about us?"
+
+#: inc/devis.php
+msgid "— Choisir une réponse —"
+msgstr "— Choose an answer —"
+
+#: inc/devis.php
+msgid "Internet"
+msgstr "Internet"
+
+#: inc/devis.php
+msgid "Bouche à oreille"
+msgstr "Word of mouth"
+
+#: inc/devis.php
+msgid "En salon"
+msgstr "At a trade show"

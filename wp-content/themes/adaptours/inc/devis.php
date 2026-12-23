@@ -34,6 +34,12 @@ const ADAPTOURS_DEVIS_DEST_FIELD = 'devis-destination';
 const ADAPTOURS_DEVIS_PREFILL_PARAM = 'dest';
 
 /**
+ * Version du corps du formulaire. L'incrémenter réécrit le corps et le mail interne des formulaires
+ * déjà créés (adaptours_devis_upsert_form()), sans toucher à leurs autres réglages.
+ */
+const ADAPTOURS_DEVIS_FORM_VERSION = 2;
+
+/**
  * ID du formulaire Devis FR (0 si non encore créé / CF7 absent).
  *
  * Prêt pour le multilingue : renvoie l'équivalent traduit via pll_get_post() le moment venu.
@@ -102,7 +108,8 @@ add_action( 'admin_init', 'adaptours_cf7_ensure_devis_form' );
  */
 function adaptours_devis_upsert_form( $option, $locale, $slug, $email_to ) {
 	$existing = (int) get_option( $option, 0 );
-	if ( $existing > 0 && 'wpcf7_contact_form' === get_post_type( $existing ) ) {
+	$is_valid = $existing > 0 && 'wpcf7_contact_form' === get_post_type( $existing );
+	if ( $is_valid && (int) get_post_meta( $existing, '_adaptours_form_version', true ) >= ADAPTOURS_DEVIS_FORM_VERSION ) {
 		return $existing;
 	}
 
@@ -117,6 +124,28 @@ function adaptours_devis_upsert_form( $option, $locale, $slug, $email_to ) {
 	$statut = adaptours_devis_statut_labels();
 
 	$form_body = adaptours_devis_form_body( $statut, $privacy_link );
+
+	if ( $is_valid ) {
+		$form = WPCF7_ContactForm::get_instance( $existing );
+		$mail = $form->prop( 'mail' );
+
+		$mail['body'] = adaptours_devis_mail_body_html();
+		$form->set_properties(
+			array(
+				'form' => $form_body,
+				'mail' => $mail,
+			)
+		);
+		$form->save();
+
+		if ( $locale ) {
+			restore_previous_locale();
+		}
+		adaptours_devis_set_conditions( $existing, $statut );
+		update_post_meta( $existing, '_adaptours_form_version', ADAPTOURS_DEVIS_FORM_VERSION );
+
+		return $existing;
+	}
 
 	$mail = array(
 		'subject'            => __( '[Devis] [devis-destination] — [devis-nom-prenom][devis-nom-client]', 'adaptours' ),
@@ -175,6 +204,7 @@ function adaptours_devis_upsert_form( $option, $locale, $slug, $email_to ) {
 	if ( $id ) {
 		update_option( $option, $id );
 		adaptours_devis_set_conditions( $id, $statut );
+		update_post_meta( $id, '_adaptours_form_version', ADAPTOURS_DEVIS_FORM_VERSION );
 	}
 
 	return $id;
@@ -343,6 +373,10 @@ function adaptours_devis_form_body( $statut, $privacy_link ) {
 <fieldset class="devis-form__section">
 	<legend class="devis-form__legend"><?php esc_html_e( 'Autre chose ?', 'adaptours' ); ?></legend>
 	<p class="devis-form__field">
+		<label class="devis-form__label"><?php esc_html_e( 'Comment nous avez-vous connus ?', 'adaptours' ); ?> <span class="devis-form__optional"><?php esc_html_e( 'facultatif', 'adaptours' ); ?></span></label>
+		[select devis-connu first_as_label "<?php esc_attr_e( '— Choisir une réponse —', 'adaptours' ); ?>" "<?php esc_attr_e( 'Réseaux sociaux', 'adaptours' ); ?>" "<?php esc_attr_e( 'Internet', 'adaptours' ); ?>" "<?php esc_attr_e( 'Bouche à oreille', 'adaptours' ); ?>" "<?php esc_attr_e( 'En salon', 'adaptours' ); ?>" "<?php esc_attr_e( 'Autre', 'adaptours' ); ?>"]
+	</p>
+	<p class="devis-form__field">
 		<label class="devis-form__label"><?php esc_html_e( 'Besoins spécifiques ou demandes particulières', 'adaptours' ); ?> <span class="devis-form__optional"><?php esc_html_e( 'facultatif', 'adaptours' ); ?></span></label>
 		[textarea devis-autre rows 4 placeholder "<?php esc_attr_e( 'Allergie, anniversaire à fêter sur place, peur, rêve précis…', 'adaptours' ); ?>"]
 	</p>
@@ -435,6 +469,7 @@ function adaptours_devis_mail_body_html() {
 		array(
 			'title' => __( 'Autre', 'adaptours' ),
 			'lines' => array(
+				array( __( 'Comment nous avez-vous connus ?', 'adaptours' ), '[devis-connu]' ),
 				array( __( 'Besoins / demandes', 'adaptours' ), '[devis-autre]' ),
 			),
 		),

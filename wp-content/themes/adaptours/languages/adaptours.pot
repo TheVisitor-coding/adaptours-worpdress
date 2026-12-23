@@ -4004,3 +4004,23 @@ msgstr ""
 msgctxt "Space size name"
 msgid "4XL"
 msgstr ""
+
+#: inc/devis.php
+msgid "Comment nous avez-vous connus ?"
+msgstr ""
+
+#: inc/devis.php
+msgid "— Choisir une réponse —"
+msgstr ""
+
+#: inc/devis.php
+msgid "Internet"
+msgstr ""
+
+#: inc/devis.php
+msgid "Bouche à oreille"
+msgstr ""
+
+#: inc/devis.php
+msgid "En salon"
+msgstr ""
