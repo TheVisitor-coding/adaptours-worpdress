@@ -165,7 +165,7 @@
 		&__polaroid {
 			&--1 { width: 42%; }
 			&--2 { width: 42%; }
-			&--3 { width: 46%; }
+			&--3 { width: 46%; left: auto; right: 2%; }
 		}
 	}
 }

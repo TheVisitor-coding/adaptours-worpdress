@@ -7,8 +7,8 @@
  */
 
 import { registerBlockType } from '@wordpress/blocks';
-import { useBlockProps, InspectorControls } from '@wordpress/block-editor';
-import { PanelBody, TextControl, TextareaControl } from '@wordpress/components';
+import { useBlockProps, InspectorControls, MediaUpload, MediaUploadCheck } from '@wordpress/block-editor';
+import { BaseControl, Button, PanelBody, TextControl, TextareaControl } from '@wordpress/components';
 import ServerSideRender from '@wordpress/server-side-render';
 import { __ } from '@wordpress/i18n';
 import metadata from './block.json';
@@ -65,6 +65,42 @@ registerBlockType( metadata.name, {
 							value={ htmlToPlainText( attributes.description ) }
 							onChange={ ( description ) => setAttributes( { description } ) }
 							rows={ 4 }
+						/>
+					</PanelBody>
+					<PanelBody title={ __( 'Image', 'adaptours' ) }>
+						<BaseControl
+							label={ __( 'Photo', 'adaptours' ) }
+							help={ __( 'Affichée à droite du titre. Laissez vide pour un en-tête sans photo.', 'adaptours' ) }
+							__nextHasNoMarginBottom
+						>
+							<div>
+								<MediaUploadCheck>
+									<MediaUpload
+										onSelect={ ( media ) => setAttributes( { image_id: media.id } ) }
+										allowedTypes={ [ 'image' ] }
+										value={ attributes.image_id }
+										render={ ( { open } ) => (
+											<Button variant="secondary" onClick={ open }>
+												{ attributes.image_id
+													? __( 'Changer l’image', 'adaptours' )
+													: __( 'Choisir une image', 'adaptours' ) }
+											</Button>
+										) }
+									/>
+								</MediaUploadCheck>
+								{ !! attributes.image_id && (
+									<Button variant="link" isDestructive onClick={ () => setAttributes( { image_id: 0 } ) }>
+										{ __( 'Retirer', 'adaptours' ) }
+									</Button>
+								) }
+							</div>
+						</BaseControl>
+						<TextareaControl
+							label={ __( 'Description de l’image', 'adaptours' ) }
+							help={ __( 'Décrivez l’image en quelques mots (pour l’accessibilité).', 'adaptours' ) }
+							value={ attributes.image_alt }
+							onChange={ ( image_alt ) => setAttributes( { image_alt } ) }
+							rows={ 2 }
 						/>
 					</PanelBody>
 					<PanelBody title={ __( 'Boutons', 'adaptours' ) }>

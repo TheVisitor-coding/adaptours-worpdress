@@ -178,6 +178,8 @@ function adaptours_lock_map() {
 				'adaptours/card-grid',
 				'adaptours/card-grid-card',
 				'adaptours/kpi-bar',
+				'adaptours/section-map',
+				'adaptours/destination-gallery',
 				'core/paragraph',
 				'core/heading',
 				'core/list',

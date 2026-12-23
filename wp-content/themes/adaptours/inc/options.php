@@ -71,7 +71,7 @@ function adaptours_options_schema() {
 				),
 				'tel_link'     => array(
 					'label' => __( 'Téléphone (numéro cliquable)', 'adaptours' ),
-					'type'  => 'text',
+					'type'  => 'tel',
 					'desc'  => __( 'Au format international, sans espaces, ex. « +33XXXXXXXXX ». Permet d’appeler d’un clic depuis un mobile.', 'adaptours' ),
 				),
 				'tel_horaires' => array(
@@ -399,6 +399,9 @@ function adaptours_options_render_field( $args ) {
 			case 'url_path':
 				$extra = 'class="regular-text code"';
 				break;
+			case 'tel':
+				$input_type = 'tel';
+				break;
 			case 'number_float':
 				$input_type = 'number';
 				$extra      = 'class="small-text" step="0.1" min="0"';
@@ -428,6 +431,20 @@ function adaptours_options_render_field( $args ) {
 }
 
 /**
+ * Ramène un numéro saisi librement à la forme composable d'un lien `tel:`.
+ *
+ * Le « (0) » de la notation française (+33 (0)9…) doit disparaître : composé tel quel, il
+ * produit un numéro invalide.
+ *
+ * @param mixed $raw Numéro saisi.
+ * @return string Ex. « +33962564311 ».
+ */
+function adaptours_sanitize_tel( $raw ) {
+	$tel = str_replace( '(0)', '', (string) $raw );
+	return (string) preg_replace( '/(?!^\+)[^0-9]/', '', trim( $tel ) );
+}
+
+/**
  * Sanitise l'option `adaptours_options` champ par champ selon son type.
  *
  * @param mixed $input Valeurs brutes postées.
@@ -448,6 +465,9 @@ function adaptours_sanitize_options( $input ) {
 			case 'url':
 			case 'url_path':
 				$output[ $key ] = esc_url_raw( $raw );
+				break;
+			case 'tel':
+				$output[ $key ] = adaptours_sanitize_tel( $raw );
 				break;
 			case 'textarea':
 				$output[ $key ] = sanitize_textarea_field( $raw );

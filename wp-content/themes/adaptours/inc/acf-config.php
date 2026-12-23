@@ -322,16 +322,6 @@ function adaptours_register_acf_avis_fields() {
 					'instructions'  => __( 'Destination concernée par cet avis.', 'adaptours' ),
 				),
 				array(
-					'key'           => 'field_adaptours_avis_photo_voyageur',
-					'label'         => __( 'Photo du voyageur', 'adaptours' ),
-					'name'          => 'photo_voyageur',
-					'type'          => 'image',
-					'return_format' => 'id',
-					'library'       => 'all',
-					'preview_size'  => 'thumbnail',
-					'instructions'  => __( 'Photo du voyageur (facultatif).', 'adaptours' ),
-				),
-				array(
 					'key'          => 'field_adaptours_avis_is_featured',
 					'label'        => __( 'Avis du mois', 'adaptours' ),
 					'name'         => 'is_featured',

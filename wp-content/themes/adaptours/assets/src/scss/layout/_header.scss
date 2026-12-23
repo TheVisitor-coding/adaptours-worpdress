@@ -263,6 +263,12 @@
 // Responsive : burger + drawer
 @include bp(tablet) {
 	.site-header {
+		// Le drawer fermé est décalé hors écran à droite : le clip de `html` ne suffit pas
+		// sur mobile (le navigateur élargit la page et permet le défilement horizontal).
+		// `clip` n'agit que sur l'axe x et ne crée pas de conteneur de défilement :
+		// le drawer déborde toujours vers le bas et le header reste sticky.
+		overflow-x: clip;
+
 		&__burger { display: inline-flex; align-items: center; justify-content: center; }
 
 		// Le drawer reprend la main sur le layout (plus de display:contents).

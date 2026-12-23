@@ -24,7 +24,8 @@
 		"image_url": { "type": "string", "default": "" },
 		"image_alt": { "type": "string", "default": "" },
 		"media_position": { "type": "string", "default": "right" },
-		"background": { "type": "string", "default": "surface-alt" }
+		"background": { "type": "string", "default": "surface-alt" },
+		"image_format": { "type": "string", "default": "portrait" }
 	},
 	"render": "file:./render.php",
 	"editorScript": "file:./index.js",

@@ -764,7 +764,6 @@ function adaptours_get_avis_card_args( $post_id ) {
 		'temoignage'        => (string) adaptours_get_destination_meta( $post_id, 'temoignage' ),
 		'nom'               => (string) adaptours_get_destination_meta( $post_id, 'nom_voyageur' ),
 		'contexte'          => (string) adaptours_get_destination_meta( $post_id, 'contexte' ),
-		'photo_id'          => (int) adaptours_get_destination_meta( $post_id, 'photo_voyageur' ),
 		'destination_label' => $destination_label,
 		'mois_label'        => adaptours_format_mois( adaptours_get_destination_meta( $post_id, 'mois_voyage' ) ),
 	);

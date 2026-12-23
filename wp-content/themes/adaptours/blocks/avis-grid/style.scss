@@ -160,22 +160,6 @@
 	gap: 1rem;
 }
 
-.avis-grid__avatars {
-	display: inline-flex;
-}
-
-.avis-grid__avatar {
-	width: 2.375rem; // 38px
-	height: 2.375rem;
-	border-radius: 50%;
-	background-color: var(--wp--preset--color--highlight-soft);
-	border: 2px solid var(--wp--preset--color--surface);
-
-	& + & {
-		margin-left: -0.625rem; // chevauchement -10px
-	}
-}
-
 .avis-grid__band-text {
 	margin: 0;
 	font-family: var(--wp--preset--font-family--sans);

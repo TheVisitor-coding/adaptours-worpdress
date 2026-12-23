@@ -54,13 +54,13 @@ function adaptours_enqueue_assets() {
 add_action( 'wp_enqueue_scripts', 'adaptours_enqueue_assets' );
 
 /**
- * Charge la lightbox de la galerie, uniquement sur le single destination.
+ * Charge la lightbox de la galerie, sur le single destination et les pages qui contiennent une galerie.
  *
  * GLightbox est vendorisé (assets/vendor/glightbox/) ; le script d'init n'agit que si
  * des liens `.adaptours-glightbox` existent.
  */
 function adaptours_enqueue_gallery_lightbox() {
-	if ( ! is_singular( 'destination' ) ) {
+	if ( ! is_singular( 'destination' ) && ! ( is_singular() && has_block( 'adaptours/destination-gallery' ) ) ) {
 		return;
 	}
 

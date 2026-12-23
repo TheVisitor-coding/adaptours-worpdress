@@ -457,3 +457,41 @@ function adaptours_seo_canonicalize_front_permalink() {
 	}
 }
 add_action( 'template_redirect', 'adaptours_seo_canonicalize_front_permalink', 5 );
+
+/**
+ * Le site n'a pas de pages auteur : les listes de comptes (plan du site, API REST, archive
+ * auteur) ne feraient qu'exposer les identifiants de connexion.
+ *
+ * @param WP_Sitemaps_Provider $provider Fournisseur du plan du site.
+ * @param string               $name     Nom du fournisseur.
+ * @return WP_Sitemaps_Provider|false
+ */
+function adaptours_seo_remove_users_sitemap( $provider, $name ) {
+	return 'users' === $name ? false : $provider;
+}
+add_filter( 'wp_sitemaps_add_provider', 'adaptours_seo_remove_users_sitemap', 10, 2 );
+
+/**
+ * Retire la liste des comptes de l'API REST pour les visiteurs (l'éditeur en a besoin).
+ *
+ * @param array $endpoints Routes REST.
+ * @return array
+ */
+function adaptours_hide_rest_users( $endpoints ) {
+	if ( ! current_user_can( 'edit_posts' ) ) {
+		unset( $endpoints['/wp/v2/users'], $endpoints['/wp/v2/users/(?P<id>[\d]+)'] );
+	}
+	return $endpoints;
+}
+add_filter( 'rest_endpoints', 'adaptours_hide_rest_users' );
+
+/**
+ * Renvoie les archives auteur (et `?author=N`) vers l'accueil.
+ */
+function adaptours_redirect_author_archives() {
+	if ( is_author() || isset( $_GET['author'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification
+		wp_safe_redirect( home_url( '/' ), 301 );
+		exit;
+	}
+}
+add_action( 'template_redirect', 'adaptours_redirect_author_archives', 1 );

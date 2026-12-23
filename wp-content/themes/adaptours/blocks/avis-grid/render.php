@@ -159,12 +159,6 @@ $wrapper = get_block_wrapper_attributes(
 		<?php if ( '' !== trim( $band_text ) || ( '' !== trim( $cta_label ) && '' !== trim( $cta_url ) ) ) : ?>
 			<div class="avis-grid__band">
 				<div class="avis-grid__band-intro">
-					<span class="avis-grid__avatars" aria-hidden="true">
-						<span class="avis-grid__avatar"></span>
-						<span class="avis-grid__avatar"></span>
-						<span class="avis-grid__avatar"></span>
-						<span class="avis-grid__avatar"></span>
-					</span>
 					<?php if ( '' !== trim( $band_text ) ) : ?>
 						<p class="avis-grid__band-text"><?php echo wp_kses_post( $band_text ); ?></p>
 					<?php endif; ?>

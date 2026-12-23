@@ -51,7 +51,8 @@ require ADAPTOURS_DIR . '/inc/seo.php';
 require ADAPTOURS_DIR . '/inc/seo-fields.php';
 require ADAPTOURS_DIR . '/inc/redirects.php';
 
-// Formulaires (Contact Form 7).
+// E-mails et formulaires (Contact Form 7).
+require ADAPTOURS_DIR . '/inc/mail.php';
 require ADAPTOURS_DIR . '/inc/cf7.php';
 require ADAPTOURS_DIR . '/inc/devis.php';
 

@@ -24,6 +24,7 @@ $body     = (string) ( $attributes['body'] ?? '' );
 $image_id = (int) ( $attributes['image_id'] ?? 0 );
 $alt      = (string) ( $attributes['image_alt'] ?? '' );
 $position = ( 'left' === ( $attributes['media_position'] ?? 'right' ) ) ? 'left' : 'right';
+$format   = ( 'paysage' === ( $attributes['image_format'] ?? 'portrait' ) ) ? 'paysage' : 'portrait';
 
 $cta_primary_label   = (string) ( $attributes['cta_primary_label'] ?? '' );
 $cta_primary_url     = (string) ( $attributes['cta_primary_url'] ?? '' );
@@ -37,7 +38,7 @@ $background = (string) ( $attributes['background'] ?? 'surface-alt' );
 $background = in_array( $background, array( 'surface', 'surface-alt', 'highlight-soft' ), true ) ? $background : 'surface-alt';
 
 $wrapper = get_block_wrapper_attributes(
-	array( 'class' => 'media-text media-text--media-' . $position . ' media-text--bg-' . $background )
+	array( 'class' => 'media-text media-text--media-' . $position . ' media-text--' . $format . ' media-text--bg-' . $background )
 );
 ?>
 <section <?php echo $wrapper; // phpcs:ignore WordPress.Security.EscapeOutput ?>>

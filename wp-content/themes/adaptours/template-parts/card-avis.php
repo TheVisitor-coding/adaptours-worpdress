@@ -17,7 +17,6 @@
  *     @type string $temoignage        Texte de l'avis (échappé, pas de richtext).
  *     @type string $nom               Nom affiché (« Claire M. »).
  *     @type string $contexte          Court texte sous le nom.
- *     @type int    $photo_id          ID image voyageur (0 => placeholder « PHOTO »).
  *     @type string $destination_label Pays/destination liée (badge mini, '' => masqué).
  *     @type string $mois_label        Mois « mm/aaaa » (badge mini, '' => masqué).
  *     @type string $variant           'featured' | 'mini' (défaut 'mini').
@@ -39,7 +38,6 @@ $args = wp_parse_args(
 		'temoignage'        => '',
 		'nom'               => '',
 		'contexte'          => '',
-		'photo_id'          => 0,
 		'destination_label' => '',
 		'mois_label'        => '',
 		'variant'           => 'mini',
@@ -58,7 +56,6 @@ $tag   = 'h' . $level;
 // Étoiles : markup accessible partagé (helper, scopé via la classe BEM).
 $stars_html = adaptours_avis_stars_markup( $args['note'], 'card-avis__stars' );
 
-$has_photo = (int) $args['photo_id'] > 0;
 
 // Badge mini : « destination · mois » — segments présents uniquement.
 $badge_parts = array_filter(
@@ -88,26 +85,6 @@ $badge_parts = array_filter(
 	<?php endif; ?>
 
 	<figcaption class="card-avis__footer">
-		<span class="card-avis__avatar<?php echo $has_photo ? '' : ' card-avis__avatar--placeholder'; ?>">
-			<?php
-			if ( $has_photo ) {
-				echo wp_get_attachment_image(
-					(int) $args['photo_id'],
-					'thumbnail',
-					false,
-					array(
-						'class'    => 'card-avis__avatar-img',
-						'loading'  => 'lazy',
-						'decoding' => 'async',
-						'alt'      => '',
-					)
-				);
-			} else {
-				echo '<span class="card-avis__avatar-label" aria-hidden="true">' . esc_html__( 'PHOTO', 'adaptours' ) . '</span>';
-			}
-			?>
-		</span>
-
 		<span class="card-avis__author">
 			<<?php echo esc_html( $tag ); ?> class="card-avis__name"><?php echo esc_html( $args['nom'] ); ?></<?php echo esc_html( $tag ); ?>>
 			<?php if ( '' !== trim( (string) $args['contexte'] ) ) : ?>

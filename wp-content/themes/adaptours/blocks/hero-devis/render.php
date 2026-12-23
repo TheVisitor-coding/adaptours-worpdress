@@ -18,7 +18,7 @@ $part_2      = (string) ( $attributes['title_part_2'] ?? '' );
 $description = (string) ( $attributes['description'] ?? '' );
 $image_id    = (int) ( $attributes['hero_image'] ?? 0 );
 
-// Photo de fond : média choisi, sinon asset thème par défaut (à fournir par la cliente).
+// Sans photo choisie, le fond sombre de la section sert de repli.
 $image_html = '';
 if ( $image_id > 0 ) {
 	$image_html = wp_get_attachment_image(
@@ -31,10 +31,6 @@ if ( $image_id > 0 ) {
 			'loading' => 'eager',
 		)
 	);
-}
-if ( '' === $image_html ) {
-	$default = get_theme_file_uri( 'assets/img/devis-hero-default.jpg' );
-	$image_html = '<img class="hero-devis__img" src="' . esc_url( $default ) . '" alt="" />';
 }
 
 // 3 trust points figés (icône décorative + libellé). SVG inline, style Lucide, currentColor.

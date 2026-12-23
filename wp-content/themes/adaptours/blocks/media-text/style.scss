@@ -80,10 +80,19 @@
 	&__img {
 		display: block;
 		width: 100%;
+		height: auto;
+	}
+
+	&--portrait &__img {
 		height: 100%;
 		aspect-ratio: 4 / 5;
 		object-fit: cover;
 	}
+
+	// Paysage : image entière (ratio d'origine porté par ses attributs width/height, sans
+	// lequel le contain-intrinsic-size des images lazy de WP la gonfle à 1500px de haut).
+	&--paysage &__inner { grid-template-columns: 2fr 3fr; }
+	&--paysage#{&}--media-left &__inner { grid-template-columns: 3fr 2fr; }
 
 	&__media--placeholder {
 		aspect-ratio: 4 / 5;
@@ -98,12 +107,14 @@
 	@include bp(mobile) {
 		padding-block: var(--wp--preset--spacing--60);
 
-		&__inner { grid-template-columns: 1fr; }
+		&__inner,
+		&--paysage &__inner,
+		&--paysage#{&}--media-left &__inner { grid-template-columns: 1fr; }
 		// En 1 colonne, le texte passe toujours au-dessus de l'image.
 		&--media-left &__body,
 		&__body { order: 1; }
 		&--media-left &__media,
 		&__media { order: 2; }
-		&__img { aspect-ratio: 4 / 3; }
+		&--portrait &__img { aspect-ratio: 4 / 3; }
 	}
 }

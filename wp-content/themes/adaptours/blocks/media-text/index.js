@@ -166,6 +166,16 @@ registerBlockType( metadata.name, {
 							onChange={ ( media_position ) => setAttributes( { media_position } ) }
 						/>
 						<SelectControl
+							label={ __( 'Format de l’image', 'adaptours' ) }
+							help={ __( 'Paysage : l’image est affichée en entier, plus large que le texte.', 'adaptours' ) }
+							value={ attributes.image_format === 'paysage' ? 'paysage' : 'portrait' }
+							options={ [
+								{ label: __( 'Portrait', 'adaptours' ), value: 'portrait' },
+								{ label: __( 'Paysage', 'adaptours' ), value: 'paysage' },
+							] }
+							onChange={ ( image_format ) => setAttributes( { image_format } ) }
+						/>
+						<SelectControl
 							label={ __( 'Couleur de fond', 'adaptours' ) }
 							help={ __( 'La couleur derrière cette section.', 'adaptours' ) }
 							value={ attributes.background }

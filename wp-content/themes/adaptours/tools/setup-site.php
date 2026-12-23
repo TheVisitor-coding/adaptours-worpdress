@@ -244,21 +244,28 @@ $footer_2_pages = array( 'qui-sommes-nous', 'contact', 'mentions-legales', 'cgv'
 
 $adaptours_menu_labels = array(
 	'fr' => array(
+		'gite'             => 'Le gîte',
 		'destinations'     => 'Destinations',
 		'all_destinations' => 'Toutes les destinations',
 		'cgv'              => 'CGV',
 	),
 	'en' => array(
+		'gite'             => 'The gîte',
 		'destinations'     => 'Destinations',
 		'all_destinations' => 'All destinations',
 		'cgv'              => 'Terms',
 	),
 	'es' => array(
+		'gite'             => 'El gîte',
 		'destinations'     => 'Destinos',
 		'all_destinations' => 'Todos los destinos',
 		'cgv'              => 'Condiciones generales',
 	),
 );
+
+// Page créée par la cliente, absente de la liste ci-dessus : on la retrouve par son slug.
+$adaptours_gite = get_page_by_path( 'gites-adaptours' );
+$adaptours_gite_id = $adaptours_gite ? (int) $adaptours_gite->ID : 0;
 
 $menu_map = array();
 
@@ -270,11 +277,13 @@ foreach ( $langs as $lang ) {
 
 	$primary = $adaptours_ensure_menu( "Menu principal ($suffix)" );
 	$adaptours_add_link_item( $primary, $dest_url, $labels['destinations'] );
+	$adaptours_add_page_item( $primary, $adaptours_tr( $adaptours_gite_id, $lang ), $labels['gite'] );
 	$adaptours_add_page_item( $primary, $adaptours_tr( $adaptours_ids['qui-sommes-nous'] ?? 0, $lang ), '' );
 	$adaptours_add_page_item( $primary, $adaptours_tr( $adaptours_ids['contact'] ?? 0, $lang ), '' );
 
 	$footer_1 = $adaptours_ensure_menu( "Footer — Destinations ($suffix)" );
 	$adaptours_add_link_item( $footer_1, $dest_url, $labels['all_destinations'] );
+	$adaptours_add_page_item( $footer_1, $adaptours_tr( $adaptours_gite_id, $lang ), '' );
 
 	$footer_2 = $adaptours_ensure_menu( "Footer — À propos ($suffix)" );
 	foreach ( $footer_2_pages as $slug ) {

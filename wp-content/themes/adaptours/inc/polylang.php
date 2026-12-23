@@ -62,7 +62,6 @@ function adaptours_pll_copy_post_metas( $metas ) {
 	// Avis.
 	$metas[] = 'note';
 	$metas[] = 'mois_voyage';
-	$metas[] = 'photo_voyageur';
 	$metas[] = 'is_featured';
 
 	// Le template de page conditionne le verrou (adaptours_block_context) : la traduction

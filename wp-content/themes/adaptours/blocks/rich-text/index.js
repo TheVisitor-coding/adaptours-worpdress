@@ -33,8 +33,9 @@ registerBlockType( metadata.name, {
 		const background = BACKGROUND_OPTIONS.some( ( o ) => o.value === attributes.background )
 			? attributes.background
 			: 'surface';
+		const layout = attributes.layout === 'side' ? 'side' : 'stacked';
 		const blockProps = useBlockProps( {
-			className: `rich-text rich-text--bg-${ background }`,
+			className: `rich-text rich-text--${ layout } rich-text--bg-${ background }`,
 		} );
 		const hasTitle = !! ( attributes.title_part_1 || attributes.title_part_2 );
 
@@ -67,6 +68,16 @@ registerBlockType( metadata.name, {
 							value={ background }
 							options={ BACKGROUND_OPTIONS }
 							onChange={ ( v ) => setAttributes( { background: v } ) }
+						/>
+						<SelectControl
+							label={ __( 'Disposition', 'adaptours' ) }
+							help={ __( 'Côte à côte : le titre à gauche, le texte à droite.', 'adaptours' ) }
+							value={ layout }
+							options={ [
+								{ label: __( 'Titre au-dessus du texte', 'adaptours' ), value: 'stacked' },
+								{ label: __( 'Côte à côte', 'adaptours' ), value: 'side' },
+							] }
+							onChange={ ( v ) => setAttributes( { layout: v } ) }
 						/>
 					</PanelBody>
 				</InspectorControls>
